@@ -364,9 +364,9 @@ function viewRoster(){const out=[];
     h('label',null,'Flights copied by the shortcut',h('textarea',{id:'roster-in',placeholder:'AF098 (CDG-IAH) | 2026-12-04T12:40:00+01:00 | 2026-12-04T23:50:00+01:00'})),
     h('div',null,h('button',{type:'button',onclick:async()=>{let txt=document.getElementById('roster-in').value.trim();if(!txt){try{txt=(await navigator.clipboard.readText()).trim()}catch(e){}}
         if(!txt){rosterMsg='Nothing to read yet. Paste the copied flights into the box, then tap again.';render();return}
-        if(!state.home){rosterMsg='Set your home city in Tastes first, so home is not counted as a stay.';render();return}
+        let setHome='';if(!state.home){const c={};(txt.match(/\b[A-Z]{3}\s?[-–>\/]\s?[A-Z]{3}\b/g)||[]).forEach(q=>{const k=q.slice(0,3);if(AP[k])c[k]=(c[k]||0)+1});const best=Object.keys(c).sort((x,y)=>c[y]-c[x])[0];if(best){state.home=AP[best];setHome=' Home city set to '+state.home+' (change it in Tastes if wrong).'}}
         const r=parseRosterText(txt);if(!r.flights){rosterMsg='No flight was recognised. Flights need airport codes like CDG-LAX and dates like 2026-12-04T12:40.';render();return}
-        const t=todayStr();state.stays=state.stays.filter(s=>s.to<t).concat(r.stays);rosterMsg=r.flights+' flights read. Your upcoming stays were replaced by '+r.stays.length+' from your calendar.';commit()}},'Paste my roster')),
+        const t=todayStr();state.stays=state.stays.filter(s=>s.to<t).concat(r.stays);rosterMsg=r.flights+' flights read. Your upcoming stays were replaced by '+r.stays.length+' from your calendar.'+setHome;commit()}},'Paste my roster')),
     rosterMsg?h('p',{class:'note'},rosterMsg):null)));
   const list=state.stays.map((s,i)=>({s,i})).sort((a,b)=>a.s.from<b.s.from?-1:1);
   out.push(h('h2',null,'Your stays'));
