@@ -323,8 +323,15 @@ function viewTastes(){const out=[];
   if(isOwner&&db){out.push(h('h2',null,'Friends’ artists'));
     out.push(h('div',{class:'card'},h('div',{class:'pad'},h('label',null,'One artist per line. Claude searches dates for these too.',h('textarea',{id:'x-artists'},(Array.isArray(meta.extraArtists)?meta.extraArtists:[]).join('\n'))),
       h('div',null,h('button',{type:'button',onclick:async ev=>{const list=document.getElementById('x-artists').value.split('\n').map(s=>s.trim()).filter(Boolean);ev.target.disabled=true;try{meta=Object.assign({},meta,{kind:'meta',extraArtists:list});await db.doc('events/_meta').set(meta);ev.target.textContent='Saved'}catch(e){ev.target.textContent='Could not save'}ev.target.disabled=false}},'Save')))))}
+  out.push(h('details',{class:'card fold',open:xferOpen,ontoggle:ev=>{xferOpen=ev.target.open}},h('summary',null,'Move your profile to another device'),h('div',{class:'pad',style:'padding-top:0'},
+    h('p',{class:'hint'},'Copy your profile here, then paste it into Layover Live on the other device or the other version of the app.'),
+    h('div',null,h('button',{type:'button',onclick:async()=>{xferOut=JSON.stringify({v:1,airline:state.airline,home:state.home,interests:state.interests,network:state.network,stays:state.stays});xferOpen=true;try{await navigator.clipboard.writeText(xferOut);xferMsg='Profile copied. Paste it on the other device.'}catch(e){xferMsg='Copy was not allowed here. Select the text below and copy it by hand.'}render()}},'Copy my profile')),
+    xferOut?h('textarea',{id:'xfer-out',readonly:true,'aria-label':'Your profile as text'},xferOut):null,
+    h('label',null,'Paste a profile',h('textarea',{id:'xfer-in',placeholder:'{"v":1, ...}'})),
+    h('div',null,h('button',{class:'ghost',type:'button',onclick:()=>{xferOpen=true;try{const o=JSON.parse(document.getElementById('xfer-in').value);if(!o||!Array.isArray(o.interests))throw 0;const c=clean(o);state.airline=c.airline;state.home=c.home;state.interests=c.interests;state.network=c.network;state.stays=c.stays;xferMsg='Profile imported: '+c.interests.length+' artists, '+c.network.length+' network cities, '+c.stays.length+' stays.';xferOut='';commit()}catch(e){xferMsg='This text is not a Layover Live profile. Copy it again from the other device.';render()}}},'Import and replace my profile')),
+    xferMsg?h('p',{class:'note'},xferMsg):null)));
   return out}
-let netOpen=false;
+let netOpen=false,xferOpen=false,xferOut='',xferMsg='';
 
 /* ---------- roster ---------- */
 function parseICS(text){const t=String(text).replace(/\r?\n[ \t]/g,'');const blocks=t.split('BEGIN:VEVENT').slice(1);const flights=[];
