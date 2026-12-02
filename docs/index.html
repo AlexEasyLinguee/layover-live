@@ -347,8 +347,27 @@ function parseICS(text){const t=String(text).replace(/\r?\n[ \t]/g,'');const blo
   flights.sort((a,b)=>a.s<b.s?-1:1);const stays=[],home=norm(state.home),t0=todayStr();
   flights.forEach((f,i)=>{const city=AP[f.to];if(home&&norm(city)===home)return;const next=flights.slice(i+1).find(g=>AP[g.from]===city);const st={city,iata:f.to,from:f.arr,to:next?next.dep:f.arr};if(st.to<st.from)st.to=st.from;if(st.to>=t0)stays.push(st)});
   return {flights:flights.length,stays}}
-let importMsg='';
+let importMsg='',rosterMsg='';
+/* rough standard-time UTC offsets per airport, to turn flight times into local dates */
+const TZ={};Object.entries({'-10':'HNL PPT','-8':'LAX SFO SEA YVR SAN PDX LAS','-7':'DEN PHX SLC','-6':'ORD IAH DFW MSP AUS MSY BNA MEX NLU GDL CUN SJO','-5':'JFK EWR LGA BOS IAD DCA ATL MIA DTW MCO RDU PHL TPA CLT YUL YYZ YOW YQB BOG LIM UIO PTY HAV','-4':'PUJ SDQ SXM PTP FDF SCL','-3':'EZE GRU GIG FOR CAY','0':'LHR LGW LCY STN DUB LIS OPO FAO CMN DSS ABJ ACC EDI GLA MAN BHX NCL BRS BFS ORK KEF RAK','2':'ATH CAI JNB CPT HEL RIX TLL VNO OTP SOF SKG HER TLV BEY','3':'IST DOH RUH NBO ZNZ DAR TNR JIB','4':'DXB AUH MRU RUN','5':'MLE','5.5':'DEL BOM BLR CMB','7':'BKK HKT SGN HAN CGK','8':'PEK PKX PVG CAN SZX TFU HKG TPE SIN KUL MNL DPS','9':'HND NRT KIX ICN','10':'SYD MEL','12':'AKL'}).forEach(([o,l])=>l.split(' ').forEach(c=>{TZ[c]=+o}));
+const localDate=(iso,code)=>{const d=new Date(iso);return isNaN(d)?String(iso).slice(0,10):new Date(d.getTime()+(code in TZ?TZ[code]:1)*36e5).toISOString().slice(0,10)};
+function parseRosterText(text){const flights=[];String(text||'').split(/\n+/).forEach(line=>{const iso=line.match(/\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)?/g);if(!iso)return;
+    const re=/\b([A-Z]{3})\s?(?:-|–|—|>|→|\/|\s|to)\s?([A-Z]{3})\b/g;let m;while((m=re.exec(line))){if(AP[m[1]]&&AP[m[2]]&&m[1]!==m[2]){flights.push({from:m[1],to:m[2],dep:iso[0],arr:iso[1]||iso[0]});break}re.lastIndex=m.index+1}});
+  flights.sort((a,b)=>new Date(a.dep)-new Date(b.dep));const stays=[],home=norm(state.home),t0=todayStr();
+  flights.forEach((f,i)=>{const city=AP[f.to];if(home&&norm(city)===home)return;const next=flights.slice(i+1).find(g=>AP[g.from]===city);
+    if(next&&new Date(next.dep)-new Date(f.arr)<6*36e5)return;const from=localDate(f.arr,f.to);let to=next?localDate(next.dep,next.from):from;if(to<from)to=from;if(to>=t0)stays.push({city,iata:f.to,from,to})});
+  return {flights:flights.length,stays}}
 function viewRoster(){const out=[];
+  out.push(h('h2',null,'Rescan my calendar'));
+  out.push(h('div',{class:'card'},h('div',{class:'pad'},
+    h('p',{class:'hint'},'Run the Layover Live shortcut on your iPhone: it copies your flights from your calendar. Then come back here and paste them.'),
+    h('label',null,'Flights copied by the shortcut',h('textarea',{id:'roster-in',placeholder:'AF098 (CDG-IAH) | 2026-12-04T12:40:00+01:00 | 2026-12-04T23:50:00+01:00'})),
+    h('div',null,h('button',{type:'button',onclick:async()=>{let txt=document.getElementById('roster-in').value.trim();if(!txt){try{txt=(await navigator.clipboard.readText()).trim()}catch(e){}}
+        if(!txt){rosterMsg='Nothing to read yet. Paste the copied flights into the box, then tap again.';render();return}
+        if(!state.home){rosterMsg='Set your home city in Tastes first, so home is not counted as a stay.';render();return}
+        const r=parseRosterText(txt);if(!r.flights){rosterMsg='No flight was recognised. Flights need airport codes like CDG-LAX and dates like 2026-12-04T12:40.';render();return}
+        const t=todayStr();state.stays=state.stays.filter(s=>s.to<t).concat(r.stays);rosterMsg=r.flights+' flights read. Your upcoming stays were replaced by '+r.stays.length+' from your calendar.';commit()}},'Paste my roster')),
+    rosterMsg?h('p',{class:'note'},rosterMsg):null)));
   const list=state.stays.map((s,i)=>({s,i})).sort((a,b)=>a.s.from<b.s.from?-1:1);
   out.push(h('h2',null,'Your stays'));
   out.push(h('div',{class:'card'},list.length?list.map(({s,i})=>h('div',{class:'stay'},h('span',{class:'c'},s.iata||'···'),
@@ -377,7 +396,7 @@ function renderStatus(){const el=document.getElementById('status');el.textConten
 function render(){const key=VIEWS[location.hash.slice(1)]?location.hash.slice(1):'layovers';
   document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   document.getElementById('main').replaceChildren(...VIEWS[key]().filter(Boolean));renderStatus()}
-window.addEventListener('hashchange',()=>{importMsg='';render();window.scrollTo(0,0)});
+window.addEventListener('hashchange',()=>{importMsg='';rosterMsg='';render();window.scrollTo(0,0)});
 boot();
 </script>
 </body>
