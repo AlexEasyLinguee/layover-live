@@ -334,7 +334,7 @@ function viewTastes(){const out=[];
 let netOpen=false,xferOpen=false,xferOut='',xferMsg='';
 function parseProfile(raw){const t=String(raw||'').replace(/[\u201c\u201d\u201e\u00ab\u00bb]/g,'"').replace(/[\u2018\u2019]/g,"'").trim();const a=t.indexOf('{'),b=t.lastIndexOf('}');
   if(a>=0&&b>a){try{const o=JSON.parse(t.slice(a,b+1));if(o&&Array.isArray(o.interests))return {full:clean(o)}}catch(e){}return null}
-  const lines=t.split(/\n+/).map(x=>x.trim()).filter(Boolean);if(!lines.length)return null;const out={interests:[]};let i=0;const m=/^(?:(.*?)\s*·\s*)?home\s+(.+)$/i.exec(lines[0]);if(m){out.airline=m[1]||'';out.home=m[2];i=1}
+  const lines=t.split(/\n+/).map(x=>x.trim()).filter(Boolean);if(!lines.length||/[{}\[\]]/.test(t))return null;const out={interests:[]};let i=0;const m=/^(?:(.*?)\s*·\s*)?home\s+(.+)$/i.exec(lines[0]);if(m){out.airline=m[1]||'';out.home=m[2];i=1}
   for(;i<lines.length;i++){const must=/\(must-see\)\s*$/i.test(lines[i]),name=lines[i].replace(/\s*\(must-see\)\s*$/i,'').trim();if(name&&name.length<80)out.interests.push({name,type:'band',must})}
   return out.interests.length?{list:out}:null}
 
