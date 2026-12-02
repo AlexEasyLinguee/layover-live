@@ -1,1019 +1,1112 @@
 {
-"lastRun": "2026-12-02",
-"events": [
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-03",
-"venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Matt Rife",
-"city": "Las Vegas",
-"date": "2026-12-04",
-"venue": "Dolby Live at Park MGM",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Jim Jefferies",
-"city": "Calgary",
-"date": "2026-12-05",
-"venue": "Southern Alberta Jubilee Auditorium",
-"url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
-},
-{
-"artist": "Matt Rife",
-"city": "Highland",
-"date": "2026-12-05",
-"venue": "Yaamava' Theater",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Michael Blaustein",
-"city": "Toronto",
-"date": "2026-12-05",
-"venue": "Meridian Hall",
-"iata": "YYZ",
-"url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
-},
-{
-"artist": "Matt Rife",
-"city": "Highland",
-"date": "2026-12-06",
-"venue": "Yaamava' Theater",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-10",
-"venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-11",
-"venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Michael Blaustein",
-"city": "Bakersfield",
-"date": "2026-12-11",
-"venue": "Fox Theater",
-"url": "https://www.rateyourseats.com/tickets/michael-blaustein"
-},
-{
-"artist": "Anyma",
-"city": "Paris",
-"date": "2026-12-12",
-"venue": "Paris La Défense Arena",
-"iata": "CDG",
-"url": "https://www.anyma.com/paris"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-12",
-"venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Michael Blaustein",
-"city": "San Luis Obispo",
-"date": "2026-12-12",
-"venue": "Fremont Theater",
-"url": "https://www.rateyourseats.com/tickets/michael-blaustein"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-17",
-"venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-18",
-"venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Matt Rife",
-"city": "Fort Worth",
-"date": "2026-12-18",
-"venue": "Ariat Arena (special taping)",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Anthony Jeselnik",
-"city": "Phoenix",
-"date": "2026-12-19",
-"venue": "Celebrity Theatre"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2026-12-19",
-"venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
-"iata": "CDG",
-"url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-},
-{
-"artist": "Jim Jefferies",
-"city": "Hamilton",
-"date": "2026-12-19",
-"venue": "FirstOntario Concert Hall",
-"url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
-},
-{
-"artist": "Matt Rife",
-"city": "Fort Worth",
-"date": "2026-12-19",
-"venue": "Ariat Arena (special taping)",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Matt Rife",
-"city": "Phoenix",
-"date": "2026-12-26",
-"venue": "Mortgage Matchup Center",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Matt Rife",
-"city": "Phoenix",
-"date": "2026-12-27",
-"venue": "Mortgage Matchup Center",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Matt Rife",
-"city": "New Orleans",
-"date": "2026-12-30",
-"venue": "Smoothie King Center",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Matt Rife",
-"city": "Chicago",
-"date": "2027-01-07",
-"venue": "United Center",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Matt Rife",
-"city": "Knoxville",
-"date": "2027-01-08",
-"venue": "Food City Center",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Deadmau5",
-"city": "Los Angeles",
-"date": "2027-01-09",
-"venue": "Reframe Studios (resale listing, to confirm)",
-"iata": "LAX"
-},
-{
-"artist": "Matt Rife",
-"city": "Memphis",
-"date": "2027-01-09",
-"venue": "FedExForum",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Matt Rife",
-"city": "Huntsville",
-"date": "2027-01-10",
-"venue": "Propst Arena",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Marseille",
-"date": "2027-01-15",
-"venue": "Théâtre L'Art Dû",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Michael Blaustein",
-"city": "Atlanta",
-"date": "2027-01-15",
-"venue": "Atlanta Symphony Hall",
-"iata": "ATL",
-"url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
-},
-{
-"artist": "System of a Down",
-"city": "Rio de Janeiro",
-"date": "2027-01-15",
-"venue": "Maracanã Stadium",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Marseille",
-"date": "2027-01-16",
-"venue": "Théâtre L'Art Dû",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Michael Blaustein",
-"city": "Columbia",
-"date": "2027-01-16",
-"venue": "Township Auditorium",
-"url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Besancon",
-"date": "2027-01-21",
-"venue": "Le Scènacle",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "System of a Down",
-"city": "Sydney",
-"date": "2027-01-22",
-"venue": "Accor Stadium",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Antwerp",
-"date": "2027-01-23",
-"venue": "Lotto Arena",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "System of a Down",
-"city": "Melbourne",
-"date": "2027-01-27",
-"venue": "Marvel Stadium",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Deadmau5",
-"city": "Montreal",
-"date": "2027-01-30",
-"venue": "Old Port of Montreal (resale listing, to confirm)",
-"iata": "YUL"
-},
-{
-"artist": "System of a Down",
-"city": "Brisbane",
-"date": "2027-02-01",
-"venue": "Suncorp Stadium",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Simple Plan",
-"city": "Toronto",
-"date": "2027-02-05",
-"venue": "Scotiabank Arena",
-"iata": "YYZ",
-"url": "https://www.jambase.com/show/simple-plan-scotiabank-arena-20270205"
-},
-{
-"artist": "System of a Down",
-"city": "Wellington",
-"date": "2027-02-07",
-"venue": "Hnry Stadium",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Toulon",
-"date": "2027-02-12",
-"venue": "Théâtre Le Colbert",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Simple Plan",
-"city": "Montreal",
-"date": "2027-02-12",
-"venue": "Centre Bell",
-"iata": "YUL",
-"url": "https://www.jambase.com/show/simple-plan-centre-bell-20270212"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Nice",
-"date": "2027-02-13",
-"venue": "Théâtre de la Cité",
-"iata": "NCE",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Strasbourg",
-"date": "2027-02-17",
-"venue": "Le Point d'Eau, Ostwald",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Barcelona",
-"date": "2027-02-27",
-"venue": "Olimpic Arena",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Deadmau5",
-"city": "Austin",
-"date": "2027-03-13",
-"venue": "United Heritage Hall (resale listing, to confirm)"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Lisbon",
-"date": "2027-03-19",
-"venue": "MEO Arena",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Paris",
-"date": "2027-03-24",
-"venue": "Théâtre des Mathurins",
-"iata": "CDG",
-"url": "https://75.agendaculturel.fr/theatre/guillaume-guisset-en-spectacle.html"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Nantes",
-"date": "2027-04-02",
-"venue": "Sémaphore, Espace Beaulieu",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Ricky Gervais",
-"city": "New York",
-"date": "2027-04-09",
-"venue": "Radio City Music Hall",
-"iata": "JFK",
-"url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Chicago",
-"date": "2027-04-12",
-"venue": "United Center",
-"url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
-},
-{
-"artist": "Anthony Jeselnik",
-"city": "Washington",
-"date": "2027-04-15",
-"venue": "Warner Theatre"
-},
-{
-"artist": "Anthony Jeselnik",
-"city": "Washington",
-"date": "2027-04-16",
-"venue": "Warner Theatre"
-},
-{
-"artist": "Till Lindemann",
-"city": "Sao Paulo",
-"date": "2027-04-16",
-"venue": "Tokio Marine Hall",
-"iata": "GRU",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "Buenos Aires",
-"date": "2027-04-18",
-"venue": "Estadio Obras",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "Santiago",
-"date": "2027-04-20",
-"venue": "Teatro Caupolican",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "Quito",
-"date": "2027-04-23",
-"venue": "Arena Bicentenario",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Ricky Gervais",
-"city": "Vienna",
-"date": "2027-04-24",
-"venue": "Wiener Stadthalle",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Toulouse",
-"date": "2027-04-25",
-"venue": "La Cabane",
-"iata": "TLS",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Till Lindemann",
-"city": "Bogota",
-"date": "2027-04-25",
-"venue": "El Corazon de Bogota",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "San Jose",
-"date": "2027-04-28",
-"venue": "Palacio de los Deportes, Heredia",
-"iata": "SJO",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Ricky Gervais",
-"city": "Paris",
-"date": "2027-04-30",
-"venue": "Accor Arena",
-"iata": "CDG",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Till Lindemann",
-"city": "Mexico City",
-"date": "2027-04-30",
-"venue": "Pepsi Center",
-"iata": "MEX",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "Miami",
-"date": "2027-05-06",
-"venue": "Fillmore Miami Beach",
-"iata": "MIA",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Metallica",
-"city": "Vancouver",
-"date": "2027-05-08",
-"venue": "BC Place",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Till Lindemann",
-"city": "Daytona Beach",
-"date": "2027-05-08",
-"venue": "Welcome to Rockville",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "New York",
-"date": "2027-05-10",
-"venue": "Brooklyn Paramount",
-"iata": "JFK",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Papa Roach",
-"city": "Biloxi",
-"date": "2027-05-11",
-"venue": "Mississippi Coast Coliseum",
-"url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
-},
-{
-"artist": "Till Lindemann",
-"city": "Montreal",
-"date": "2027-05-12",
-"venue": "MTELUS",
-"iata": "YUL",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Metallica",
-"city": "San Diego",
-"date": "2027-05-13",
-"venue": "Snapdragon Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Papa Roach",
-"city": "Atlanta",
-"date": "2027-05-13",
-"venue": "Ameris Bank Amphitheatre, Alpharetta",
-"iata": "ATL",
-"url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
-},
-{
-"artist": "Papa Roach",
-"city": "Tampa",
-"date": "2027-05-15",
-"venue": "MIDFLORIDA Credit Union Amphitheatre",
-"url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
-},
-{
-"artist": "Till Lindemann",
-"city": "Columbus",
-"date": "2027-05-15",
-"venue": "Sonic Temple",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "Denver",
-"date": "2027-05-17",
-"venue": "Fillmore Auditorium",
-"iata": "DEN",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Metallica",
-"city": "El Paso",
-"date": "2027-05-18",
-"venue": "Sun Bowl Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Till Lindemann",
-"city": "San Francisco",
-"date": "2027-05-19",
-"venue": "Regency Ballroom",
-"iata": "SFO",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Till Lindemann",
-"city": "Los Angeles",
-"date": "2027-05-21",
-"venue": "The Wiltern",
-"iata": "LAX",
-"url": "https://loudwire.com/till-lindemann-2027-world-tour/",
-"similarTo": [
-"Rammstein"
-]
-},
-{
-"artist": "Metallica",
-"city": "San Antonio",
-"date": "2027-05-22",
-"venue": "Alamodome",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Metallica",
-"city": "Fayetteville",
-"date": "2027-05-26",
-"venue": "Razorback Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Guillaume Guisset",
-"city": "Le Mans",
-"date": "2027-05-28",
-"venue": "Comédie Le Mans",
-"url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
-},
-{
-"artist": "Metallica",
-"city": "Kansas City",
-"date": "2027-05-29",
-"venue": "Arrowhead Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Metallica",
-"city": "Raleigh",
-"date": "2027-06-02",
-"venue": "Carter-Finley Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Metallica",
-"city": "Indianapolis",
-"date": "2027-06-05",
-"venue": "Lucas Oil Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "System of a Down",
-"city": "Los Angeles",
-"date": "2027-06-05",
-"venue": "Rose Bowl, Pasadena",
-"iata": "LAX",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "System of a Down",
-"city": "Los Angeles",
-"date": "2027-06-06",
-"venue": "Rose Bowl, Pasadena",
-"iata": "LAX",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Metallica",
-"city": "Buffalo",
-"date": "2027-06-08",
-"venue": "Highmark Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "System of a Down",
-"city": "Los Angeles",
-"date": "2027-06-10",
-"venue": "Rose Bowl, Pasadena",
-"iata": "LAX",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Metallica",
-"city": "Madison",
-"date": "2027-06-12",
-"venue": "Camp Randall Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "System of a Down",
-"city": "Los Angeles",
-"date": "2027-06-12",
-"venue": "Rose Bowl, Pasadena",
-"iata": "LAX",
-"url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
-},
-{
-"artist": "Metallica",
-"city": "Cleveland",
-"date": "2027-06-15",
-"venue": "Huntington Bank Field",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Papa Roach",
-"city": "Phoenix",
-"date": "2027-06-16",
-"venue": "Talking Stick Resort Amphitheatre",
-"url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Boston",
-"date": "2027-06-18",
-"venue": "Boch Center Wang Theatre",
-"iata": "BOS",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Metallica",
-"city": "Salt Lake City",
-"date": "2027-06-19",
-"venue": "Rice-Eccles Stadium",
-"url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Zagreb",
-"date": "2027-06-19",
-"venue": "Arena Zagreb",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Newark",
-"date": "2027-06-23",
-"venue": "New Jersey Performing Arts Center",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "New York",
-"date": "2027-06-24",
-"venue": "Beacon Theatre",
-"iata": "JFK",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Papa Roach",
-"city": "Sacramento",
-"date": "2027-06-24",
-"venue": "Golden 1 Center",
-"url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Amsterdam",
-"date": "2027-07-02",
-"venue": "AFAS Live",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Slipknot",
-"city": "London",
-"date": "2027-07-03",
-"venue": "Wembley Stadium",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Washington",
-"date": "2027-07-16",
-"venue": "Nationals Park",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Matt Rife",
-"city": "Columbus",
-"date": "2027-07-17",
-"venue": "Ohio Stadium",
-"url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Zurich",
-"date": "2027-07-17",
-"venue": "Hallenstadion",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Slipknot",
-"city": "New York",
-"date": "2027-07-18",
-"venue": "Citi Field, Queens",
-"iata": "JFK",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Montreal",
-"date": "2027-07-21",
-"venue": "Parc Jean-Drapeau",
-"iata": "YUL",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Toronto",
-"date": "2027-07-23",
-"venue": "Rogers Stadium",
-"iata": "YYZ",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Chicago",
-"date": "2027-07-25",
-"venue": "Soldier Field",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Hershey",
-"date": "2027-07-28",
-"venue": "Hersheypark Stadium",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Boston",
-"date": "2027-07-31",
-"venue": "Fenway Park",
-"iata": "BOS",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Nashville",
-"date": "2027-08-03",
-"venue": "FirstBank Stadium",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Houston",
-"date": "2027-08-06",
-"venue": "Daikin Park",
-"iata": "IAH",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Denver",
-"date": "2027-08-09",
-"venue": "Dick's Sporting Goods Park, Commerce City",
-"iata": "DEN",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Los Angeles",
-"date": "2027-08-13",
-"venue": "SoFi Stadium, Inglewood",
-"iata": "LAX",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Toronto",
-"date": "2027-08-14",
-"venue": "Scotiabank Arena",
-"iata": "YYZ",
-"url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
-},
-{
-"artist": "Slipknot",
-"city": "San Francisco",
-"date": "2027-08-15",
-"venue": "Golden Gate Park",
-"iata": "SFO",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Phoenix",
-"date": "2027-08-18",
-"venue": "Chase Field",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Ricky Gervais",
-"city": "Stockholm",
-"date": "2027-08-28",
-"venue": "Avicii Arena",
-"url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
-},
-{
-"artist": "Slipknot",
-"city": "Sao Paulo",
-"date": "2027-09-04",
-"venue": "The Town",
-"iata": "GRU",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Buenos Aires",
-"date": "2027-09-08",
-"venue": "Estadio Huracán",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Santiago",
-"date": "2027-09-12",
-"venue": "Estadio Nacional",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Slipknot",
-"city": "Lima",
-"date": "2027-09-14",
-"venue": "Estadio Nacional",
-"iata": "LIM",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Chicago",
-"date": "2027-09-16",
-"venue": "The Chicago Theatre",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Slipknot",
-"city": "Bogota",
-"date": "2027-09-16",
-"venue": "Vive Claro",
-"url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Minneapolis",
-"date": "2027-09-18",
-"venue": "Mystic Lake Casino, Prior Lake",
-"iata": "MSP",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Tampa",
-"date": "2027-10-02",
-"venue": "Straz Center",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Miami",
-"date": "2027-10-03",
-"venue": "Hard Rock Live, Hollywood FL",
-"iata": "MIA",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Austin",
-"date": "2027-10-06",
-"venue": "United Heritage Hall",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Dallas",
-"date": "2027-10-07",
-"venue": "Texas Trust CU Theatre, Grand Prairie",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Nashville",
-"date": "2027-10-09",
-"venue": "Ryman Auditorium",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Atlanta",
-"date": "2027-10-10",
-"venue": "Atlanta Symphony Hall",
-"iata": "ATL",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "San Francisco",
-"date": "2027-11-03",
-"venue": "The Masonic",
-"iata": "SFO",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Los Angeles",
-"date": "2027-11-10",
-"venue": "The Wiltern",
-"iata": "LAX",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-},
-{
-"artist": "Jimmy Carr",
-"city": "Las Vegas",
-"date": "2027-11-11",
-"venue": "Encore Theater, Wynn (also 12 and 13 Nov)",
-"url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
-}
-]
+ "lastRun": "2026-12-02",
+ "events": [
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-03",
+   "venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Las Vegas",
+   "date": "2026-12-04",
+   "venue": "Dolby Live at Park MGM",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Gene Farris",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-04",
+   "venue": "Bauhaus Houston",
+   "url": "https://oazis.app/en/event/gene-farris-houston-2026-12-04-2",
+   "similarTo": [
+    "Diplo",
+    "Deadmau5"
+   ],
+   "why": "Chicago house veteran, house and tech house all night"
+  },
+  {
+   "artist": "Chris Lorenzo",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-04",
+   "venue": "Ductwork Houston",
+   "url": "https://houstontxconcerts.com/december/",
+   "similarTo": [
+    "Diplo"
+   ],
+   "why": "Bass house DJ, big club show like Diplo"
+  },
+  {
+   "artist": "Michael Yo",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-04",
+   "venue": "Punch Line Houston",
+   "url": "https://onestowatch.com/live/best-houston-concerts-this-weekend/",
+   "tickets": "https://www.punchlinehtx.com/",
+   "similarTo": [
+    "Bill burr",
+    "Jim jefferies"
+   ],
+   "why": "American stand-up in a comedy club"
+  },
+  {
+   "artist": "Jim Jefferies",
+   "city": "Calgary",
+   "date": "2026-12-05",
+   "venue": "Southern Alberta Jubilee Auditorium",
+   "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Highland",
+   "date": "2026-12-05",
+   "venue": "Yaamava' Theater",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Michael Blaustein",
+   "city": "Toronto",
+   "date": "2026-12-05",
+   "venue": "Meridian Hall",
+   "iata": "YYZ",
+   "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+  },
+  {
+   "artist": "Sullivan King",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-05",
+   "venue": "Ductwork Houston",
+   "url": "https://discopresents.com/genre/techno",
+   "similarTo": [
+    "Slipknot",
+    "Linkin park",
+    "Deadmau5"
+   ],
+   "why": "Metal guitar over bass music: heavy like Slipknot, electronic like Deadmau5"
+  },
+  {
+   "artist": "FOVOS",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-05",
+   "venue": "Bauhaus Houston",
+   "url": "https://19hz.info/eventlisting_Texas.php",
+   "similarTo": [
+    "Boris brejcha",
+    "Gesaffelstein"
+   ],
+   "why": "Big-room techno and tech house club night, 10pm-4am"
+  },
+  {
+   "artist": "Michael Yo",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-05",
+   "venue": "Punch Line Houston (7pm and 9:15pm)",
+   "url": "https://comedy.tickets/city/houston/",
+   "tickets": "https://www.punchlinehtx.com/",
+   "similarTo": [
+    "Bill burr",
+    "Jim jefferies"
+   ],
+   "why": "American stand-up in a comedy club"
+  },
+  {
+   "artist": "Bruce Bruce",
+   "city": "Houston",
+   "iata": "IAH",
+   "date": "2026-12-05",
+   "venue": "Houston Improv (7pm and 9:30pm)",
+   "url": "https://revel.show/houston/events/bruce-bruce-ZVwmG6WE7G9LcfPHhmYz7UJM",
+   "similarTo": [
+    "Bill burr",
+    "Matt riffe"
+   ],
+   "why": "Veteran American stand-up, crowd-work heavy like Matt Rife"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Highland",
+   "date": "2026-12-06",
+   "venue": "Yaamava' Theater",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-10",
+   "venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-11",
+   "venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Michael Blaustein",
+   "city": "Bakersfield",
+   "date": "2026-12-11",
+   "venue": "Fox Theater",
+   "url": "https://www.rateyourseats.com/tickets/michael-blaustein"
+  },
+  {
+   "artist": "Anyma",
+   "city": "Paris",
+   "date": "2026-12-12",
+   "venue": "Paris La Défense Arena",
+   "iata": "CDG",
+   "url": "https://www.anyma.com/paris"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-12",
+   "venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Michael Blaustein",
+   "city": "San Luis Obispo",
+   "date": "2026-12-12",
+   "venue": "Fremont Theater",
+   "url": "https://www.rateyourseats.com/tickets/michael-blaustein"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-17",
+   "venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-18",
+   "venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Fort Worth",
+   "date": "2026-12-18",
+   "venue": "Ariat Arena (special taping)",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Anthony Jeselnik",
+   "city": "Phoenix",
+   "date": "2026-12-19",
+   "venue": "Celebrity Theatre"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2026-12-19",
+   "venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
+   "iata": "CDG",
+   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
+  },
+  {
+   "artist": "Jim Jefferies",
+   "city": "Hamilton",
+   "date": "2026-12-19",
+   "venue": "FirstOntario Concert Hall",
+   "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Fort Worth",
+   "date": "2026-12-19",
+   "venue": "Ariat Arena (special taping)",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Phoenix",
+   "date": "2026-12-26",
+   "venue": "Mortgage Matchup Center",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Phoenix",
+   "date": "2026-12-27",
+   "venue": "Mortgage Matchup Center",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "New Orleans",
+   "date": "2026-12-30",
+   "venue": "Smoothie King Center",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Chicago",
+   "date": "2027-01-07",
+   "venue": "United Center",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Knoxville",
+   "date": "2027-01-08",
+   "venue": "Food City Center",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Deadmau5",
+   "city": "Los Angeles",
+   "date": "2027-01-09",
+   "venue": "Reframe Studios (resale listing, to confirm)",
+   "iata": "LAX"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Memphis",
+   "date": "2027-01-09",
+   "venue": "FedExForum",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Huntsville",
+   "date": "2027-01-10",
+   "venue": "Propst Arena",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Marseille",
+   "date": "2027-01-15",
+   "venue": "Théâtre L'Art Dû",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Michael Blaustein",
+   "city": "Atlanta",
+   "date": "2027-01-15",
+   "venue": "Atlanta Symphony Hall",
+   "iata": "ATL",
+   "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Rio de Janeiro",
+   "date": "2027-01-15",
+   "venue": "Maracanã Stadium",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Marseille",
+   "date": "2027-01-16",
+   "venue": "Théâtre L'Art Dû",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Michael Blaustein",
+   "city": "Columbia",
+   "date": "2027-01-16",
+   "venue": "Township Auditorium",
+   "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Besancon",
+   "date": "2027-01-21",
+   "venue": "Le Scènacle",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Sydney",
+   "date": "2027-01-22",
+   "venue": "Accor Stadium",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Antwerp",
+   "date": "2027-01-23",
+   "venue": "Lotto Arena",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Melbourne",
+   "date": "2027-01-27",
+   "venue": "Marvel Stadium",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Deadmau5",
+   "city": "Montreal",
+   "date": "2027-01-30",
+   "venue": "Old Port of Montreal (resale listing, to confirm)",
+   "iata": "YUL"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Brisbane",
+   "date": "2027-02-01",
+   "venue": "Suncorp Stadium",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Simple Plan",
+   "city": "Toronto",
+   "date": "2027-02-05",
+   "venue": "Scotiabank Arena",
+   "iata": "YYZ",
+   "url": "https://www.jambase.com/show/simple-plan-scotiabank-arena-20270205"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Wellington",
+   "date": "2027-02-07",
+   "venue": "Hnry Stadium",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Toulon",
+   "date": "2027-02-12",
+   "venue": "Théâtre Le Colbert",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Simple Plan",
+   "city": "Montreal",
+   "date": "2027-02-12",
+   "venue": "Centre Bell",
+   "iata": "YUL",
+   "url": "https://www.jambase.com/show/simple-plan-centre-bell-20270212"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Nice",
+   "date": "2027-02-13",
+   "venue": "Théâtre de la Cité",
+   "iata": "NCE",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Strasbourg",
+   "date": "2027-02-17",
+   "venue": "Le Point d'Eau, Ostwald",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Barcelona",
+   "date": "2027-02-27",
+   "venue": "Olimpic Arena",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Deadmau5",
+   "city": "Austin",
+   "date": "2027-03-13",
+   "venue": "United Heritage Hall (resale listing, to confirm)"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Lisbon",
+   "date": "2027-03-19",
+   "venue": "MEO Arena",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Paris",
+   "date": "2027-03-24",
+   "venue": "Théâtre des Mathurins",
+   "iata": "CDG",
+   "url": "https://75.agendaculturel.fr/theatre/guillaume-guisset-en-spectacle.html"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Nantes",
+   "date": "2027-04-02",
+   "venue": "Sémaphore, Espace Beaulieu",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "New York",
+   "date": "2027-04-09",
+   "venue": "Radio City Music Hall",
+   "iata": "JFK",
+   "url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Chicago",
+   "date": "2027-04-12",
+   "venue": "United Center",
+   "url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
+  },
+  {
+   "artist": "Anthony Jeselnik",
+   "city": "Washington",
+   "date": "2027-04-15",
+   "venue": "Warner Theatre"
+  },
+  {
+   "artist": "Anthony Jeselnik",
+   "city": "Washington",
+   "date": "2027-04-16",
+   "venue": "Warner Theatre"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Sao Paulo",
+   "date": "2027-04-16",
+   "venue": "Tokio Marine Hall",
+   "iata": "GRU",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Buenos Aires",
+   "date": "2027-04-18",
+   "venue": "Estadio Obras",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Santiago",
+   "date": "2027-04-20",
+   "venue": "Teatro Caupolican",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Quito",
+   "date": "2027-04-23",
+   "venue": "Arena Bicentenario",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Vienna",
+   "date": "2027-04-24",
+   "venue": "Wiener Stadthalle",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Toulouse",
+   "date": "2027-04-25",
+   "venue": "La Cabane",
+   "iata": "TLS",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Bogota",
+   "date": "2027-04-25",
+   "venue": "El Corazon de Bogota",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "San Jose",
+   "date": "2027-04-28",
+   "venue": "Palacio de los Deportes, Heredia",
+   "iata": "SJO",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Paris",
+   "date": "2027-04-30",
+   "venue": "Accor Arena",
+   "iata": "CDG",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Mexico City",
+   "date": "2027-04-30",
+   "venue": "Pepsi Center",
+   "iata": "MEX",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Miami",
+   "date": "2027-05-06",
+   "venue": "Fillmore Miami Beach",
+   "iata": "MIA",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Metallica",
+   "city": "Vancouver",
+   "date": "2027-05-08",
+   "venue": "BC Place",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Daytona Beach",
+   "date": "2027-05-08",
+   "venue": "Welcome to Rockville",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "New York",
+   "date": "2027-05-10",
+   "venue": "Brooklyn Paramount",
+   "iata": "JFK",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Papa Roach",
+   "city": "Biloxi",
+   "date": "2027-05-11",
+   "venue": "Mississippi Coast Coliseum",
+   "url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Montreal",
+   "date": "2027-05-12",
+   "venue": "MTELUS",
+   "iata": "YUL",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Metallica",
+   "city": "San Diego",
+   "date": "2027-05-13",
+   "venue": "Snapdragon Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Papa Roach",
+   "city": "Atlanta",
+   "date": "2027-05-13",
+   "venue": "Ameris Bank Amphitheatre, Alpharetta",
+   "iata": "ATL",
+   "url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+  },
+  {
+   "artist": "Papa Roach",
+   "city": "Tampa",
+   "date": "2027-05-15",
+   "venue": "MIDFLORIDA Credit Union Amphitheatre",
+   "url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Columbus",
+   "date": "2027-05-15",
+   "venue": "Sonic Temple",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Denver",
+   "date": "2027-05-17",
+   "venue": "Fillmore Auditorium",
+   "iata": "DEN",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Metallica",
+   "city": "El Paso",
+   "date": "2027-05-18",
+   "venue": "Sun Bowl Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "San Francisco",
+   "date": "2027-05-19",
+   "venue": "Regency Ballroom",
+   "iata": "SFO",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Till Lindemann",
+   "city": "Los Angeles",
+   "date": "2027-05-21",
+   "venue": "The Wiltern",
+   "iata": "LAX",
+   "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
+   "similarTo": [
+    "Rammstein"
+   ]
+  },
+  {
+   "artist": "Metallica",
+   "city": "San Antonio",
+   "date": "2027-05-22",
+   "venue": "Alamodome",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Fayetteville",
+   "date": "2027-05-26",
+   "venue": "Razorback Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Le Mans",
+   "date": "2027-05-28",
+   "venue": "Comédie Le Mans",
+   "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Kansas City",
+   "date": "2027-05-29",
+   "venue": "Arrowhead Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Raleigh",
+   "date": "2027-06-02",
+   "venue": "Carter-Finley Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Indianapolis",
+   "date": "2027-06-05",
+   "venue": "Lucas Oil Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Los Angeles",
+   "date": "2027-06-05",
+   "venue": "Rose Bowl, Pasadena",
+   "iata": "LAX",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Los Angeles",
+   "date": "2027-06-06",
+   "venue": "Rose Bowl, Pasadena",
+   "iata": "LAX",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Buffalo",
+   "date": "2027-06-08",
+   "venue": "Highmark Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Los Angeles",
+   "date": "2027-06-10",
+   "venue": "Rose Bowl, Pasadena",
+   "iata": "LAX",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Madison",
+   "date": "2027-06-12",
+   "venue": "Camp Randall Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "System of a Down",
+   "city": "Los Angeles",
+   "date": "2027-06-12",
+   "venue": "Rose Bowl, Pasadena",
+   "iata": "LAX",
+   "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Cleveland",
+   "date": "2027-06-15",
+   "venue": "Huntington Bank Field",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Papa Roach",
+   "city": "Phoenix",
+   "date": "2027-06-16",
+   "venue": "Talking Stick Resort Amphitheatre",
+   "url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Boston",
+   "date": "2027-06-18",
+   "venue": "Boch Center Wang Theatre",
+   "iata": "BOS",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Metallica",
+   "city": "Salt Lake City",
+   "date": "2027-06-19",
+   "venue": "Rice-Eccles Stadium",
+   "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Zagreb",
+   "date": "2027-06-19",
+   "venue": "Arena Zagreb",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Newark",
+   "date": "2027-06-23",
+   "venue": "New Jersey Performing Arts Center",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "New York",
+   "date": "2027-06-24",
+   "venue": "Beacon Theatre",
+   "iata": "JFK",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Papa Roach",
+   "city": "Sacramento",
+   "date": "2027-06-24",
+   "venue": "Golden 1 Center",
+   "url": "https://www.ticketnews.com/2026/10/papa-roach-announces-2027-u-s-tour-with-ice-nine-kills/"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Amsterdam",
+   "date": "2027-07-02",
+   "venue": "AFAS Live",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "London",
+   "date": "2027-07-03",
+   "venue": "Wembley Stadium",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Washington",
+   "date": "2027-07-16",
+   "venue": "Nationals Park",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Matt Rife",
+   "city": "Columbus",
+   "date": "2027-07-17",
+   "venue": "Ohio Stadium",
+   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Zurich",
+   "date": "2027-07-17",
+   "venue": "Hallenstadion",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "New York",
+   "date": "2027-07-18",
+   "venue": "Citi Field, Queens",
+   "iata": "JFK",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Montreal",
+   "date": "2027-07-21",
+   "venue": "Parc Jean-Drapeau",
+   "iata": "YUL",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Toronto",
+   "date": "2027-07-23",
+   "venue": "Rogers Stadium",
+   "iata": "YYZ",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Chicago",
+   "date": "2027-07-25",
+   "venue": "Soldier Field",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Hershey",
+   "date": "2027-07-28",
+   "venue": "Hersheypark Stadium",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Boston",
+   "date": "2027-07-31",
+   "venue": "Fenway Park",
+   "iata": "BOS",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Nashville",
+   "date": "2027-08-03",
+   "venue": "FirstBank Stadium",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Houston",
+   "date": "2027-08-06",
+   "venue": "Daikin Park",
+   "iata": "IAH",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Denver",
+   "date": "2027-08-09",
+   "venue": "Dick's Sporting Goods Park, Commerce City",
+   "iata": "DEN",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Los Angeles",
+   "date": "2027-08-13",
+   "venue": "SoFi Stadium, Inglewood",
+   "iata": "LAX",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Toronto",
+   "date": "2027-08-14",
+   "venue": "Scotiabank Arena",
+   "iata": "YYZ",
+   "url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "San Francisco",
+   "date": "2027-08-15",
+   "venue": "Golden Gate Park",
+   "iata": "SFO",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Phoenix",
+   "date": "2027-08-18",
+   "venue": "Chase Field",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Ricky Gervais",
+   "city": "Stockholm",
+   "date": "2027-08-28",
+   "venue": "Avicii Arena",
+   "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Sao Paulo",
+   "date": "2027-09-04",
+   "venue": "The Town",
+   "iata": "GRU",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Buenos Aires",
+   "date": "2027-09-08",
+   "venue": "Estadio Huracán",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Santiago",
+   "date": "2027-09-12",
+   "venue": "Estadio Nacional",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Lima",
+   "date": "2027-09-14",
+   "venue": "Estadio Nacional",
+   "iata": "LIM",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Chicago",
+   "date": "2027-09-16",
+   "venue": "The Chicago Theatre",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Slipknot",
+   "city": "Bogota",
+   "date": "2027-09-16",
+   "venue": "Vive Claro",
+   "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Minneapolis",
+   "date": "2027-09-18",
+   "venue": "Mystic Lake Casino, Prior Lake",
+   "iata": "MSP",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Tampa",
+   "date": "2027-10-02",
+   "venue": "Straz Center",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Miami",
+   "date": "2027-10-03",
+   "venue": "Hard Rock Live, Hollywood FL",
+   "iata": "MIA",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Austin",
+   "date": "2027-10-06",
+   "venue": "United Heritage Hall",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Dallas",
+   "date": "2027-10-07",
+   "venue": "Texas Trust CU Theatre, Grand Prairie",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Nashville",
+   "date": "2027-10-09",
+   "venue": "Ryman Auditorium",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Atlanta",
+   "date": "2027-10-10",
+   "venue": "Atlanta Symphony Hall",
+   "iata": "ATL",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "San Francisco",
+   "date": "2027-11-03",
+   "venue": "The Masonic",
+   "iata": "SFO",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Los Angeles",
+   "date": "2027-11-10",
+   "venue": "The Wiltern",
+   "iata": "LAX",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Las Vegas",
+   "date": "2027-11-11",
+   "venue": "Encore Theater, Wynn (also 12 and 13 Nov)",
+   "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  }
+ ]
 }
