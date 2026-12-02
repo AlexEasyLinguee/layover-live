@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layover Live</title>
+<meta name="theme-color" content="#0a0f15">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Layover Live">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* One world, by choice: the night of a show. Each stay is a boarding pass, each show a ticket stub torn along a dashed line. Amber stage light is the only loud colour. */
+:root{
+  color-scheme:dark;
+  --bg:#0a0f15; --card:#131b25; --card2:#1b2633; --ink:#f1ece3; --muted:#8d9bab; --line:#283548;
+  --amp:#ffb224; --amp-ink:#1b1200; --pink:#ff7aa8; --green:#49d6a0;
+  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --mono:"DM Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px 104px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 4px}
+.logo{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+.logo i{font-style:normal;color:var(--amp)}
+.status{font-family:var(--mono);font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px;text-transform:uppercase;letter-spacing:.06em}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.status.on::before{background:var(--green)}
+main{display:flex;flex-direction:column;gap:14px;padding-top:12px}
+h2{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:.04em;text-transform:uppercase;margin:14px 0 0;line-height:1;text-wrap:balance}
+p{margin:0}
+.hint{color:var(--muted);font-size:14px}
+.note{font-size:14px;color:var(--ink);border-left:3px solid var(--amp);padding:2px 0 2px 10px}
+
+/* hero */
+.hero{position:relative;padding:18px 0 6px;display:flex;flex-direction:column;gap:2px;animation:rise .5s ease-out both}
+@keyframes rise{from{transform:translateY(10px);opacity:.3}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.hero{animation:none}}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amp)}
+.hero .big{font-family:var(--display);font-weight:800;font-size:clamp(88px,30vw,150px);line-height:.82;letter-spacing:.01em;margin-left:-3px}
+.hero .line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-top:8px}
+.hero .city{font-size:20px;font-weight:600}
+.hero .when{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.hero .sum{margin-top:10px;font-size:15px}
+.hero .sum b{color:var(--amp)}
+
+/* boarding pass */
+.pass{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pass-head{display:flex;align-items:center;gap:14px;padding:14px 16px}
+.pass .code{font-family:var(--display);font-weight:800;font-size:44px;line-height:.9;letter-spacing:.02em;min-width:78px}
+.pass .where{min-width:0;flex:1}
+.pass .city{font-weight:600;overflow-wrap:anywhere}
+.pass .when{font-family:var(--mono);font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pass .count{font-family:var(--mono);font-size:12px;color:var(--amp-ink);background:var(--amp);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pass .count.zero{background:transparent;color:var(--muted);border:1px solid var(--line)}
+.tear{height:0;border-top:2px dashed var(--line);margin:0 -1px;position:relative}
+.tear::before,.tear::after{content:"";position:absolute;top:-9px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.tear::before{left:-9px}.tear::after{right:-9px}
+.empty{padding:14px 16px;color:var(--muted);font-size:14px}
+
+/* show row: ticket stub */
+.shows{display:flex;flex-direction:column}
+.show{display:grid;grid-template-columns:58px 1fr;gap:0;border-top:1px solid var(--line)}
+.shows .show:first-child{border-top:0}
+.stub{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:12px 0;border-right:2px dashed var(--line)}
+.stub .day{font-family:var(--display);font-weight:800;font-size:30px;line-height:.9}
+.stub .mon{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--muted)}
+.show .body{padding:11px 14px;min-width:0;display:flex;flex-direction:column;gap:3px}
+.show .title{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.show .meta{color:var(--muted);font-size:13.5px;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:3px}
+.tags:empty{display:none}
+.links{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:6px}
+.links a{font-size:13px;color:var(--muted)}
+.links a.tix{color:var(--amp-ink);background:var(--amp);text-decoration:none;font-weight:600;border-radius:8px;padding:5px 11px}
+.pill{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+.pill.yours{background:var(--amp);color:var(--amp-ink)}
+.pill.similar{border-color:var(--pink);color:var(--pink)}
+.pill.net{border-color:var(--green);color:var(--green)}
+.pill.home{border-color:var(--ink);color:var(--ink)}
+
+/* artist badge: original monogram, tinted from the name; shape says band, DJ or comedian */
+.av{--h:40;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:.02em;line-height:1;text-transform:uppercase;color:hsl(var(--h) 85% 78%);background:hsl(var(--h) 42% 20%);border:1.5px solid hsl(var(--h) 60% 46%);border-radius:10px}
+.av.l3{font-size:15px}.av.l4{font-size:12.5px}
+.av.band{border-radius:7px;transform:rotate(-5deg)}
+.av.dj{border-radius:50%;box-shadow:inset 0 0 0 4px hsl(var(--h) 42% 20%),inset 0 0 0 5px hsl(var(--h) 60% 46%)}
+.av.comedian{border-radius:50% 50% 50% 5px}
+.av.sm{width:26px;height:26px;font-size:11.5px;border-width:1px}
+.av.sm.l3{font-size:9.5px}.av.sm.l4{font-size:8px}
+.av.sm.dj{box-shadow:inset 0 0 0 2px hsl(var(--h) 42% 20%),inset 0 0 0 3px hsl(var(--h) 60% 46%)}
+.show .title{display:flex;align-items:center;gap:9px}
+/* stats + controls */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--display);font-weight:800;font-size:34px;line-height:.9}
+.stat.hot b{color:var(--amp)}
+.stat span{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;color:var(--muted);border-radius:999px;padding:7px 14px;font-family:var(--body);font-weight:600;font-size:14px;text-transform:none;letter-spacing:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink);cursor:pointer}
+.toggle input{width:18px;height:18px;accent-color:var(--amp)}
+.month{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amp);margin:10px 0 -4px}
+
+/* artist accordion */
+details.artist{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+details.artist summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:13px 16px}
+details.artist summary::-webkit-details-marker{display:none}
+details.artist .name{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.03em;text-transform:uppercase;line-height:1;overflow-wrap:break-word}
+details.artist .next{font-size:13px;color:var(--muted);margin-top:3px}
+details.artist .grow{flex:1;min-width:0}
+details.artist .chev{color:var(--muted);font-family:var(--mono);transition:transform .15s}
+details.artist[open] .chev{transform:rotate(90deg)}
+details.artist[open] summary{border-bottom:2px dashed var(--line)}
+.quiet{background:transparent;border:1px dashed var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+
+/* forms */
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pad{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+form.inline,.inline{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
+label{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:5px;flex:1 1 140px;min-width:0}
+input[type=text],input[type=date],select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-width:0}
+input[type=file]{font:inherit;color:var(--muted);max-width:100%}
+textarea{min-height:76px;resize:vertical}
+button{font-family:var(--body);font-weight:600;font-size:15px;border:1px solid var(--amp);background:var(--amp);color:var(--amp-ink);border-radius:10px;padding:10px 16px;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button.x{border:0;background:transparent;color:var(--muted);padding:4px 8px;font-size:20px;line-height:1}
+:focus-visible{outline:2px solid var(--amp);outline-offset:2px}
+.taste{display:grid;grid-template-columns:auto auto 1fr auto;gap:10px;align-items:center;padding:10px 12px 10px 8px;border-top:1px solid var(--line)}
+.taste:first-child{border-top:0}
+.taste .fields{display:flex;flex-direction:column;gap:6px;min-width:0}
+.taste input[type=text]{border-color:transparent;background:transparent;padding:4px 6px;font-weight:600}
+.taste input[type=text]:focus{border-color:var(--line);background:var(--bg)}
+.taste select{padding:4px 6px;font-size:13px;color:var(--muted);width:auto;border-color:transparent;background:transparent}
+button.star{border:0;background:transparent;font-size:24px;line-height:1;padding:6px;color:var(--line)}
+button.star[aria-pressed="true"]{color:var(--amp)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:999px;padding:2px 2px 2px 11px;font-size:13.5px;background:var(--bg)}
+details.fold summary{cursor:pointer;font-weight:600;padding:14px 16px}
+.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.stay{display:grid;grid-template-columns:58px 1fr auto;gap:10px;align-items:center;padding:10px 8px 10px 14px;border-top:1px solid var(--line)}
+.stay:first-child{border-top:0}
+.stay .c{font-family:var(--display);font-weight:800;font-size:26px;line-height:1}
+
+/* bottom nav */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+nav .in{max-width:620px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);padding:6px 8px 10px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 2px;text-decoration:none;color:var(--muted);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+nav a::before{content:"";width:22px;height:3px;border-radius:2px;background:transparent}
+nav a[aria-current="page"]{color:var(--ink)}
+nav a[aria-current="page"]::before{background:var(--amp)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Layover<i>Live</i></div>
+    <div class="status" id="status">Loading</div>
+  </header>
+  <main id="main"></main>
+</div>
+<nav id="nav"><div class="in">
+  <a href="#layovers">Layovers</a>
+  <a href="#must-see">Must-see</a>
+  <a href="#tastes">Tastes</a>
+  <a href="#roster">Roster</a>
+</div></nav>
+<script>
+
+const AP_RAW="CDG:Paris,ORY:Paris,LHR:London,LGW:London,LCY:London,STN:London,JFK:New York,EWR:New York,LGA:New York,LAX:Los Angeles,SFO:San Francisco,ORD:Chicago,MIA:Miami,BOS:Boston,IAD:Washington,DCA:Washington,ATL:Atlanta,IAH:Houston,DFW:Dallas,DEN:Denver,SEA:Seattle,DTW:Detroit,MSP:Minneapolis,LAS:Las Vegas,PHX:Phoenix,MCO:Orlando,HNL:Honolulu,SAN:San Diego,AUS:Austin,RDU:Raleigh,PHL:Philadelphia,SLC:Salt Lake City,TPA:Tampa,MSY:New Orleans,BNA:Nashville,PDX:Portland,CLT:Charlotte,YUL:Montreal,YYZ:Toronto,YVR:Vancouver,YOW:Ottawa,YQB:Quebec,MEX:Mexico City,CUN:Cancun,BOG:Bogota,LIM:Lima,SCL:Santiago,EZE:Buenos Aires,GRU:Sao Paulo,GIG:Rio de Janeiro,FOR:Fortaleza,UIO:Quito,PTY:Panama City,SJO:San Jose,HAV:Havana,PUJ:Punta Cana,SDQ:Santo Domingo,SXM:Sint Maarten,PTP:Pointe-a-Pitre,FDF:Fort-de-France,CAY:Cayenne,PPT:Papeete,HND:Tokyo,NRT:Tokyo,KIX:Osaka,ICN:Seoul,PEK:Beijing,PKX:Beijing,PVG:Shanghai,CAN:Guangzhou,SZX:Shenzhen,TFU:Chengdu,HKG:Hong Kong,TPE:Taipei,SIN:Singapore,BKK:Bangkok,HKT:Phuket,SGN:Ho Chi Minh City,HAN:Hanoi,MNL:Manila,CGK:Jakarta,DPS:Bali,KUL:Kuala Lumpur,DEL:Delhi,BOM:Mumbai,BLR:Bangalore,MLE:Male,CMB:Colombo,DXB:Dubai,AUH:Abu Dhabi,DOH:Doha,RUH:Riyadh,TLV:Tel Aviv,BEY:Beirut,CAI:Cairo,IST:Istanbul,JNB:Johannesburg,CPT:Cape Town,NBO:Nairobi,ZNZ:Zanzibar,DAR:Dar es Salaam,DSS:Dakar,ABJ:Abidjan,LOS:Lagos,ACC:Accra,FIH:Kinshasa,DLA:Douala,NSI:Yaounde,LBV:Libreville,BZV:Brazzaville,LAD:Luanda,CMN:Casablanca,TUN:Tunis,ALG:Algiers,MRU:Mauritius,RUN:La Reunion,NLU:Mexico City,GDL:Guadalajara,JIB:Djibouti,SSG:Malabo,TNR:Antananarivo,SYD:Sydney,MEL:Melbourne,AKL:Auckland,AMS:Amsterdam,FRA:Frankfurt,MUC:Munich,BER:Berlin,MAD:Madrid,BCN:Barcelona,FCO:Rome,MXP:Milan,ZRH:Zurich,GVA:Geneva,LIS:Lisbon,DUB:Dublin,VIE:Vienna,CPH:Copenhagen,ARN:Stockholm,OSL:Oslo,ATH:Athens,BRU:Brussels,TLS:Toulouse,NCE:Nice,LYS:Lyon,MRS:Marseille,BOD:Bordeaux,PRG:Prague,BUD:Budapest,WAW:Warsaw,KRK:Krakow,HEL:Helsinki,GOT:Gothenburg,BGO:Bergen,RIX:Riga,TLL:Tallinn,VNO:Vilnius,KEF:Reykjavik,EDI:Edinburgh,GLA:Glasgow,MAN:Manchester,BHX:Birmingham,NCL:Newcastle,BRS:Bristol,BFS:Belfast,ORK:Cork,HAM:Hamburg,DUS:Dusseldorf,CGN:Cologne,STR:Stuttgart,NUE:Nuremberg,HAJ:Hanover,LEJ:Leipzig,BRE:Bremen,BSL:Basel,LUX:Luxembourg,VCE:Venice,NAP:Naples,BLQ:Bologna,FLR:Florence,LIN:Milan,TRN:Turin,CTA:Catania,PMO:Palermo,BRI:Bari,OPO:Porto,FAO:Faro,AGP:Malaga,SVQ:Seville,VLC:Valencia,BIO:Bilbao,PMI:Palma,IBZ:Ibiza,OTP:Bucharest,SOF:Sofia,BEG:Belgrade,ZAG:Zagreb,SPU:Split,DBV:Dubrovnik,LJU:Ljubljana,SKG:Thessaloniki,HER:Heraklion,RAK:Marrakech,NTE:Nantes,LIL:Lille,SXB:Strasbourg,MPL:Montpellier,RNS:Rennes,BES:Brest,BIQ:Biarritz,AJA:Ajaccio,BIA:Bastia";
+const AP={};AP_RAW.split(',').forEach(p=>{const i=p.indexOf(':');AP[p.slice(0,i)]=p.slice(i+1)});
+const ALIAS={londres:'london',lisbonne:'lisbon',pekin:'beijing',singapour:'singapore','le caire':'cairo','le cap':'cape town',mexico:'mexico city',athenes:'athens',vienne:'vienna',bruxelles:'brussels',francfort:'frankfurt',barcelone:'barcelona',denpasar:'bali',nyc:'new york','new york city':'new york',la:'los angeles',alger:'algiers',copenhague:'copenhagen',varsovie:'warsaw',moscou:'moscow','ile maurice':'mauritius',tokio:'tokyo','washington dc':'washington','washington d c':'washington',cologne:'cologne',koln:'cologne',munchen:'munich',prag:'prague',wien:'vienna',milano:'milan',roma:'rome',lisboa:'lisbon',venise:'venice',florence:'florence',naples:'naples',seville:'seville',varsovie:'warsaw',cracovie:'krakow',edimbourg:'edinburgh',hambourg:'hamburg',geneve:'geneva',bale:'basel'};
+const norm=s=>{const n=String(s==null?'':s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();return ALIAS[n]||n};
+const resolveCity=v=>{const t=String(v||'').trim();return /^[A-Za-z]{3}$/.test(t)&&AP[t.toUpperCase()]?AP[t.toUpperCase()]:t};
+const iataFor=city=>{const c=norm(city);for(const k in AP)if(norm(AP[k])===c)return k;return ''};
+const todayStr=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const fmt=d=>{const x=new Date(d+'T12:00:00');return isNaN(x)?String(d):x.toLocaleDateString('en-GB',{day:'numeric',month:'short'})};
+const fmtY=d=>{const x=new Date(d+'T12:00:00');return isNaN(x)?String(d):x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
+
+function h(tag,attrs,...kids){const e=document.createElement(tag);if(attrs)for(const k in attrs){const v=attrs[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(k==='value')e.value=v;else if(k==='checked')e.checked=!!v;else e.setAttribute(k,v===true?'':v)}
+  for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
+
+/* ---------- state ---------- */
+const LS='layover-live-v1';
+let state={airline:'',home:'',interests:[],network:[],stays:[],updatedAt:''};
+let events=[],meta={},db=null,user=null,uid=null,canSync=false,isOwner=false,loaded=false,catalogNote='';
+const clean=d=>({airline:String(d.airline||''),home:String(d.home||''),interests:Array.isArray(d.interests)?d.interests.filter(x=>x&&x.name).map(x=>({name:String(x.name),type:String(x.type||'band'),must:!!x.must})):[],network:Array.isArray(d.network)?d.network.map(String):[],stays:Array.isArray(d.stays)?d.stays.filter(x=>x&&x.city&&x.from).map(x=>({city:String(x.city),iata:String(x.iata||''),from:String(x.from),to:String(x.to||x.from)})):[],updatedAt:String(d.updatedAt||'')});
+try{const raw=localStorage.getItem(LS);if(raw)state=clean(JSON.parse(raw))}catch(e){}
+
+let saveTimer=null,saving=Promise.resolve();
+function commit(){state.updatedAt=new Date().toISOString();try{localStorage.setItem(LS,JSON.stringify(state))}catch(e){}
+  clearTimeout(saveTimer);saveTimer=setTimeout(pushRemote,800);render()}
+function pushRemote(){if(!db||!uid||!canSync)return;const body=JSON.parse(JSON.stringify(state));
+  saving=saving.then(()=>db.doc('crew/'+uid).set(body)).catch(e=>{if(e&&e.code==='invalid_argument'){canSync=false;renderStatus()}})}
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r({code:'timeout'}),ms))]);
+
+async function loadEvents(){if(!db)return;try{const qs=await withTimeout(db.collection('events').limit(1000).get(),10000);events=[];meta={};
+    qs.docs.forEach(d=>{const x=d.data();if(!x)return;if(d.id==='_meta')meta=JSON.parse(JSON.stringify(x));else if(x.artist&&x.date&&x.city)events.push(x)});catalogNote=''}
+  catch(e){catalogNote='The show catalogue could not be reached. Try Refresh in a moment.'}}
+
+async function boot(){render();
+  try{if(window.claude&&claude.use){[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+      if(user){uid=await user.id();isOwner=(await user.isOwner())??false}
+      if(db&&uid){try{const snap=await withTimeout(db.doc('crew/'+uid).get(),10000);
+          if(snap.exists){const d=clean(snap.data());if(d.updatedAt>=state.updatedAt)state=d}canSync=true}catch(e){}}
+      await loadEvents()}}catch(e){}
+  if(!db){try{const r=await fetch('events.json',{cache:'no-store'});if(r.ok){const j=await r.json();events=(Array.isArray(j.events)?j.events:[]).filter(x=>x&&x.artist&&x.date&&x.city);meta={lastRun:j.lastRun||''}}}catch(e){}}
+  loaded=true;render()}
+
+/* ---------- matching ---------- */
+const inCity=(e,c)=>norm(e.city)===c||(e.iata&&AP[String(e.iata).toUpperCase()]&&norm(AP[String(e.iata).toUpperCase()])===c);
+const mySet=()=>new Set(state.interests.map(i=>norm(i.name)));
+const upcomingStays=()=>state.stays.filter(s=>s.to>=todayStr()).sort((a,b)=>a.from<b.from?-1:1);
+function kindOf(e,mine){if(mine.has(norm(e.artist)))return 'yours';if(Array.isArray(e.similarTo)&&e.similarTo.some(n=>mine.has(norm(n))))return 'similar';return ''}
+function showsForStay(s,mine){const c=norm(s.city);return events.filter(e=>e.date>=s.from&&e.date<=s.to&&inCity(e,c)).map(e=>({e,k:kindOf(e,mine)})).filter(x=>x.k).sort((a,b)=>a.k===b.k?(a.e.date<b.e.date?-1:1):(a.k==='yours'?-1:1))}
+const isAway=d=>state.stays.some(s=>d>=s.from&&d<=s.to&&norm(s.city)!==norm(state.home));
+
+
+/* ---------- shared pieces ---------- */
+const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+const dparts=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(d))||[];return {y:m[1]||'',m:MON[(+m[2]||1)-1],d:String(+m[3]||'')}};
+const daysTo=d=>Math.round((new Date(d+'T12:00:00')-new Date(todayStr()+'T12:00:00'))/864e5);
+const range=s=>s.from===s.to?fmt(s.from):fmt(s.from)+' – '+fmt(s.to);
+const pill=(k,t)=>h('span',{class:'pill '+k},t);
+function initials(name){const w=norm(name).split(' ').filter(Boolean);if(!w.length)return '?';return w.length===1?w[0].slice(0,2):w.slice(0,4).map(x=>x[0]).join('')}
+function typeOf(e){const by=n=>state.interests.find(i=>norm(i.name)===norm(n));const it=by(e.artist)||(Array.isArray(e.similarTo)?e.similarTo.map(by).find(Boolean):null);return it?it.type:'band'}
+function avatar(name,type,sm){const ini=initials(name);let x=7;for(const c of norm(name))x=(x*31+c.charCodeAt(0))%3600;const a=h('span',{class:'av '+(['band','dj','comedian'].includes(type)?type:'other')+(sm?' sm':'')+(ini.length>2?' l'+ini.length:''),'aria-hidden':'true'},ini);a.style.setProperty('--h',String(x%360));return a}
+function reach(e){if(state.stays.some(s=>e.date>=s.from&&e.date<=s.to&&inCity(e,norm(s.city))))return 'stay';const home=norm(state.home);if(home&&inCity(e,home))return 'home';if(state.network.some(n=>inCity(e,norm(n))))return 'net';return ''}
+const REACH={stay:['yours','You’re there'],home:['home','Home'],net:['net','On your network']};
+const reachPill=r=>r?pill(REACH[r][0],REACH[r][1]):null;
+function showRow(e,pills,sub){const p=dparts(e.date),url=typeof e.url==='string'&&e.url.startsWith('https://')?e.url:null,tix=typeof e.tickets==='string'&&e.tickets.startsWith('https://')?e.tickets:null,find='https://www.google.com/search?q='+encodeURIComponent([e.artist,e.city,fmtY(e.date),'tickets'].join(' ')),thisY=String(new Date().getFullYear());
+  return h('div',{class:'show'},
+    h('div',{class:'stub'},h('span',{class:'day'},p.d),h('span',{class:'mon'},p.m+(p.y!==thisY?' ’'+p.y.slice(2):''))),
+    h('div',{class:'body'},h('div',{class:'title'},avatar(e.artist,typeOf(e),true),h('span',null,e.artist)),h('div',{class:'meta'},[e.venue,e.city].filter(Boolean).join(' · ')),sub?h('div',{class:'meta'},sub):null,
+      h('div',{class:'tags'},pills),h('div',{class:'links'},h('a',{class:'tix',href:tix||find,target:'_blank',rel:'noopener'},tix?'Tickets':'Find tickets'),url?h('a',{href:url,target:'_blank',rel:'noopener'},'Source'):null)))}
+function pass(code,city,when,rows,empty){return h('section',{class:'pass'},
+  h('div',{class:'pass-head'},h('div',{class:'code'},code),h('div',{class:'where'},h('div',{class:'city'},city),h('div',{class:'when'},when)),
+    h('span',{class:'count'+(rows.length?'':' zero')},rows.length+(rows.length===1?' show':' shows'))),
+  h('div',{class:'tear'}),rows.length?h('div',{class:'shows'},rows):h('div',{class:'empty'},empty))}
+function catalogInfo(){const last=meta.lastRun?'Catalogue refreshed '+fmtY(String(meta.lastRun).slice(0,10))+'.':'The catalogue has not been filled yet.';
+  return h('div',{style:'display:flex;flex-direction:column;gap:8px;margin-top:6px'},h('p',{class:'hint'},last+' Tour dates are searched on the web for the artists followed in this app. '+events.length+' dates on file.'),
+    db?h('div',null,h('button',{class:'ghost',type:'button',onclick:async ev=>{ev.target.disabled=true;await loadEvents();render()}},'Reload dates')):null)}
+
+/* ---------- layovers ---------- */
+function homeShows(mine){if(!state.home)return [];const c=norm(state.home),t=todayStr();return events.filter(e=>e.date>=t&&inCity(e,c)&&mine.has(norm(e.artist))&&!isAway(e.date)).sort((a,b)=>a.date<b.date?-1:1)}
+function viewLayovers(){const out=[],mine=mySet(),stays=upcomingStays(),hs=homeShows(mine);
+  const per=stays.map(s=>({s,shows:showsForStay(s,mine)})),total=per.reduce((n,x)=>n+x.shows.length,0)+hs.length;
+  if(stays.length){const s=stays[0],d=daysTo(s.from),on=d<=0;
+    out.push(h('div',{class:'hero'},h('div',{class:'eyebrow'},on?'You are in':'Next stop'),h('div',{class:'big'},s.iata||iataFor(s.city)||s.city.slice(0,3).toUpperCase()),
+      h('div',{class:'line'},h('span',{class:'city'},s.city),h('span',{class:'when'},range(s)+(on?'':' · '+(d===1?'tomorrow':'in '+d+' days')))),
+      h('div',{class:'sum'},total?h('span',null,h('b',null,total+(total===1?' show':' shows')),' line up with your roster.'):'No show lines up with your roster yet.')))}
+  if(!state.interests.length||!state.stays.length){out.push(h('div',{class:'card'},h('div',{class:'pad'},h('p',null,h('b',null,'Two things to set up')),
+    h('ol',{class:'steps'},h('li',null,h('a',{href:'#tastes'},'List the artists you follow'),state.interests.length?' (done)':''),h('li',null,h('a',{href:'#roster'},'Add your stays'),state.stays.length?' (done)':'')),
+    h('p',{class:'hint'},'Shows that match your stays then appear here.'))))}
+  if(catalogNote)out.push(h('p',{class:'note'},catalogNote));
+  if(per.length){out.push(h('h2',null,'On your layovers'));
+    per.forEach(({s,shows})=>out.push(pass(s.iata||iataFor(s.city)||'···',s.city,range(s),shows.map(x=>showRow(x.e,x.k==='yours'?pill('yours','Yours'):pill('similar','Similar'),x.k==='similar'&&Array.isArray(x.e.similarTo)?'Like '+x.e.similarTo.join(', '):null)),'Nothing found for these dates yet.')))}
+  if(state.home){out.push(h('h2',null,'At home'));
+    out.push(pass(iataFor(state.home)||'HOME',state.home,'days off',hs.map(e=>showRow(e,pill('yours','Yours'))),'None of your artists has a date here while you are home.'))}
+  out.push(catalogInfo());return out}
+
+/* ---------- must-see ---------- */
+let mustView='artist',reachOnly=false;const openArtists=new Set();
+const stat=(n,l,hot)=>h('div',{class:'stat'+(hot?' hot':'')},h('b',null,n),h('span',null,l));
+function viewMust(){const out=[],musts=state.interests.filter(i=>i.must),t=todayStr();
+  if(!musts.length){out.push(h('h2',null,'Must-see'));out.push(h('div',{class:'quiet'},h('p',null,'No must-see artist yet.'),h('p',{class:'hint'},'Tap the star next to an artist in ',h('a',{href:'#tastes'},'Tastes'),'.')));return out}
+  const groups=musts.map(m=>{const k=norm(m.name);const list=events.filter(e=>e.date>=t&&(norm(e.artist)===k||(Array.isArray(e.similarTo)&&e.similarTo.some(n=>norm(n)===k)))).map(e=>({e,r:reach(e),rel:norm(e.artist)!==k,of:m.name})).sort((a,b)=>a.e.date<b.e.date?-1:1);return {m,list,near:list.filter(x=>x.r)}});
+  const total=groups.reduce((n,g)=>n+g.list.length,0),near=groups.reduce((n,g)=>n+g.near.length,0);
+  out.push(h('h2',null,'Where your must-sees play'));
+  out.push(h('div',{class:'stats'},stat(musts.length,'must-see'),stat(total,'dates'),stat(near,'within reach',true)));
+  const segBtn=(v,l)=>h('button',{type:'button','aria-pressed':String(mustView===v),onclick:()=>{mustView=v;render()}},l);
+  out.push(h('div',{class:'controls'},h('div',{class:'seg',role:'group','aria-label':'View'},segBtn('artist','By artist'),segBtn('date','Calendar')),
+    h('label',{class:'toggle',style:'flex:0 0 auto;flex-direction:row'},h('input',{type:'checkbox',id:'reach-only',checked:reachOnly,onchange:ev=>{reachOnly=ev.target.checked;render()}}),'Within reach only')));
+  const rowOf=x=>showRow(x.e,[reachPill(x.r),x.rel?pill('similar','Related'):null],x.rel?'Related to '+x.of:null);
+  if(mustView==='date'){const seen=new Set(),all=[];groups.forEach(g=>(reachOnly?g.near:g.list).forEach(x=>{if(!seen.has(x.e)){seen.add(x.e);all.push(x)}}));all.sort((a,b)=>a.e.date<b.e.date?-1:1);
+    if(!all.length)out.push(h('div',{class:'quiet'},h('p',{class:'hint'},reachOnly?'No date within reach yet. Untick the filter to see every date.':'No date on file yet.')));
+    let cur='',box=null;all.forEach(x=>{const ym=x.e.date.slice(0,7);if(ym!==cur){cur=ym;const d=new Date(ym+'-15T12:00:00');out.push(h('div',{class:'month'},isNaN(d)?ym:d.toLocaleDateString('en-GB',{month:'long',year:'numeric'})));box=h('div',{class:'shows'});out.push(h('div',{class:'card'},box))}box.append(rowOf(x))})}
+  else{const withDates=groups.filter(g=>(reachOnly?g.near:g.list).length).sort((a,b)=>b.near.length-a.near.length||(a.list[0].e.date<b.list[0].e.date?-1:1));
+    withDates.forEach(g=>{const list=reachOnly?g.near:g.list,nx=(g.near[0]||g.list[0]).e,name=g.m.name;
+      const d=h('details',{class:'artist',open:openArtists.has(name),ontoggle:ev=>{ev.target.open?openArtists.add(name):openArtists.delete(name)}},
+        h('summary',null,avatar(name,g.m.type),h('div',{class:'grow'},h('div',{class:'name'},name),h('div',{class:'next'},(g.near.length?'Within reach: ':'Next: ')+fmt(nx.date)+' · '+nx.city),h('div',{style:'margin-top:6px'},g.near.length?h('span',{class:'pill yours'},g.near.length+' in reach'):h('span',{class:'pill',style:'border-color:var(--line);color:var(--muted)'},g.list.length+(g.list.length===1?' date':' dates')))),h('span',{class:'chev','aria-hidden':'true'},'›')),
+        h('div',{class:'shows'},list.map(rowOf)));out.push(d)});
+    const none=groups.filter(g=>!(reachOnly?g.near:g.list).length);
+    if(none.length)out.push(h('div',{class:'quiet'},h('div',{class:'eyebrow',style:'color:var(--muted)'},reachOnly?'Nothing within reach':'Nothing announced'),h('p',null,none.map(g=>g.m.name).join(' · '))))}
+  out.push(catalogInfo());return out}
+
+/* ---------- tastes ---------- */
+const TYPES=[['band','Band / artist'],['dj','DJ'],['comedian','Comedian'],['other','Other']];
+function viewTastes(){const out=[];
+  out.push(h('h2',null,'Who you follow'));
+  out.push(h('div',{class:'card'},h('div',{class:'pad'},
+    h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const n=ev.target.elements['t-name'].value.trim();if(!n)return;if(!mySet().has(norm(n)))state.interests.push({name:n,type:ev.target.elements['t-type'].value,must:ev.target.elements['t-must'].checked});commit()}},
+      h('label',null,'Artist, DJ, comedian…',h('input',{type:'text',id:'t-name',name:'t-name',autocomplete:'off',placeholder:'Rammstein'})),
+      h('label',{style:'flex:0 1 150px'},'Type',h('select',{id:'t-type',name:'t-type'},TYPES.map(t=>h('option',{value:t[0]},t[1])))),
+      h('label',{class:'toggle',style:'flex:0 0 auto;flex-direction:row;padding-bottom:10px'},h('input',{type:'checkbox',id:'t-must',name:'t-must'}),'Must-see'),
+      h('button',{type:'submit'},'Add')))));
+  out.push(h('p',{class:'hint'},'Star = must-see: you would bid for a flight to be there. Tap a name or a type to change it.'));
+  out.push(h('div',{class:'card'},state.interests.length?state.interests.map((it,i)=>h('div',{class:'taste'},
+      h('button',{class:'star',type:'button','aria-pressed':String(!!it.must),'aria-label':(it.must?'Remove must-see from ':'Mark as must-see: ')+it.name,onclick:()=>{it.must=!it.must;commit()}},'★'),
+      avatar(it.name,it.type),h('div',{class:'fields'},h('input',{type:'text',id:'name-'+i,'aria-label':'Name',value:it.name,onchange:ev=>{const v=ev.target.value.trim();if(v){it.name=v;commit()}else ev.target.value=it.name}}),
+        h('select',{id:'type-'+i,'aria-label':'Type for '+it.name,onchange:ev=>{it.type=ev.target.value;commit()}},TYPES.map(t=>h('option',{value:t[0],selected:t[0]===it.type},t[1])))),
+      h('button',{class:'x',type:'button','aria-label':'Remove '+it.name,onclick:()=>{state.interests.splice(i,1);commit()}},'×'))):h('div',{class:'empty'},'Nobody listed yet.')));
+  out.push(h('h2',null,'Home and network'));
+  out.push(h('div',{class:'card'},h('div',{class:'pad'},
+    h('div',{class:'inline'},
+      h('label',null,'Airline',h('input',{type:'text',id:'p-airline',value:state.airline,placeholder:'Air France',onchange:ev=>{state.airline=ev.target.value.trim();commit()}})),
+      h('label',null,'Home city or airport code',h('input',{type:'text',id:'p-home',value:state.home,placeholder:'Paris or CDG',onchange:ev=>{state.home=resolveCity(ev.target.value);commit()}}))))));
+  out.push(h('details',{class:'card fold',id:'net-fold',open:netOpen,ontoggle:ev=>{netOpen=ev.target.open}},h('summary',null,'Your network · '+state.network.length+(state.network.length===1?' city':' cities')),
+    h('div',{class:'pad',style:'padding-top:0'},
+      h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const c=resolveCity(ev.target.elements['n-city'].value);if(c&&!state.network.some(x=>norm(x)===norm(c)))state.network.push(c);netOpen=true;commit()}},
+        h('label',null,'Cities you can bid for',h('input',{type:'text',id:'n-city',name:'n-city',autocomplete:'off',placeholder:'New York or JFK'})),h('button',{type:'submit',class:'ghost'},'Add city')),
+      h('div',{class:'chips'},state.network.map((c,i)=>h('span',{class:'chip'},c,h('button',{class:'x',type:'button','aria-label':'Remove '+c,onclick:()=>{state.network.splice(i,1);netOpen=true;commit()}},'×')))))));
+  out.push(h('div',{style:'display:flex;flex-direction:column;gap:8px'},h('p',{class:'hint'},canSync?'Your list is saved to your account, so Claude searches dates for it.':'Your list is saved on this device only. Send it to the owner of this page to have your artists searched.'),
+    h('div',null,h('button',{class:'ghost',type:'button',onclick:async ev=>{const txt=(state.airline?state.airline+' · ':'')+(state.home?'home '+state.home+'\n':'\n')+state.interests.map(i=>i.name+(i.must?' (must-see)':'')).join('\n');try{await navigator.clipboard.writeText(txt);ev.target.textContent='Copied'}catch(e){ev.target.textContent='Copy not allowed here'}}},'Copy my list'))));
+  if(isOwner&&db){out.push(h('h2',null,'Friends’ artists'));
+    out.push(h('div',{class:'card'},h('div',{class:'pad'},h('label',null,'One artist per line. Claude searches dates for these too.',h('textarea',{id:'x-artists'},(Array.isArray(meta.extraArtists)?meta.extraArtists:[]).join('\n'))),
+      h('div',null,h('button',{type:'button',onclick:async ev=>{const list=document.getElementById('x-artists').value.split('\n').map(s=>s.trim()).filter(Boolean);ev.target.disabled=true;try{meta=Object.assign({},meta,{kind:'meta',extraArtists:list});await db.doc('events/_meta').set(meta);ev.target.textContent='Saved'}catch(e){ev.target.textContent='Could not save'}ev.target.disabled=false}},'Save')))))}
+  return out}
+let netOpen=false;
+
+/* ---------- roster ---------- */
+function parseICS(text){const t=String(text).replace(/\r?\n[ \t]/g,'');const blocks=t.split('BEGIN:VEVENT').slice(1);const flights=[];
+  const prop=(b,n)=>{const m=b.match(new RegExp('^'+n+'[^:\\n]*:(.*)$','m'));return m?m[1].trim():''};
+  const dt=v=>{const m=v.match(/(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?/);return m?{d:m[1]+'-'+m[2]+'-'+m[3],s:m[1]+m[2]+m[3]+(m[4]||'00')+(m[5]||'00')}:null};
+  blocks.forEach(b=>{const s=dt(prop(b,'DTSTART'));if(!s)return;const e=dt(prop(b,'DTEND'))||s;const txt=(prop(b,'SUMMARY')+' '+prop(b,'LOCATION')+' '+prop(b,'DESCRIPTION').slice(0,200)).replace(/\\[nN,;]/g,' ');
+    const re=/\b([A-Z]{3})\s?(?:-|–|—|>|→|\/|\s|to)\s?([A-Z]{3})\b/g;let m;while((m=re.exec(txt))){if(AP[m[1]]&&AP[m[2]]&&m[1]!==m[2]){flights.push({from:m[1],to:m[2],dep:s.d,arr:e.d,s:s.s});break}re.lastIndex=m.index+1}});
+  flights.sort((a,b)=>a.s<b.s?-1:1);const stays=[],home=norm(state.home),t0=todayStr();
+  flights.forEach((f,i)=>{const city=AP[f.to];if(home&&norm(city)===home)return;const next=flights.slice(i+1).find(g=>AP[g.from]===city);const st={city,iata:f.to,from:f.arr,to:next?next.dep:f.arr};if(st.to<st.from)st.to=st.from;if(st.to>=t0)stays.push(st)});
+  return {flights:flights.length,stays}}
+let importMsg='';
+function viewRoster(){const out=[];
+  const list=state.stays.map((s,i)=>({s,i})).sort((a,b)=>a.s.from<b.s.from?-1:1);
+  out.push(h('h2',null,'Your stays'));
+  out.push(h('div',{class:'card'},list.length?list.map(({s,i})=>h('div',{class:'stay'},h('span',{class:'c'},s.iata||'···'),
+      h('div',null,h('div',{style:'font-weight:600'},s.city),h('div',{class:'hint',style:'font-family:var(--mono);font-size:12.5px'},s.from===s.to?fmtY(s.from):fmt(s.from)+' – '+fmtY(s.to))),
+      h('button',{class:'x',type:'button','aria-label':'Remove stay in '+s.city,onclick:()=>{state.stays.splice(i,1);commit()}},'×'))):h('div',{class:'empty'},'No stay yet.')));
+  if(state.stays.some(s=>s.to<todayStr()))out.push(h('div',null,h('button',{class:'ghost',type:'button',onclick:()=>{const t=todayStr();state.stays=state.stays.filter(s=>s.to>=t);commit()}},'Clear past stays')));
+  out.push(h('h2',null,'Add a stay'));
+  out.push(h('div',{class:'card'},h('div',{class:'pad'},
+    h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const el=ev.target.elements,raw=el['s-city'].value.trim(),from=el['s-from'].value,to=el['s-to'].value||from;if(!raw||!from)return;
+        const city=resolveCity(raw);state.stays.push({city,iata:/^[A-Za-z]{3}$/.test(raw)&&AP[raw.toUpperCase()]?raw.toUpperCase():iataFor(city),from,to:to<from?from:to});commit()}},
+      h('label',null,'City or airport code',h('input',{type:'text',id:'s-city',name:'s-city',autocomplete:'off',placeholder:'LAX'})),
+      h('label',null,'Arrive',h('input',{type:'date',id:'s-from',name:'s-from'})),h('label',null,'Leave',h('input',{type:'date',id:'s-to',name:'s-to'})),
+      h('button',{type:'submit'},'Add stay')))));
+  out.push(h('details',{class:'card fold'},h('summary',null,'Import a calendar file'),h('div',{class:'pad',style:'padding-top:0'},
+    h('p',{class:'hint'},'Export your roster or calendar as an .ics file, then choose it here. Flights written with airport codes, like CDG-LAX, become stays. Set your home city first.'),
+    h('input',{type:'file',id:'ics-file',accept:'.ics,text/calendar',onchange:async ev=>{const f=ev.target.files[0];if(!f)return;try{const r=parseICS(await f.text());
+        if(!r.flights)importMsg='No flight was recognised in this file. Add your stays by hand, or share a sample so the import can learn your airline’s format.';
+        else{let added=0;r.stays.forEach(s=>{if(!state.stays.some(x=>norm(x.city)===norm(s.city)&&x.from===s.from)){state.stays.push(s);added++}});importMsg=r.flights+' flights read, '+added+' new stays added. Check the dates above.'}}
+      catch(e){importMsg='This file could not be read. Choose an .ics calendar export.'}commit()}}))));
+  if(importMsg)out.push(h('p',{class:'note'},importMsg));
+  return out}
+
+/* ---------- shell ---------- */
+const VIEWS={layovers:viewLayovers,'must-see':viewMust,tastes:viewTastes,roster:viewRoster};
+function renderStatus(){const el=document.getElementById('status');el.textContent=!loaded?'Loading':canSync?'Synced':'This device';el.className='status'+(canSync?' on':'')}
+function render(){const key=VIEWS[location.hash.slice(1)]?location.hash.slice(1):'layovers';
+  document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  document.getElementById('main').replaceChildren(...VIEWS[key]().filter(Boolean));renderStatus()}
+window.addEventListener('hashchange',()=>{importMsg='';render();window.scrollTo(0,0)});
+boot();
+</script>
+</body>
+</html>
