@@ -250,6 +250,8 @@ function catalogInfo(){const last=meta.lastRun?'Catalogue refreshed '+fmtY(Strin
     db?h('div',null,h('button',{class:'ghost',type:'button',onclick:async ev=>{ev.target.disabled=true;await loadEvents();render()}},'Reload dates')):null)}
 
 /* ---------- layovers ---------- */
+function suggestRow(x){if(x.k==='yours')return showRow(x.e,pill('yours','Yours'));const hit=(x.e.similarTo||[]).map(n=>state.interests.find(i=>norm(i.name)===norm(n))).filter(Boolean),theme=hit.some(i=>i.type==='theme');
+  const why=typeof x.e.why==='string'&&x.e.why?x.e.why:(theme?'Matches ':'Like ')+hit.map(i=>i.name).join(', ');return showRow(x.e,theme?pill('net','For you'):pill('similar','Similar'),why)}
 function homeShows(mine){if(!state.home)return [];const c=norm(state.home),t=todayStr();return events.filter(e=>e.date>=t&&inCity(e,c)&&mine.has(norm(e.artist))&&!isAway(e.date)).sort((a,b)=>a.date<b.date?-1:1)}
 function viewLayovers(){const out=[],mine=mySet(),stays=upcomingStays(),hs=homeShows(mine);
   const per=stays.map(s=>({s,shows:showsForStay(s,mine)})),total=per.reduce((n,x)=>n+x.shows.length,0)+hs.length;
@@ -262,7 +264,7 @@ function viewLayovers(){const out=[],mine=mySet(),stays=upcomingStays(),hs=homeS
     h('p',{class:'hint'},'Shows that match your stays then appear here.'))))}
   if(catalogNote)out.push(h('p',{class:'note'},catalogNote));
   if(per.length){out.push(h('h2',null,'On your layovers'));
-    per.forEach(({s,shows})=>out.push(pass(s.iata||iataFor(s.city)||'···',s.city,range(s),shows.map(x=>showRow(x.e,x.k==='yours'?pill('yours','Yours'):pill('similar','Similar'),x.k==='similar'&&Array.isArray(x.e.similarTo)?'Like '+x.e.similarTo.join(', '):null)),'Nothing found for these dates yet.')))}
+    per.forEach(({s,shows})=>out.push(pass(s.iata||iataFor(s.city)||'···',s.city,range(s),shows.map(x=>suggestRow(x)),'Nothing found for these dates yet. Similar shows are searched a few days before each flight.')))}
   if(state.home){out.push(h('h2',null,'At home'));
     out.push(pass(iataFor(state.home)||'HOME',state.home,'days off',hs.map(e=>showRow(e,pill('yours','Yours'))),'None of your artists has a date here while you are home.'))}
   out.push(catalogInfo());return out}
@@ -293,16 +295,16 @@ function viewMust(){const out=[],musts=state.interests.filter(i=>i.must),t=today
   out.push(catalogInfo());return out}
 
 /* ---------- tastes ---------- */
-const TYPES=[['band','Band / artist'],['dj','DJ'],['comedian','Comedian'],['other','Other']];
+const TYPES=[['band','Band / artist'],['dj','DJ'],['comedian','Comedian'],['theme','Theme / experience'],['other','Other']];
 function viewTastes(){const out=[];
   out.push(h('h2',null,'Who you follow'));
   out.push(h('div',{class:'card'},h('div',{class:'pad'},
     h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const n=ev.target.elements['t-name'].value.trim();if(!n)return;if(!mySet().has(norm(n)))state.interests.push({name:n,type:ev.target.elements['t-type'].value,must:ev.target.elements['t-must'].checked});commit()}},
-      h('label',null,'Artist, DJ, comedian…',h('input',{type:'text',id:'t-name',name:'t-name',autocomplete:'off',placeholder:'Rammstein'})),
+      h('label',null,'Artist, DJ, comedian, or a theme',h('input',{type:'text',id:'t-name',name:'t-name',autocomplete:'off',placeholder:'Rammstein, NBA game, modern art show…'})),
       h('label',{style:'flex:0 1 150px'},'Type',h('select',{id:'t-type',name:'t-type'},TYPES.map(t=>h('option',{value:t[0]},t[1])))),
       h('label',{class:'toggle',style:'flex:0 0 auto;flex-direction:row;padding-bottom:10px'},h('input',{type:'checkbox',id:'t-must',name:'t-must'}),'Must-see'),
       h('button',{type:'submit'},'Add')))));
-  out.push(h('p',{class:'hint'},'Star = must-see: you would bid for a flight to be there. Tap a name or a type to change it.'));
+  out.push(h('p',{class:'hint'},'Star = must-see: you would bid for a flight to be there. Tap a name or a type to change it. A theme (NBA game, modern art exhibition, open-air techno…) is searched in your layover cities for the dates you are there.'));
   out.push(h('div',{class:'card'},state.interests.length?state.interests.map((it,i)=>h('div',{class:'taste'},
       h('button',{class:'star',type:'button','aria-pressed':String(!!it.must),'aria-label':(it.must?'Remove must-see from ':'Mark as must-see: ')+it.name,onclick:()=>{it.must=!it.must;commit()}},'★'),
       avatar(it.name,it.type),h('div',{class:'fields'},h('input',{type:'text',id:'name-'+i,'aria-label':'Name',value:it.name,onchange:ev=>{const v=ev.target.value.trim();if(v){it.name=v;commit()}else ev.target.value=it.name}}),
