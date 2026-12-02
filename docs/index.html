@@ -353,20 +353,20 @@ const TZ={};Object.entries({'-10':'HNL PPT','-8':'LAX SFO SEA YVR SAN PDX LAS','
 const localDate=(iso,code)=>{const d=new Date(iso);return isNaN(d)?String(iso).slice(0,10):new Date(d.getTime()+(code in TZ?TZ[code]:1)*36e5).toISOString().slice(0,10)};
 function parseRosterText(text){const flights=[];String(text||'').split(/\n+/).forEach(line=>{const iso=line.match(/\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)?/g);if(!iso)return;
     const re=/\b([A-Z]{3})\s?(?:-|–|—|>|→|\/|\s|to)\s?([A-Z]{3})\b/g;let m;while((m=re.exec(line))){if(AP[m[1]]&&AP[m[2]]&&m[1]!==m[2]){flights.push({from:m[1],to:m[2],dep:iso[0],arr:iso[1]||iso[0]});break}re.lastIndex=m.index+1}});
-  flights.sort((a,b)=>new Date(a.dep)-new Date(b.dep));const stays=[],home=norm(state.home),t0=todayStr();
+  flights.sort((a,b)=>new Date(a.dep)-new Date(b.dep));const stays=[],past=[],home=norm(state.home),t0=todayStr();
   flights.forEach((f,i)=>{const city=AP[f.to];if(home&&norm(city)===home)return;const next=flights.slice(i+1).find(g=>AP[g.from]===city);
-    if(next&&new Date(next.dep)-new Date(f.arr)<6*36e5)return;const from=localDate(f.arr,f.to);let to=next?localDate(next.dep,next.from):from;if(to<from)to=from;if(to>=t0)stays.push({city,iata:f.to,from,to})});
-  return {flights:flights.length,stays}}
+    if(next&&new Date(next.dep)-new Date(f.arr)<6*36e5)return;const from=localDate(f.arr,f.to);let to=next?localDate(next.dep,next.from):from;if(to<from)to=from;if(to>=t0)stays.push({city,iata:f.to,from,to});else if(!past.includes(city))past.push(city)});
+  return {flights:flights.length,stays,past,future:flights.some(f=>String(f.arr).slice(0,10)>=t0)}}
 function viewRoster(){const out=[];
   out.push(h('h2',null,'Rescan my calendar'));
   out.push(h('div',{class:'card'},h('div',{class:'pad'},
-    h('p',{class:'hint'},'Run the Layover Live shortcut on your iPhone: it copies your flights from your calendar. Then come back here and paste them.'),
+    h('p',{class:'hint'},'Run the Layover Live shortcut on your iPhone: it copies your flights from your calendar. Then come back here and paste them. Upcoming flights become your stays; past flights add their cities to your network.'),
     h('label',null,'Flights copied by the shortcut',h('textarea',{id:'roster-in',placeholder:'AF098 (CDG-IAH) | 2026-12-04T12:40:00+01:00 | 2026-12-04T23:50:00+01:00'})),
     h('div',null,h('button',{type:'button',onclick:async()=>{let txt=document.getElementById('roster-in').value.trim();if(!txt){try{txt=(await navigator.clipboard.readText()).trim()}catch(e){}}
         if(!txt){rosterMsg='Nothing to read yet. Paste the copied flights into the box, then tap again.';render();return}
         let setHome='';if(!state.home){const c={};(txt.match(/\b[A-Z]{3}\s?[-–>\/]\s?[A-Z]{3}\b/g)||[]).forEach(q=>{const k=q.slice(0,3);if(AP[k])c[k]=(c[k]||0)+1});const best=Object.keys(c).sort((x,y)=>c[y]-c[x])[0];if(best){state.home=AP[best];setHome=' Home city set to '+state.home+' (change it in Tastes if wrong).'}}
         const r=parseRosterText(txt);if(!r.flights){rosterMsg='No flight was recognised. Flights need airport codes like CDG-LAX and dates like 2026-12-04T12:40.';render();return}
-        const t=todayStr();state.stays=state.stays.filter(s=>s.to<t).concat(r.stays);rosterMsg=r.flights+' flights read. Your upcoming stays were replaced by '+r.stays.length+' from your calendar.'+setHome;commit()}},'Paste my roster')),
+        let added=0;r.past.forEach(c=>{if(!state.network.some(x=>norm(x)===norm(c))){state.network.push(c);added++}});const t=todayStr();if(r.future)state.stays=state.stays.filter(s=>s.to<t).concat(r.stays);rosterMsg=r.flights+' flights read.'+(r.future?' Your upcoming stays were replaced by '+r.stays.length+' from your calendar.':'')+(r.past.length?' '+added+' cities from your past flights were added to your network ('+r.past.length+' found).':'')+setHome;commit()}},'Paste my roster')),
     rosterMsg?h('p',{class:'note'},rosterMsg):null)));
   const list=state.stays.map((s,i)=>({s,i})).sort((a,b)=>a.s.from<b.s.from?-1:1);
   out.push(h('h2',null,'Your stays'));
