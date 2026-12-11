@@ -33,6 +33,10 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;pa
 .status{font-family:var(--mono);font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px;text-transform:uppercase;letter-spacing:.06em}
 .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--muted)}
 .status.on::before{background:var(--green)}
+a.status{text-decoration:none}
+.policy{display:flex;flex-direction:column;gap:10px;font-size:14.5px}
+.policy h3{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amp);margin:8px 0 0;font-weight:500}
+.policy ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
 main{display:flex;flex-direction:column;gap:14px;padding-top:12px}
 h2{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:.04em;text-transform:uppercase;margin:14px 0 0;line-height:1;text-wrap:balance}
 p{margin:0}
@@ -127,7 +131,7 @@ details.artist[open] summary{border-bottom:2px dashed var(--line)}
 .pad{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
 form.inline,.inline{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
 label{font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:5px;flex:1 1 140px;min-width:0}
-input[type=text],input[type=date],select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-width:0}
+input[type=text],input[type=email],input[type=date],select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-width:0}
 input[type=file]{font:inherit;color:var(--muted);max-width:100%}
 textarea{min-height:76px;resize:vertical}
 button{font-family:var(--body);font-weight:600;font-size:15px;border:1px solid var(--amp);background:var(--amp);color:var(--amp-ink);border-radius:10px;padding:10px 16px;cursor:pointer}
@@ -163,7 +167,7 @@ nav a[aria-current="page"]::before{background:var(--amp)}
 <div class="wrap">
   <header>
     <div class="logo">Layover<i>Live</i></div>
-    <div class="status" id="status">Loading</div>
+    <a class="status" id="status" href="#account">Loading</a>
   </header>
   <main id="main"></main>
 </div>
@@ -186,21 +190,74 @@ const fmt=d=>{const x=new Date(d+'T12:00:00');return isNaN(x)?String(d):x.toLoca
 const fmtY=d=>{const x=new Date(d+'T12:00:00');return isNaN(x)?String(d):x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
 
 function h(tag,attrs,...kids){const e=document.createElement(tag);if(attrs)for(const k in attrs){const v=attrs[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(k==='value')e.value=v;else if(k==='checked')e.checked=!!v;else e.setAttribute(k,v===true?'':v)}
-  for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
+  for(const c of kids.flat(Infinity)){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
 
 /* ---------- state ---------- */
 const LS='layover-live-v1';
-let state={airline:'',home:'',interests:[],network:[],stays:[],updatedAt:''};
+const blank=()=>({airline:'',home:'',interests:[],network:[],stays:[],updatedAt:''});
+let state=blank();
 let events=[],meta={},db=null,user=null,uid=null,canSync=false,isOwner=false,loaded=false,catalogNote='';
 const clean=d=>({airline:String(d.airline||''),home:String(d.home||''),interests:Array.isArray(d.interests)?d.interests.filter(x=>x&&x.name).map(x=>({name:String(x.name),type:String(x.type||'band'),must:!!x.must})):[],network:Array.isArray(d.network)?d.network.map(String):[],stays:Array.isArray(d.stays)?d.stays.filter(x=>x&&x.city&&x.from).map(x=>({city:String(x.city),iata:String(x.iata||''),from:String(x.from),to:String(x.to||x.from)})):[],updatedAt:String(d.updatedAt||'')});
 try{const raw=localStorage.getItem(LS);if(raw)state=clean(JSON.parse(raw))}catch(e){}
 
-let saveTimer=null,saving=Promise.resolve();
-function commit(){state.updatedAt=new Date().toISOString();try{localStorage.setItem(LS,JSON.stringify(state))}catch(e){}
+let saveTimer=null,saving=Promise.resolve(),dirty=false;
+const keepLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(state))}catch(e){}};
+function commit(){state.updatedAt=new Date().toISOString();dirty=true;keepLocal();
   clearTimeout(saveTimer);saveTimer=setTimeout(pushRemote,800);render()}
-function pushRemote(){if(!db||!uid||!canSync)return;const body=JSON.parse(JSON.stringify(state));
+function pushRemote(){if(cloudOn){pushCloud();return}if(!db||!uid||!canSync)return;const body=JSON.parse(JSON.stringify(state));
   saving=saving.then(()=>db.doc('crew/'+uid).set(body)).catch(e=>{if(e&&e.code==='invalid_argument'){canSync=false;renderStatus()}})}
 const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r({code:'timeout'}),ms))]);
+
+/* ---------- account: Supabase (public page only) ----------
+   Only the publishable key lives here; row-level security on the server limits each user to their own row.
+   Everything that talks to the server is in this block, so another sign-in (Google) or a native app can reuse the same tables. */
+const SB_URL='https://sbwnsibpflvnrqhcnxyo.supabase.co',SB_KEY='sb_publishable_w82FAfvfnKyFi9rqCTWL8Q_m5CVwpg0';
+const SB_LIB='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js',SB_SRI='sha384-sLWJsCmP+Z4Qn+HgF7Hi64Djta4fZMu0fcgi3uUL3GFV/ubx2G86LPOuMf7+ZIyX';
+const LS_LINK='layover-live-account',CONTACT='alexis.lecussan@outlook.fr';
+let sb=null,me=null,cloudOn=false,cloudErr='';
+const acct={step:'',email:'',msg:'',busy:false,confirmDel:false};
+const ts=v=>Date.parse(v)||0;
+const hasData=d=>!!(d.interests.length||d.stays.length||d.network.length||d.home);
+const loadLib=()=>new Promise((res,rej)=>{if(window.supabase)return res();const s=document.createElement('script');s.src=SB_LIB;s.integrity=SB_SRI;s.crossOrigin='anonymous';s.onload=res;s.onerror=rej;document.head.append(s)});
+async function initCloud(){try{await withTimeout(loadLib(),12000);sb=window.supabase.createClient(SB_URL,SB_KEY);
+    sb.auth.onAuthStateChange((ev,session)=>{const u=(session&&session.user)||null;if((u&&u.id)===(me&&me.id))return;me=u;
+      setTimeout(()=>{if(me){acct.step='';acct.msg='';pullProfile()}else{cloudOn=false;render()}},0)})}
+  catch(e){sb=null}}
+/* Server copy against this device's copy. A device already linked to this account keeps whichever is newer (offline edits survive);
+   a device that was never linked takes the server profile, or uploads its own if the account is still empty (first sign-in). */
+async function pullProfile(){if(!sb||!me)return;const id=me.id,before=JSON.stringify(state),was=cloudOn;
+  try{const r=await sb.from('profiles').select('airline,home,interests,network,stays,updated_at').eq('id',id).maybeSingle();if(r.error)throw r.error;if(!me||me.id!==id)return;
+    let linked='';try{linked=localStorage.getItem(LS_LINK)||''}catch(e){}
+    let push=!r.data;
+    if(r.data){const d=clean(Object.assign({},r.data,{updatedAt:r.data.updated_at?new Date(r.data.updated_at).toISOString():''}));
+      const takeServer=linked===id?ts(d.updatedAt)>=ts(state.updatedAt):(hasData(d)||!hasData(state));
+      if(takeServer){if(!dirty){state=d;keepLocal()}}else push=true}
+    cloudOn=true;cloudErr='';try{localStorage.setItem(LS_LINK,id)}catch(e){}
+    if(push){if(!state.updatedAt)state.updatedAt=new Date().toISOString();pushCloud()}}
+  catch(e){cloudOn=false;cloudErr='Your account could not be reached. Your profile stays on this device; reopen the app to try again.'}
+  if(before!==JSON.stringify(state)||was!==cloudOn||location.hash==='#account')render();else renderStatus()}
+function pushCloud(){if(!sb||!me)return;const id=me.id;
+  saving=saving.then(async()=>{if(!me||me.id!==id)return;const row={id,airline:state.airline,home:state.home,interests:state.interests,network:state.network,stays:state.stays,updated_at:state.updatedAt||new Date().toISOString()},sent=row.updated_at;
+    const r=await sb.from('profiles').upsert(row);if(r.error)throw r.error;if(state.updatedAt===sent||!state.updatedAt)dirty=false;if(cloudErr){cloudErr='';renderStatus()}})
+  .catch(()=>{cloudErr='Could not save to your account. Your changes are kept on this device and will be sent with your next change.';renderStatus()})}
+async function sendCode(email){acct.busy=true;acct.msg='';render();
+  try{const r=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname}});if(r.error)throw r.error;acct.email=email;acct.step='code'}
+  catch(e){acct.msg=e&&e.status===429?'Too many emails were requested. Wait a few minutes, then try again.':'The email could not be sent. Check the address and your connection, then try again.'}
+  acct.busy=false;render()}
+async function checkCode(code){acct.busy=true;acct.msg='';render();
+  try{const r=await sb.auth.verifyOtp({email:acct.email,token:code,type:'email'});if(r.error)throw r.error}
+  catch(e){acct.msg='This code is wrong or has expired. Check it, or ask for a new one.'}
+  acct.busy=false;render()}
+async function signOut(){try{await sb.auth.signOut({scope:'local'})}catch(e){}me=null;cloudOn=false;cloudErr='';acct.confirmDel=false;render()}
+async function deleteAccount(){acct.busy=true;acct.msg='';render();
+  try{clearTimeout(saveTimer);await saving;const r=await sb.rpc('delete_my_account');if(r.error)throw r.error;
+    try{await sb.auth.signOut({scope:'local'})}catch(e){}
+    try{localStorage.removeItem(LS);localStorage.removeItem(LS_LINK)}catch(e){}
+    state=blank();dirty=false;me=null;cloudOn=false;acct.confirmDel=false;acct.step='';acct.msg='Your account and everything stored about you were deleted.'}
+  catch(e){acct.msg='Your account could not be deleted right now. Check your connection and try again, or write to '+CONTACT+'.'}
+  acct.busy=false;render()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&sb&&me&&!dirty)pullProfile()});
+
 
 async function loadEvents(){if(!db)return;try{const qs=await withTimeout(db.collection('events').limit(1000).get(),10000);events=[];meta={};
     qs.docs.forEach(d=>{const x=d.data();if(!x)return;if(d.id==='_meta')meta=JSON.parse(JSON.stringify(x));else if(x.artist&&x.date&&x.city)events.push(x)});catalogNote=''}
@@ -213,7 +270,8 @@ async function boot(){render();
           if(snap.exists){const d=clean(snap.data());if(d.updatedAt>=state.updatedAt)state=d}canSync=true}catch(e){}}
       await loadEvents()}}catch(e){}
   if(!db){try{const r=await fetch('events.json',{cache:'no-store'});if(r.ok){const j=await r.json();events=(Array.isArray(j.events)?j.events:[]).filter(x=>x&&x.artist&&x.date&&x.city);meta={lastRun:j.lastRun||''}}}catch(e){}}
-  loaded=true;render()}
+  loaded=true;render();
+  if(!db){if(/[#&]error(_code)?=/.test(location.hash)){acct.msg='That sign-in link has expired or was already used. Ask for a new code below.';history.replaceState(null,'','#account')}await initCloud();render()}}
 
 /* ---------- matching ---------- */
 const inCity=(e,c)=>norm(e.city)===c||(e.iata&&AP[String(e.iata).toUpperCase()]&&norm(AP[String(e.iata).toUpperCase()])===c);
@@ -320,7 +378,7 @@ function viewTastes(){const out=[];
       h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const c=resolveCity(ev.target.elements['n-city'].value);if(c&&!state.network.some(x=>norm(x)===norm(c)))state.network.push(c);netOpen=true;commit()}},
         h('label',null,'Cities you can bid for',h('input',{type:'text',id:'n-city',name:'n-city',autocomplete:'off',placeholder:'New York or JFK'})),h('button',{type:'submit',class:'ghost'},'Add city')),
       h('div',{class:'chips'},state.network.map((c,i)=>h('span',{class:'chip'},c,h('button',{class:'x',type:'button','aria-label':'Remove '+c,onclick:()=>{state.network.splice(i,1);netOpen=true;commit()}},'×')))))));
-  out.push(h('div',{style:'display:flex;flex-direction:column;gap:8px'},h('p',{class:'hint'},canSync?'Your list is saved to your account, so Claude searches dates for it.':'Your list is saved on this device only. Send it to the owner of this page to have your artists searched.'),
+  out.push(h('div',{style:'display:flex;flex-direction:column;gap:8px'},h('p',{class:'hint'},canSync?'Your list is saved to your account, so Claude searches dates for it.':cloudOn?'Your list is saved to your account and follows you on all your devices. Send it to the owner of this page to have your artists searched.':['Your list is saved on this device only. Send it to the owner of this page to have your artists searched.',db?null:[' ',h('a',{href:'#account'},'Sign in'),' to keep it on all your devices.']]),
     h('div',null,h('button',{class:'ghost',type:'button',onclick:async ev=>{const txt=(state.airline?state.airline+' · ':'')+(state.home?'home '+state.home+'\n':'\n')+state.interests.map(i=>i.name+(i.must?' (must-see)':'')).join('\n');try{await navigator.clipboard.writeText(txt);ev.target.textContent='Copied'}catch(e){ev.target.textContent='Copy not allowed here'}}},'Copy my list'))));
   if(isOwner&&db){out.push(h('h2',null,'Friends’ artists'));
     out.push(h('div',{class:'card'},h('div',{class:'pad'},h('label',null,'One artist per line. Claude searches dates for these too.',h('textarea',{id:'x-artists'},(Array.isArray(meta.extraArtists)?meta.extraArtists:[]).join('\n'))),
@@ -392,9 +450,56 @@ function viewRoster(){const out=[];
   if(importMsg)out.push(h('p',{class:'note'},importMsg));
   return out}
 
+
+/* ---------- account + privacy ---------- */
+function viewAccount(){const out=[h('h2',null,'Your account')];
+  if(db){out.push(h('div',{class:'quiet'},h('p',null,'This version of the app is synced through Claude.')));return out}
+  if(!sb){out.push(h('div',{class:'quiet'},h('p',null,loaded?'Accounts cannot be reached right now.':'Loading…'),loaded?h('p',{class:'hint'},'Check your connection and reopen the app. Your profile stays on this device meanwhile.'):null));return out}
+  if(me){out.push(h('div',{class:'card'},h('div',{class:'pad'},
+      h('p',null,'Signed in as ',h('b',{style:'overflow-wrap:anywhere'},me.email||'')),
+      h('p',{class:cloudErr?'note':'hint'},cloudErr||(cloudOn?'Your profile is saved on the server and follows you on all your devices.':'Loading your profile…')),
+      h('div',null,h('button',{class:'ghost',type:'button',onclick:signOut},'Sign out')),
+      h('p',{class:'hint'},'Signing out keeps a copy of your profile on this device.'))));
+    out.push(h('h2',null,'Delete my account'));
+    out.push(h('div',{class:'card'},h('div',{class:'pad'},
+      h('p',{class:'hint'},'Deletes your account and everything stored about you on the server (email, artists, network, stays), and clears this device. This cannot be undone.'),
+      acct.confirmDel?h('div',{class:'inline'},h('button',{type:'button',disabled:acct.busy,onclick:deleteAccount},acct.busy?'Deleting…':'Yes, delete everything'),h('button',{class:'ghost',type:'button',onclick:()=>{acct.confirmDel=false;render()}},'Cancel'))
+        :h('div',null,h('button',{class:'ghost',type:'button',onclick:()=>{acct.confirmDel=true;render()}},'Delete my account')),
+      acct.msg?h('p',{class:'note'},acct.msg):null)))}
+  else{out.push(h('div',{class:'card'},h('div',{class:'pad'},
+      h('p',null,'Sign in with your email to keep your profile on all your devices. No password: you receive a code by email.'),
+      h('p',{class:'hint'},h('b',null,'What is stored: '),'your email address, the artists and themes you follow, your airline, home city, network cities and your stays (city, airport, dates). ',h('b',null,'Why: '),'to show you the shows that match your layovers on all your devices, and to search tour dates for the artists followed in the app, as a list with no name attached. Stored in the European Union, never sold or shared. You can delete everything at any time. ',h('a',{href:'#privacy'},'Privacy policy')),
+      acct.step==='code'?[
+        h('p',{class:'note'},'Email sent to '+acct.email+'. Enter the code it contains. The link in the email works too, but it opens in your browser, not in the app on your home screen.'),
+        h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const c=ev.target.elements['a-code'].value.replace(/\D/g,'');if(c)checkCode(c)}},
+          h('label',null,'Code from the email',h('input',{type:'text',id:'a-code',name:'a-code',inputmode:'numeric',autocomplete:'one-time-code',maxlength:'12',placeholder:'123456'})),
+          h('button',{type:'submit',disabled:acct.busy},acct.busy?'Checking…':'Sign in')),
+        h('div',null,h('button',{class:'ghost',type:'button',onclick:()=>{acct.step='';acct.msg='';render()}},'Use another email or send again'))]
+      :h('form',{class:'inline',onsubmit:ev=>{ev.preventDefault();const m=ev.target.elements['a-email'].value.trim().toLowerCase();if(/^\S+@\S+\.\S+$/.test(m))sendCode(m);else{acct.msg='Enter a valid email address.';render()}}},
+          h('label',null,'Email',h('input',{type:'email',id:'a-email',name:'a-email',autocomplete:'email',inputmode:'email',value:acct.email,placeholder:'you@example.com'})),
+          h('button',{type:'submit',disabled:acct.busy},acct.busy?'Sending…':'Email me a code')),
+      acct.msg?h('p',{class:'note'},acct.msg):null)))}
+  out.push(h('p',{class:'hint'},h('a',{href:'#privacy'},'Privacy policy')));return out}
+const POLICY=[['Politique de confidentialité',[
+  ['Qui est responsable','Layover Live est une application personnelle créée par Alexis, navigant, pour ses collègues. Contact : '+CONTACT+'.'],
+  ['Sans compte','Rien n’est envoyé : vos artistes, votre réseau et vos escales restent sur votre téléphone.'],
+  ['Avec un compte, ce qui est enregistré',['Votre adresse e-mail, pour vous connecter (code ou lien envoyé par e-mail, sans mot de passe).','Votre profil : artistes et thèmes suivis, compagnie, ville de base, villes du réseau.','Vos escales : ville, code aéroport, dates d’arrivée et de départ. Jamais votre calendrier complet.']],
+  ['Pourquoi',['Retrouver votre profil sur tous vos appareils.','Vous montrer les spectacles qui tombent pendant vos escales.','Chercher les dates de tournée des artistes suivis dans l’app : la recherche ne reçoit qu’une liste regroupée d’artistes et d’escales (ville et dates), sans nom ni e-mail.'],'Base légale : la fourniture du service que vous demandez en créant un compte.'],
+  ['Qui y a accès','Vous seul pouvez lire et modifier votre profil dans l’app. Alexis, comme administrateur, peut techniquement accéder à la base. Rien n’est vendu, partagé, ni utilisé pour de la publicité. Il n’y a ni cookie publicitaire ni outil de mesure d’audience.'],
+  ['Prestataires techniques',['Supabase héberge les comptes et les profils, dans l’Union européenne.','GitHub Pages sert la page de l’app et le catalogue public des spectacles, qui ne contient aucune donnée personnelle.','Les polices d’écriture sont chargées depuis Google Fonts.','Comme tout site web, ces services voient votre adresse IP au moment où vous ouvrez l’app.']],
+  ['Combien de temps','Jusqu’à la suppression de votre compte. Le bouton « Delete my account » (page Your account) efface immédiatement votre compte, votre profil et vos escales du serveur, et vide l’app sur l’appareil utilisé.'],
+  ['Vos droits','Accès, rectification, effacement, portabilité (bouton « Copy my profile »), opposition : depuis l’app ou en écrivant à '+CONTACT+'. Vous pouvez aussi saisir la CNIL (cnil.fr).']]],
+ ['Privacy policy (English summary)',[
+  ['In short','Without an account, everything stays on your phone. With an account, the server stores your email address, your profile (artists and themes followed, airline, home city, network cities) and your stays (city, airport code, dates), never your full calendar.'],
+  ['Use','To sync your profile between your devices, show the shows that match your layovers, and search tour dates from a grouped list of artists and stays with no name or email attached. Nothing is sold, shared or used for advertising.'],
+  ['Where and how long','Accounts are hosted by Supabase in the European Union, until you delete your account with “Delete my account”, which erases everything at once. Questions or requests: '+CONTACT+'.']]]];
+function viewPrivacy(){const out=[];POLICY.forEach(([title,parts])=>{out.push(h('h2',null,title));
+    out.push(h('div',{class:'card'},h('div',{class:'pad policy'},parts.map(([t,body,after])=>[h('h3',null,t),Array.isArray(body)?h('ul',null,body.map(x=>h('li',null,x))):h('p',null,body),after?h('p',null,after):null]))))});
+  out.push(h('p',{class:'hint'},'Version du 11 décembre 2026. ',h('a',{href:'#account'},'Your account')));return out}
+
 /* ---------- shell ---------- */
-const VIEWS={layovers:viewLayovers,'must-see':viewMust,tastes:viewTastes,roster:viewRoster};
-function renderStatus(){const el=document.getElementById('status');el.textContent=!loaded?'Loading':canSync?'Synced':'This device';el.className='status'+(canSync?' on':'')}
+const VIEWS={layovers:viewLayovers,'must-see':viewMust,tastes:viewTastes,roster:viewRoster,account:viewAccount,privacy:viewPrivacy};
+function renderStatus(){const el=document.getElementById('status');const on=canSync||cloudOn;el.textContent=!loaded?'Loading':on?'Synced':'This device';el.className='status'+(on?' on':'');el.setAttribute('aria-label',(on?'Synced':'This device')+': your account')}
 function render(){const key=VIEWS[location.hash.slice(1)]?location.hash.slice(1):'layovers';
   document.querySelectorAll('#nav a').forEach(a=>{if(a.getAttribute('href')==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   document.getElementById('main').replaceChildren(...VIEWS[key]().filter(Boolean));renderStatus()}
