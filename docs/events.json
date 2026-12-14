@@ -1,50 +1,6 @@
 {
- "lastRun": "2026-12-09",
+ "lastRun": "2026-12-14",
  "events": [
-  {
-   "artist": "Guillaume Guisset",
-   "city": "Paris",
-   "date": "2026-12-03",
-   "venue": "La Scala Paris, 19:15 (sold out on Fnac, waiting list)",
-   "iata": "CDG",
-   "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-  },
-  {
-   "artist": "Matt Rife",
-   "city": "Las Vegas",
-   "date": "2026-12-04",
-   "venue": "Dolby Live at Park MGM",
-   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-  },
-  {
-   "artist": "Jim Jefferies",
-   "city": "Calgary",
-   "date": "2026-12-05",
-   "venue": "Southern Alberta Jubilee Auditorium",
-   "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
-  },
-  {
-   "artist": "Matt Rife",
-   "city": "Highland",
-   "date": "2026-12-05",
-   "venue": "Yaamava' Theater",
-   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-  },
-  {
-   "artist": "Michael Blaustein",
-   "city": "Toronto",
-   "date": "2026-12-05",
-   "venue": "Meridian Hall",
-   "iata": "YYZ",
-   "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
-  },
-  {
-   "artist": "Matt Rife",
-   "city": "Highland",
-   "date": "2026-12-06",
-   "venue": "Yaamava' Theater",
-   "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-  },
   {
    "artist": "Michael Blaustein",
    "city": "Los Angeles",
@@ -87,21 +43,6 @@
    "url": "https://www.jambase.com/band/deadmau5"
   },
   {
-   "artist": "Drumcode LA: Adam Beyer, Dreya V, Marco Faraone",
-   "city": "Los Angeles",
-   "date": "2026-12-11",
-   "venue": "Reframe Studios",
-   "iata": "LAX",
-   "tickets": "https://dice.fm/event/mxyk5l-drumcode-la-11th-dec-reframe-studios-indoors-los-angeles-tickets",
-   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-   "similarTo": [
-    "Boris brejcha",
-    "Gesaffelstein",
-    "Anyma"
-   ],
-   "why": "Big-room driving techno night from Adam Beyer's Drumcode label"
-  },
-  {
    "artist": "Guillaume Guisset",
    "city": "Paris",
    "date": "2026-12-11",
@@ -118,35 +59,6 @@
    "url": "https://www.rateyourseats.com/tickets/michael-blaustein"
   },
   {
-   "artist": "Oliver Koletzki",
-   "city": "Los Angeles",
-   "date": "2026-12-11",
-   "venue": "Origin",
-   "iata": "LAX",
-   "tickets": "https://www.eventbrite.com/e/origin-presents-oliver-koletzki-tickets-2004052220138",
-   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-   "similarTo": [
-    "Monolink",
-    "Worakls",
-    "Ben bohmer"
-   ],
-   "why": "Berlin melodic house veteran, same scene as Monolink and Worakls"
-  },
-  {
-   "artist": "Orgy",
-   "city": "Los Angeles",
-   "date": "2026-12-11",
-   "venue": "Whisky a Go Go, West Hollywood",
-   "iata": "LAX",
-   "url": "https://www.songkick.com/venues/16270-whisky-a-go-go",
-   "similarTo": [
-    "Korn",
-    "Linkin park",
-    "System of a down"
-   ],
-   "why": "Late-90s industrial nu-metal from Korn's Family Values scene, in a small club"
-  },
-  {
    "artist": "Tinlicker",
    "city": "New York",
    "date": "2026-12-11",
@@ -155,41 +67,12 @@
    "url": "https://www.jambase.com/band/tinlicker"
   },
   {
-   "artist": "Ali Wong: Work In Progress",
-   "city": "Los Angeles",
-   "date": "2026-12-12",
-   "venue": "Hollywood Improv, The Lab (7:30pm)",
-   "iata": "LAX",
-   "tickets": "https://improv.com/hollywood/event/ali+wong%3a+work+in+progress/15089633/",
-   "url": "https://improv.com/hollywood/calendar/",
-   "similarTo": [
-    "Bill burr",
-    "Jim jefferies"
-   ],
-   "why": "Arena-level English-language stand-up testing new material in a club"
-  },
-  {
    "artist": "Anyma",
    "city": "Paris",
    "date": "2026-12-12",
    "venue": "Paris La Défense Arena",
    "iata": "CDG",
    "url": "https://www.anyma.com/paris"
-  },
-  {
-   "artist": "Bedouin presents Saga",
-   "city": "Los Angeles",
-   "date": "2026-12-12",
-   "venue": "Reframe Studios",
-   "iata": "LAX",
-   "tickets": "https://dice.fm/event/v3lm7d-bedouin-presents-saga-12th-dec-reframe-studios-indoors-los-angeles-tickets",
-   "url": "https://19hz.info/eventlisting_LosAngeles.php",
-   "similarTo": [
-    "Rufus du sol",
-    "Monolink",
-    "Tinlicker"
-   ],
-   "why": "Melodic, desert-tinged deep house duo with a live-feel set"
   },
   {
    "artist": "Diplo",
@@ -206,21 +89,6 @@
    "iata": "CDG",
    "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-  },
-  {
-   "artist": "KROQ Almost Acoustic Christmas: Foo Fighters, Weezer, Sublime, Interpol",
-   "city": "Los Angeles",
-   "date": "2026-12-12",
-   "venue": "Kia Forum, Inglewood (5:30pm)",
-   "iata": "LAX",
-   "tickets": "https://www.livenation.com/event/vv170Z_4GkRKOrWv/kroq-almost-acoustic-christmas",
-   "url": "https://www.livenation.com/event/vv170Z_4GkRKOrWv/kroq-almost-acoustic-christmas",
-   "similarTo": [
-    "Red hot chili peppers",
-    "Linkin park",
-    "Simple plan"
-   ],
-   "why": "Alt-rock arena night: Foo Fighters, Weezer, Sublime - the 2000s rock scene he follows"
   },
   {
    "artist": "Michael Blaustein",
@@ -249,8 +117,26 @@
    "date": "2026-12-14",
    "venue": "Hollywood Improv, Main Room (Jess Hopkins & Friends, guest spot, 7:15pm)",
    "iata": "LAX",
-   "tickets": "https://www.livenation.com/venue/rZ7HnEZ178sj4/hollywood-improv-the-main-room-events",
+   "tickets": "https://www.ticketweb.com/event/jess-hopkins-friends-ft-hollywood-improv-the-main-room-tickets/14384644",
    "url": "https://www.livenation.com/venue/rZ7HnEZ178sj4/hollywood-improv-the-main-room-events"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Reykjavik",
+   "date": "2026-12-15",
+   "venue": "Harpa Eldborg",
+   "iata": "KEF",
+   "tickets": "https://checkout.tix.is/en/harpa/buyingflow/tickets/20713/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Reykjavik",
+   "date": "2026-12-16",
+   "venue": "Harpa Eldborg",
+   "iata": "KEF",
+   "tickets": "https://checkout.tix.is/en/harpa/buyingflow/tickets/20713/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Death Angel",
@@ -290,10 +176,20 @@
    "why": "Fast crowd-work comic, roast-style like Rife and Carr"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Reykjavik",
+   "date": "2026-12-17",
+   "venue": "Harpa Eldborg",
+   "iata": "KEF",
+   "tickets": "https://checkout.tix.is/en/harpa/buyingflow/tickets/20713/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Anthony Jeselnik",
    "city": "San Diego",
    "date": "2026-12-18",
    "venue": "Jacobs Music Center",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-san-diego-california-12-18-2026/event/0A0064F6018DE04B",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -343,12 +239,58 @@
    "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Stockholm",
+   "date": "2026-12-18",
+   "venue": "Stockholm Waterfront",
+   "iata": "ARN",
+   "tickets": "https://www.eventim.se/event/21301100/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Matt Rife",
    "city": "Fort Worth",
    "date": "2026-12-18",
    "venue": "Ariat Arena (special taping)",
    "tickets": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-fort-worth-texas-12-18-2026/event/0C0064F8CC8C2D66",
    "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Tonight at the Improv ft. Nikki Glaser, Donnell Rawlings, Esther Povitsky",
+   "city": "Los Angeles",
+   "date": "2026-12-18",
+   "venue": "Hollywood Improv (Main Room), 7:30pm",
+   "iata": "LAX",
+   "tickets": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15054723",
+   "url": "https://www.livenation.com/venue/rZ7HnEZ178sj4/hollywood-improv-the-main-room-events",
+   "similarTo": [
+    "Anthony jeselnik",
+    "Jimmy carr",
+    "Bill burr"
+   ],
+   "why": "Roast-queen Nikki Glaser tops an edgy club showcase; a 9:30pm show also runs"
+  },
+  {
+   "artist": "WORK presents: 999999999 [4 HR Set], JIA, Trovarsi [LIVE]",
+   "city": "Los Angeles",
+   "date": "2026-12-18",
+   "venue": "TBA warehouse location, Los Angeles (announced to ticket holders), 11pm",
+   "iata": "LAX",
+   "tickets": "https://ra.co/events/2586892",
+   "url": "https://www.technoairlines.com/event/work-presents-999999999-4-hr-set-jia-trovarsi-live-tba-los-angeles-2026-12-18",
+   "similarTo": [
+    "Gesaffelstein",
+    "Boris brejcha"
+   ],
+   "why": "Hard, dark acid-techno warehouse night: 4-hour set from the Italian duo"
+  },
+  {
+   "artist": "Worakls",
+   "city": "Geneva",
+   "date": "2026-12-18",
+   "venue": "Hangar Orix, Meyrin",
+   "iata": "GVA",
+   "url": "https://shotgun.live/fr/artists/worakls"
   },
   {
    "artist": "Anthony Jeselnik",
@@ -389,12 +331,20 @@
    "url": "https://www.jambase.com/band/simple-plan"
   },
   {
+   "artist": "Worakls",
+   "city": "Budapest",
+   "date": "2026-12-19",
+   "venue": "Óbuda Bay",
+   "iata": "BUD",
+   "url": "https://shotgun.live/fr/artists/worakls"
+  },
+  {
    "artist": "Anthony Jeselnik",
    "city": "Los Angeles",
    "date": "2026-12-21",
    "venue": "Hollywood Improv, Main Room (Tonight at the Improv, guest spot, 7:15pm)",
    "iata": "LAX",
-   "tickets": "https://www.livenation.com/venue/rZ7HnEZ178sj4/hollywood-improv-the-main-room-events",
+   "tickets": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14430074",
    "url": "https://www.livenation.com/venue/rZ7HnEZ178sj4/hollywood-improv-the-main-room-events"
   },
   {
@@ -404,6 +354,19 @@
    "venue": "Nubank Parque",
    "iata": "GRU",
    "url": "https://www.songkick.com/artists/8568054-anyma/calendar"
+  },
+  {
+   "artist": "Defected Phuket Winter Residency (opening night)",
+   "city": "Phuket",
+   "date": "2026-12-26",
+   "venue": "Illuzion, Bangla Road, Patong",
+   "iata": "HKT",
+   "url": "https://djmag.com/news/defected-announces-illuzion-phuket-winter-residency",
+   "similarTo": [
+    "Diplo",
+    "Deadmau5"
+   ],
+   "why": "Defected house-label night at Phuket's big-room superclub; lineup not announced"
   },
   {
    "artist": "Matt Rife",
@@ -522,6 +485,14 @@
    "url": "https://www.jambase.com/band/tinlicker"
   },
   {
+   "artist": "Worakls",
+   "city": "Nimes",
+   "date": "2026-12-31",
+   "venue": "Le Clos de Provence (United NYE 2027)",
+   "tickets": "https://shotgun.live/fr/events/united-nye-2027-worakls",
+   "url": "https://shotgun.live/fr/events/united-nye-2027-worakls"
+  },
+  {
    "artist": "Diplo",
    "city": "Sydney",
    "date": "2027-01-01",
@@ -559,18 +530,52 @@
    "url": "https://www.songkick.com/artists/8568054-anyma/calendar"
   },
   {
+   "artist": "Monolink",
+   "city": "Tulum",
+   "date": "2027-01-04",
+   "venue": "Bagatelle Tulum",
+   "url": "https://www.tulum.party/news/news-monolink-bagatelle-tulum-january-4"
+  },
+  {
    "artist": "Ricky Gervais",
    "city": "Guildford",
    "date": "2027-01-05",
    "venue": "G Live (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-guildford-05-01-2027/event/37006555D6939E01",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
+  },
+  {
+   "artist": "Deadmau5",
+   "city": "Las Vegas",
+   "date": "2027-01-06",
+   "venue": "Marquee Nightclub",
+   "iata": "LAS",
+   "url": "https://concerts.hypebot.com/artist/d/169016-deadmau5"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Tokyo",
+   "date": "2027-01-06",
+   "venue": "Kanadevia Hall (Tokyo Dome City Hall)",
+   "tickets": "https://comedy.zaiko.io/en/e/jimmycarr-laughs-tokyo",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Ricky Gervais",
    "city": "Guildford",
    "date": "2027-01-06",
    "venue": "G Live (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-guildford-06-01-2027/event/37006557C624C30E",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Taipei",
+   "date": "2027-01-07",
+   "venue": "NTUT",
+   "iata": "TPE",
+   "tickets": "https://strnetwork.kktix.cc/events/lgw8e",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Matt Rife",
@@ -579,6 +584,23 @@
    "venue": "United Center",
    "tickets": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-chicago-illinois-01-07-2027/event/0400635DF7789B18",
    "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
+  },
+  {
+   "artist": "Worakls",
+   "city": "Mexico City",
+   "date": "2027-01-07",
+   "venue": "LooLoo Studio",
+   "iata": "MEX",
+   "url": "https://www.songkick.com/es/venues/3769259-looloo"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Manila",
+   "date": "2027-01-08",
+   "venue": "New Frontier Theater",
+   "iata": "MNL",
+   "tickets": "https://www.ticketnet.com.ph/event-detail/Jimmy-Carr-Manila-2027",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Matt Rife",
@@ -602,6 +624,7 @@
    "date": "2027-01-09",
    "venue": "Reframe Studios",
    "iata": "LAX",
+   "tickets": "https://www.axs.com/events/1708052",
    "url": "https://www.jambase.com/band/deadmau5"
   },
   {
@@ -621,6 +644,15 @@
    "url": "https://www.jambase.com/band/diplo"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Bali",
+   "date": "2027-01-10",
+   "venue": "ICC",
+   "iata": "DPS",
+   "tickets": "https://megatix.co.id/events/jimmy-carr-bali-jan10",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Matt Rife",
    "city": "Huntsville",
    "date": "2027-01-10",
@@ -633,22 +665,52 @@
    "city": "Bournemouth",
    "date": "2027-01-11",
    "venue": "Bournemouth International Centre (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-bournemouth-11-01-2027/event/36006555B360446D",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Jakarta",
+   "date": "2027-01-12",
+   "venue": "The Kasablanka Hall",
+   "iata": "CGK",
+   "tickets": "https://megatix.co.id/events/jimmy-carr-jakarta-jan12",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Ricky Gervais",
    "city": "Bournemouth",
    "date": "2027-01-12",
    "venue": "Bournemouth International Centre (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-bournemouth-12-01-2027/event/36006555AE7F3F00",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Kuala Lumpur",
+   "date": "2027-01-13",
+   "venue": "Megastar Arena",
+   "iata": "KUL",
+   "tickets": "https://www.maiseat.com/en-US/shows/18179",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Anthony Jeselnik",
    "city": "Boston",
    "date": "2027-01-14",
-   "venue": "The Wilbur (resale listing, to confirm)",
+   "venue": "The Wilbur",
    "iata": "BOS",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-boston-massachusetts-01-14-2027/event/01006581DE13EDD9",
    "url": "https://theater.guide/events/anthony-jeselnik/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Singapore",
+   "date": "2027-01-14",
+   "venue": "The Star Theatre",
+   "iata": "SIN",
+   "tickets": "https://www.sistic.com.sg/events/jimmy0127",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Anthony Jeselnik",
@@ -656,7 +718,16 @@
    "date": "2027-01-15",
    "venue": "The Wilbur",
    "iata": "BOS",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-boston-massachusetts-01-15-2027/event/0100654FA876CA16",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Boris Brejcha",
+   "city": "Perth",
+   "date": "2027-01-15",
+   "venue": "Dangerous Goods XXL Festival, Arena Joondalup",
+   "iata": "PER",
+   "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
   },
   {
    "artist": "Guillaume Guisset",
@@ -702,7 +773,16 @@
    "date": "2027-01-16",
    "venue": "The Wilbur",
    "iata": "BOS",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-boston-massachusetts-01-16-2027/event/0100654FA86FCA06",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Boris Brejcha",
+   "city": "Sydney",
+   "date": "2027-01-16",
+   "venue": "Dangerous Goods XXL Festival, Sydney Showground",
+   "iata": "SYD",
+   "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
   },
   {
    "artist": "Guillaume Guisset",
@@ -718,6 +798,15 @@
    "venue": "Crown Theatre Perth",
    "iata": "PER",
    "url": "https://concerts.hypebot.com/artist/j/185816-jim-jefferies"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Bangkok",
+   "date": "2027-01-16",
+   "venue": "Muangthai Rachadalai Theatre",
+   "iata": "BKK",
+   "tickets": "https://megatix.in.th/events/jimmy-carr-laughs-funny",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Michael Blaustein",
@@ -737,6 +826,15 @@
    "url": "https://www.technoairlines.com/event/worakls-audio-2027-01-16"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Bangkok",
+   "date": "2027-01-17",
+   "venue": "UOB Live",
+   "iata": "BKK",
+   "tickets": "https://megatix.in.th/events/jimmycarr-day2",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Michael Blaustein",
    "city": "Greensboro",
    "date": "2027-01-17",
@@ -752,11 +850,57 @@
    "url": "https://www.jambase.com/band/worakls"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Hong Kong",
+   "date": "2027-01-18",
+   "venue": "MacPherson Stadium",
+   "iata": "HKG",
+   "tickets": "https://www.ticketflap.com/jimmycarr2027",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Hong Kong",
+   "date": "2027-01-19",
+   "venue": "MacPherson Stadium",
+   "iata": "HKG",
+   "tickets": "https://www.ticketflap.com/jimmycarr2027",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Singapore",
+   "date": "2027-01-20",
+   "venue": "The Star Theatre",
+   "iata": "SIN",
+   "tickets": "https://www.sistic.com.sg/events/jimmy0127",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Guillaume Guisset",
    "city": "Besancon",
    "date": "2027-01-21",
    "venue": "Le Scènacle",
+   "tickets": "https://www.seetickets.com/fr/tr/event/guillaume-guisset/le-scenacle/11792989",
    "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Singapore",
+   "date": "2027-01-21",
+   "venue": "The Star Theatre",
+   "iata": "SIN",
+   "tickets": "https://www.sistic.com.sg/events/jimmy0127",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
+   "artist": "Boris Brejcha",
+   "city": "Brisbane",
+   "date": "2027-01-22",
+   "venue": "Dangerous Goods XXL Festival, Eatons Hill Hotel",
+   "iata": "BNE",
+   "tickets": "https://de.ra.co/events/2517336",
+   "url": "https://de.ra.co/events/2517336"
   },
   {
    "artist": "Guillaume Guisset",
@@ -778,6 +922,7 @@
    "city": "Sydney",
    "date": "2027-01-22",
    "venue": "Accor Stadium",
+   "tickets": "https://systemofadown.ticketek.com.au/",
    "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
   },
   {
@@ -788,6 +933,14 @@
    "iata": "CDG",
    "tickets": "https://shotgun.live/events/t7-worakls-presente-overture",
    "url": "https://app.discotech.me/events/38289277-t7-worakls-presente-overture-at-t7"
+  },
+  {
+   "artist": "Boris Brejcha",
+   "city": "Melbourne",
+   "date": "2027-01-23",
+   "venue": "Dangerous Goods XXL Festival, Melbourne Showgrounds",
+   "iata": "MEL",
+   "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
   },
   {
    "artist": "Diplo",
@@ -809,6 +962,7 @@
    "date": "2027-01-24",
    "venue": "ShipRocked cruise, Port of Miami (24-30 Jan)",
    "iata": "MIA",
+   "tickets": "https://reservations.ask4ent.com/Booking/Reservation/Start?tripID=3994",
    "url": "https://www.jambase.com/festival/shiprocked-2027"
   },
   {
@@ -816,6 +970,7 @@
    "city": "Victoria",
    "date": "2027-01-25",
    "venue": "Save-On-Foods Memorial Centre",
+   "tickets": "https://www.livenation.com/event/16v7Z_ffzG7HshW/simple-plan-bigger-than-you-think-canada-tour",
    "url": "https://themusicuniverse.com/simple-plan-reveals-first-proper-cross-canadian-tour-in-over-ten-years/"
   },
   {
@@ -845,6 +1000,7 @@
    "city": "Melbourne",
    "date": "2027-01-27",
    "venue": "Marvel Stadium",
+   "tickets": "https://systemofadown.ticketek.com.au/",
    "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
   },
   {
@@ -859,6 +1015,7 @@
    "city": "Las Vegas",
    "date": "2027-01-28",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-01-28-2027/event/170064619015BB05",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
   },
   {
@@ -872,8 +1029,25 @@
    "artist": "Anthony Jeselnik",
    "city": "Austin",
    "date": "2027-01-29",
-   "venue": "Long Center, Dell Hall (resale listing, to confirm)",
+   "venue": "Long Center, Dell Hall",
+   "tickets": "https://my.thelongcenter.org/4494/4495",
    "url": "https://theater.guide/events/anthony-jeselnik/"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Rouen",
+   "date": "2027-01-29",
+   "venue": "Théâtre à l'Ouest / Le P'tit Ouest, 19:00",
+   "url": "https://www.infoconcert.com/artiste/guillaume-guisset-201487/dates-du-spectacle"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Bengaluru",
+   "date": "2027-01-29",
+   "venue": "Good Shepherd Hall",
+   "iata": "BLR",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-bengaluru-2027-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Michael Blaustein",
@@ -895,6 +1069,7 @@
    "date": "2027-01-30",
    "venue": "Bayou Music Center",
    "iata": "IAH",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-houston-texas-01-30-2027/event/3A00654D02911ED0",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -910,6 +1085,7 @@
    "date": "2027-01-30",
    "venue": "Igloofest, Old Port of Montreal",
    "iata": "YUL",
+   "tickets": "https://www.axs.com/events/1676365",
    "url": "https://www.jambase.com/band/deadmau5"
   },
   {
@@ -920,10 +1096,20 @@
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Mumbai",
+   "date": "2027-01-30",
+   "venue": "Jamshed Bhabha Theatre, NCPA",
+   "iata": "BOM",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-mumbai-ncpa-2027-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Metallica",
    "city": "Las Vegas",
    "date": "2027-01-30",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-01-30-2027/event/1700646192ABBF9E",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
   },
   {
@@ -933,6 +1119,15 @@
    "venue": "Hollywood Casino Aurora, Aurora IL",
    "tickets": "https://www.ticketmaster.com/michael-blaustein-bad-bad-boy-aurora-illinois-01-30-2027/event/0700654CA6F835A1",
    "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Mumbai",
+   "date": "2027-01-31",
+   "venue": "Sri Shanmukhananda Chandrasekarendra Saraswathi Auditorium",
+   "iata": "BOM",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-2027-mumbai-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Simple Plan",
@@ -953,13 +1148,24 @@
    "city": "Brisbane",
    "date": "2027-02-01",
    "venue": "Suncorp Stadium",
+   "tickets": "https://systemofadown.ticketek.com.au/",
    "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Pune",
+   "date": "2027-02-02",
+   "venue": "Buntara Bhavana Banquet Hall and Auditorium",
+   "iata": "PNQ",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-2027-pune-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Ricky Gervais",
    "city": "Cardiff",
    "date": "2027-02-02",
    "venue": "Utilita Arena Cardiff (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-cardiff-02-02-2027/event/360065579BE63FFE",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -970,10 +1176,20 @@
    "url": "https://themusicuniverse.com/simple-plan-reveals-first-proper-cross-canadian-tour-in-over-ten-years/"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Hyderabad",
+   "date": "2027-02-03",
+   "venue": "Shilpakala Vedika",
+   "iata": "HYD",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-2027-hyderabad-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Ricky Gervais",
    "city": "Cardiff",
    "date": "2027-02-03",
    "venue": "Utilita Arena Cardiff (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-cardiff-03-02-2027/event/36006557F5AAB427",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -981,7 +1197,17 @@
    "city": "Las Vegas",
    "date": "2027-02-04",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-04-2027/event/17006461A4E6DFE4",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
+  },
+  {
+   "artist": "Bill Burr",
+   "city": "Las Vegas",
+   "date": "2027-02-05",
+   "venue": "Encore Theater at Wynn Las Vegas",
+   "iata": "LAS",
+   "tickets": "https://www.ticketmaster.com/artist/961318?venueId=189062",
+   "url": "https://www.wynnlasvegas.com/entertainment/upcoming-shows/bill-burr-live"
   },
   {
    "artist": "Boris Brejcha",
@@ -989,7 +1215,17 @@
    "date": "2027-02-05",
    "venue": "Igloofest, Old Port of Montreal",
    "iata": "YUL",
+   "tickets": "https://igloofest.ca/en/passes-and-tickets",
    "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Delhi",
+   "date": "2027-02-05",
+   "venue": "Talkatora Indoor Stadium",
+   "iata": "DEL",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-2027-delhi-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Simple Plan",
@@ -1000,18 +1236,38 @@
    "url": "https://www.jambase.com/show/simple-plan-scotiabank-arena-20270205"
   },
   {
+   "artist": "Bill Burr",
+   "city": "Las Vegas",
+   "date": "2027-02-06",
+   "venue": "Encore Theater at Wynn Las Vegas",
+   "iata": "LAS",
+   "tickets": "https://www.ticketmaster.com/artist/961318?venueId=189062",
+   "url": "https://www.wynnlasvegas.com/entertainment/upcoming-shows/bill-burr-live"
+  },
+  {
    "artist": "Boris Brejcha",
    "city": "Toronto",
    "date": "2027-02-06",
    "venue": "Rebel",
    "iata": "YYZ",
+   "tickets": "https://www.ticketweb.ca/event/boris-brejcha-the-rebel-tickets/14413384",
    "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Kolkata",
+   "date": "2027-02-06",
+   "venue": "Kala Mandir",
+   "iata": "CCU",
+   "tickets": "https://www.district.in/events/jimmy-carr-laughs-funny-india-tour-2027-kolkata-buy-tickets",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Metallica",
    "city": "Las Vegas",
    "date": "2027-02-06",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-06-2027/event/17006461A5E1E1F1",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
   },
   {
@@ -1026,6 +1282,7 @@
    "city": "Nantes",
    "date": "2027-02-06",
    "venue": "Warehouse",
+   "tickets": "https://shotgun.live/fr/events/cdj-w-worakls-feat-ekaterina-shelehova-antonin-winter",
    "url": "https://www.jds.fr/artistes/worakls-29674_N"
   },
   {
@@ -1040,6 +1297,7 @@
    "city": "Wellington",
    "date": "2027-02-07",
    "venue": "Hnry Stadium",
+   "tickets": "https://systemofadown.ticketek.com.au/",
    "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
   },
   {
@@ -1047,6 +1305,7 @@
    "city": "Manchester",
    "date": "2027-02-08",
    "venue": "O2 Apollo (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-manchester-08-02-2027/event/36006547DCB7894C",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -1054,6 +1313,7 @@
    "city": "Manchester",
    "date": "2027-02-09",
    "venue": "O2 Apollo (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-manchester-09-02-2027/event/360065539C172E0E",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -1062,6 +1322,21 @@
    "date": "2027-02-09",
    "venue": "Slush Puppie Place",
    "url": "https://themusicuniverse.com/simple-plan-reveals-first-proper-cross-canadian-tour-in-over-ten-years/"
+  },
+  {
+   "artist": "Diplo",
+   "city": "Los Angeles",
+   "date": "2027-02-11",
+   "venue": "Academy LA",
+   "iata": "LAX",
+   "url": "https://www.jambase.com/show/diplo-academy-la-20270211"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Aix-en-Provence",
+   "date": "2027-02-11",
+   "venue": "La Comédie d'Aix, 20:30",
+   "url": "https://www.infoconcert.com/artiste/guillaume-guisset-201487/dates-du-spectacle"
   },
   {
    "artist": "Michael Blaustein",
@@ -1110,6 +1385,14 @@
    "url": "https://www.jambase.com/show/simple-plan-centre-bell-20270212"
   },
   {
+   "artist": "Worakls",
+   "city": "Bordeaux",
+   "date": "2027-02-12",
+   "venue": "Le Rocher de Palmer, Cenon",
+   "iata": "BOD",
+   "url": "https://shotgun.live/fr/artists/worakls"
+  },
+  {
    "artist": "Guillaume Guisset",
    "city": "Nice",
    "date": "2027-02-13",
@@ -1126,6 +1409,14 @@
    "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
   },
   {
+   "artist": "Worakls",
+   "city": "Montpellier",
+   "date": "2027-02-13",
+   "venue": "Rockstore",
+   "iata": "MPL",
+   "url": "https://shotgun.live/fr/artists/worakls"
+  },
+  {
    "artist": "Simple Plan",
    "city": "Moncton",
    "date": "2027-02-14",
@@ -1137,6 +1428,7 @@
    "city": "York",
    "date": "2027-02-15",
    "venue": "York Barbican (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-york-15-02-2027/event/360065559E8E2BDF",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -1151,6 +1443,7 @@
    "city": "York",
    "date": "2027-02-16",
    "venue": "York Barbican (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-york-16-02-2027/event/36006557C2EE7353",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -1165,6 +1458,7 @@
    "city": "Strasbourg",
    "date": "2027-02-17",
    "venue": "Le Point d'Eau, Ostwald",
+   "tickets": "https://www.seetickets.com/fr/d/event/guillaume-guisset/le-point-d-eau/11651747",
    "url": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm"
   },
   {
@@ -1173,6 +1467,7 @@
    "date": "2027-02-18",
    "venue": "Paramount Theatre",
    "iata": "DEN",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-denver-colorado-02-18-2027/event/1E00654EBC6B8BE3",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1180,7 +1475,16 @@
    "city": "Las Vegas",
    "date": "2027-02-18",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-18-2027/event/17006461A4E7DFEA",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
+  },
+  {
+   "artist": "Tinlicker",
+   "city": "Nijmegen",
+   "date": "2027-02-18",
+   "venue": "Doornroosje, Rode Zaal",
+   "tickets": "https://ticketshop.doornroosje.nl/f180932e019a4389970f96c55a663a8d",
+   "url": "https://www.doornroosje.nl/en/event/tinlicker/"
   },
   {
    "artist": "Anthony Jeselnik",
@@ -1188,7 +1492,15 @@
    "date": "2027-02-19",
    "venue": "Paramount Theatre",
    "iata": "DEN",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-denver-colorado-02-19-2027/event/1E00654EBC918C27",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Tinlicker",
+   "city": "Ghent",
+   "date": "2027-02-19",
+   "venue": "Vooruit",
+   "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
   },
   {
    "artist": "Worakls",
@@ -1196,6 +1508,7 @@
    "date": "2027-02-19",
    "venue": "Le Bikini, Ramonville-Saint-Agne",
    "iata": "TLS",
+   "tickets": "https://shotgun.live/fr/events/worakls-friends",
    "url": "https://www.jambase.com/band/worakls"
   },
   {
@@ -1217,13 +1530,64 @@
    "city": "Las Vegas",
    "date": "2027-02-20",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-20-2027/event/17006461A5E1E1F5",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
+  },
+  {
+   "artist": "Tinlicker",
+   "city": "Groningen",
+   "date": "2027-02-20",
+   "venue": "De Oosterpoort",
+   "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
+  },
+  {
+   "artist": "Worakls",
+   "city": "Lyon",
+   "date": "2027-02-20",
+   "venue": "Le Transbordeur, Villeurbanne (Worakls présente Overture)",
+   "iata": "LYS",
+   "tickets": "https://shotgun.live/fr/events/worakls-presente-overture",
+   "url": "https://shotgun.live/fr/artists/worakls"
+  },
+  {
+   "artist": "Tinlicker",
+   "city": "Utrecht",
+   "date": "2027-02-21",
+   "venue": "TivoliVredenburg",
+   "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Brno",
+   "date": "2027-02-23",
+   "venue": "Bobyhall",
+   "tickets": "https://fource.cz/cs/events/jimmy-carr-brno-27/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Prague",
+   "date": "2027-02-24",
+   "venue": "Kongresove Centrum Praha",
+   "iata": "PRG",
+   "tickets": "https://fource.cz/cs/events/jimmy-carr-praha-27/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Krakow",
+   "date": "2027-02-25",
+   "venue": "ICE Krakow",
+   "iata": "KRK",
+   "tickets": "https://fource.pl/events/jimmy-carr-krk-27/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Metallica",
    "city": "Las Vegas",
    "date": "2027-02-25",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-25-2027/event/17006461A4E8DFEC",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
   },
   {
@@ -1255,10 +1619,20 @@
    "url": "https://www.jambase.com/band/diplo"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Istanbul",
+   "date": "2027-02-27",
+   "venue": "Istanbul Kongre Merkezi",
+   "iata": "IST",
+   "tickets": "https://tuzbiberstandup.com/etkinlik/jimmy-carr-laughs-funny",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Metallica",
    "city": "Las Vegas",
    "date": "2027-02-27",
    "venue": "Sphere (Life Burns Faster residency)",
+   "tickets": "https://www.ticketmaster.com/metallica-life-burns-faster-las-vegas-nevada-02-27-2027/event/17006461A5E2E1F9",
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
   },
   {
@@ -1284,6 +1658,15 @@
    "url": "https://www.jds.fr/artistes/worakls-29674_N"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Ankara",
+   "date": "2027-02-28",
+   "venue": "Congresium Kongre ve Sergi Merkezi",
+   "iata": "ESB",
+   "tickets": "https://tuzbiberstandup.com/etkinlik/jimmy-carr-laughs-funny-ankara",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Michael Blaustein",
    "city": "Kansas City",
    "date": "2027-02-28",
@@ -1291,18 +1674,45 @@
    "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Bern",
+   "date": "2027-03-02",
+   "venue": "Kursaal",
+   "tickets": "https://www.ticketcorner.ch/event/jimmy-carr-laughs-funny-kursaal-bern-22177525/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Ben Böhmer",
    "city": "Hakuba",
    "date": "2027-03-03",
    "venue": "Hakuba Happo-One Snow Resort",
+   "tickets": "https://megatix.com.au/events/snow-machine-japan-2027",
    "url": "https://concerts.hypebot.com/artist/b/8577186-ben-bohmer"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Breda",
+   "date": "2027-03-03",
+   "venue": "Chasse Theater",
+   "tickets": "https://www.chasse.nl/nl/programma/jimmy-carr-9gqz",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Anthony Jeselnik",
    "city": "Orlando",
    "date": "2027-03-04",
    "venue": "Hard Rock Live Orlando",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-orlando-florida-03-04-2027/event/22006549A2C04BCD",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Brussels",
+   "date": "2027-03-04",
+   "venue": "Forest National",
+   "iata": "BRU",
+   "tickets": "https://www.vorst-nationaal.be/en/event/jimmy-carr-2fda937b",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Metallica",
@@ -1324,15 +1734,34 @@
    "city": "Nottingham",
    "date": "2027-03-04",
    "venue": "Motorpoint Arena (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-nottingham-04-03-2027/event/35006555F740AEA5",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
    "artist": "Anthony Jeselnik",
    "city": "Atlanta",
    "date": "2027-03-05",
-   "venue": "The Tabernacle (resale listing, to confirm)",
+   "venue": "The Tabernacle",
    "iata": "ATL",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-atlanta-georgia-03-05-2027/event/0E00654DDC3E753D",
    "url": "https://theater.guide/events/anthony-jeselnik/"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Geneva",
+   "date": "2027-03-05",
+   "venue": "Théâtre Les Salons, 20:00 (sold out)",
+   "iata": "GVA",
+   "url": "https://www.infoconcert.com/artiste/guillaume-guisset-201487/dates-du-spectacle"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Zurich",
+   "date": "2027-03-05",
+   "venue": "THE HALL",
+   "iata": "ZRH",
+   "tickets": "https://www.ticketcorner.ch/event/jimmy-carr-laughs-funny-the-hall-22151262/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Michael Blaustein",
@@ -1349,7 +1778,16 @@
    "date": "2027-03-06",
    "venue": "The Tabernacle",
    "iata": "ATL",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-atlanta-georgia-03-06-2027/event/0E00654DD7DD660F",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Geneva",
+   "date": "2027-03-06",
+   "venue": "Théâtre Les Salons, 20:00 (sold out)",
+   "iata": "GVA",
+   "url": "https://www.infoconcert.com/artiste/guillaume-guisset-201487/dates-du-spectacle"
   },
   {
    "artist": "Metallica",
@@ -1387,12 +1825,29 @@
    "url": "https://blabbermouth.net/news/metallica-adds-six-february-2027-shows-to-sphere-residency-a-total-of-20-dates-have-been-announced-so-far"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Cape Town",
+   "date": "2027-03-12",
+   "venue": "Grand Arena, GrandWest",
+   "iata": "CPT",
+   "tickets": "https://www.ticketmaster.co.za/artist/jimmy-carr-laughs-funny-tickets/1220943",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Michael Blaustein",
    "city": "Savannah",
    "date": "2027-03-12",
    "venue": "Johnny Mercer Theatre, Savannah Civic Center",
    "tickets": "https://www.ticketmaster.com/michael-blaustein-bad-bad-boy-savannah-georgia-03-12-2027/event/0E00654AE9E46507",
    "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+  },
+  {
+   "artist": "Tinlicker",
+   "city": "Adelaide",
+   "date": "2027-03-12",
+   "venue": "Adelaide Oval",
+   "iata": "ADL",
+   "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
   },
   {
    "artist": "Boris Brejcha",
@@ -1406,7 +1861,16 @@
    "city": "Austin",
    "date": "2027-03-13",
    "venue": "United Heritage Hall",
+   "tickets": "https://www.axs.com/events/1664577",
    "url": "https://www.jambase.com/band/deadmau5"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Pretoria",
+   "date": "2027-03-13",
+   "venue": "SunBet Arena, Time Square",
+   "tickets": "https://www.ticketmaster.co.za/artist/jimmy-carr-laughs-funny-tickets/1220943",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
   },
   {
    "artist": "Metallica",
@@ -1424,11 +1888,36 @@
    "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
   },
   {
+   "artist": "Tinlicker",
+   "city": "Sydney",
+   "date": "2027-03-13",
+   "venue": "White Bay Power Station, Rozelle",
+   "iata": "SYD",
+   "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Cape Town",
+   "date": "2027-03-14",
+   "venue": "Grand Arena, GrandWest",
+   "iata": "CPT",
+   "tickets": "https://www.ticketmaster.co.za/artist/jimmy-carr-laughs-funny-tickets/1220943",
+   "url": "https://www.jimmycarr.com/tour/rest-of-world/"
+  },
+  {
    "artist": "Michael Blaustein",
    "city": "Wilmington",
    "date": "2027-03-14",
    "venue": "Wilson Center at Cape Fear Community College",
    "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
+  },
+  {
+   "artist": "Tinlicker",
+   "city": "Melbourne",
+   "date": "2027-03-14",
+   "venue": "Point Ormond Reserve, Elwood",
+   "iata": "MEL",
+   "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
   },
   {
    "artist": "Guillaume Guisset",
@@ -1438,17 +1927,37 @@
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Budapest",
+   "date": "2027-03-17",
+   "venue": "Papp Laszlo Budapest Sportarena",
+   "iata": "BUD",
+   "tickets": "https://petaverzum.funcode.hu/events/178970",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Anthony Jeselnik",
    "city": "Cincinnati",
    "date": "2027-03-18",
    "venue": "Andrew J Brady Music Center",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-cincinnati-ohio-03-18-2027/event/1600654E9AB25505",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Warsaw",
+   "date": "2027-03-18",
+   "venue": "COS Torwar",
+   "iata": "WAW",
+   "tickets": "https://fource.pl/events/jimmy-carr-wwa-27/",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Anthony Jeselnik",
    "city": "Columbus",
    "date": "2027-03-19",
    "venue": "Palace Theatre",
+   "tickets": "https://tickets.capa.com/12338",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1471,6 +1980,7 @@
    "city": "Akron",
    "date": "2027-03-20",
    "venue": "Akron Civic Theatre",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-akron-ohio-03-20-2027/event/05006550E0644064",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1482,12 +1992,39 @@
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Malta",
+   "date": "2027-03-20",
+   "venue": "Malta Fairs & Conventions Centre",
+   "iata": "MLA",
+   "tickets": "https://eventworks.mt/jimmy-carr-laughs-funny",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Lisbon",
+   "date": "2027-03-23",
+   "venue": "Campo Pequeno",
+   "iata": "LIS",
+   "tickets": "https://www.ticketline.pt/evento/110207",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Guillaume Guisset",
    "city": "Paris",
    "date": "2027-03-24",
    "venue": "Théâtre des Mathurins",
    "iata": "CDG",
    "url": "https://75.agendaculturel.fr/theatre/guillaume-guisset-en-spectacle.html"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Lisbon",
+   "date": "2027-03-24",
+   "venue": "Coliseu dos Recreios",
+   "iata": "LIS",
+   "tickets": "https://coliseulisboa.bol.pt/Comprar/Bilhetes/181289-jimmy_carr_laughs_funny-coliseu_dos_recreios/Sessoes",
+   "url": "https://www.jimmycarr.com/tour/europe/"
   },
   {
    "artist": "Guillaume Guisset",
@@ -1497,10 +2034,20 @@
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Porto",
+   "date": "2027-03-25",
+   "venue": "Ageas Coliseu",
+   "iata": "OPO",
+   "tickets": "https://www.ticketline.pt/evento/Jimmy-Carr-Laughs-Funny-106075",
+   "url": "https://www.jimmycarr.com/tour/europe/"
+  },
+  {
    "artist": "Monolink",
    "city": "Chamonix",
    "date": "2027-03-25",
    "venue": "unlimited.art",
+   "tickets": "https://shotgun.live/en/festivals/the-unlimited-festival-10-years",
    "url": "https://concerts.hypebot.com/artist/m/10624488-monolink"
   },
   {
@@ -1517,6 +2064,7 @@
    "date": "2027-03-26",
    "venue": "Ultra Music Festival (26-28 Mar, set day to confirm)",
    "iata": "MIA",
+   "tickets": "https://on.fgtix.com/trk/DDCK",
    "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
   },
   {
@@ -1527,12 +2075,29 @@
    "url": "https://www.jambase.com/band/deadmau5"
   },
   {
+   "artist": "Jim Jefferies",
+   "city": "Phoenix",
+   "date": "2027-03-26",
+   "venue": "Orpheum Theatre",
+   "iata": "PHX",
+   "tickets": "https://www.axs.com/events/1742098",
+   "url": "https://www.axs.com/artists/108864/jim-jefferies-tickets"
+  },
+  {
    "artist": "Michael Blaustein",
    "city": "Henderson",
    "date": "2027-03-26",
    "venue": "Green Valley Ranch Grand Events Center",
    "tickets": "https://www.ticketmaster.com/michael-blaustein-bad-bad-boy-tour-henderson-nevada-03-26-2027/event/17006547955FB2BC",
    "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+  },
+  {
+   "artist": "Guillaume Guisset",
+   "city": "Lyon",
+   "date": "2027-03-27",
+   "venue": "Salle Edouard Herriot, 20:00 (no longer bookable on Infoconcert)",
+   "iata": "LYS",
+   "url": "https://www.infoconcert.com/artiste/guillaume-guisset-201487/dates-du-spectacle"
   },
   {
    "artist": "Jim Jefferies",
@@ -1558,6 +2123,7 @@
    "date": "2027-04-01",
    "venue": "Massey Hall",
    "iata": "YYZ",
+   "tickets": "https://masseyhall.mhrth.com/tickets/anthony-jeselnik/",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1579,6 +2145,7 @@
    "city": "Newark",
    "date": "2027-04-03",
    "venue": "New Jersey Performing Arts Center",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-newark-new-jersey-04-03-2027/event/0000654EDF702F73",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1593,6 +2160,7 @@
    "city": "London",
    "date": "2027-04-07",
    "venue": "New Wimbledon Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EB354395E",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1600,6 +2168,7 @@
    "city": "Northampton",
    "date": "2027-04-08",
    "venue": "Royal & Derngate",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EDEDB7226",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1623,6 +2192,7 @@
    "city": "Watford",
    "date": "2027-04-09",
    "venue": "Watford Colosseum",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EA38B2920",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1634,10 +2204,20 @@
    "url": "https://www.ticketnews.com/2026/11/ricky-gervais-announces-2027-legend-shows-in-new-york-chicago-and-toronto/"
   },
   {
+   "artist": "Jim Jefferies",
+   "city": "Montreal",
+   "date": "2027-04-10",
+   "venue": "Theatre Saint-Denis",
+   "iata": "YUL",
+   "tickets": "https://www.axs.com/events/1741426",
+   "url": "https://www.axs.com/artists/108864/jim-jefferies-tickets"
+  },
+  {
    "artist": "Jimmy Carr",
    "city": "Poole",
    "date": "2027-04-10",
    "venue": "Lighthouse Arts Centre",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654CC73F4A54",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1652,26 +2232,30 @@
    "city": "Cardiff",
    "date": "2027-04-14",
    "venue": "New Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654EEBA786D0",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
    "artist": "Anthony Jeselnik",
    "city": "Washington",
    "date": "2027-04-15",
-   "venue": "Warner Theatre"
+   "venue": "Warner Theatre",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-washington-district-of-columbia-04-15-2027/event/1500655CB6986AB0"
   },
   {
    "artist": "Jimmy Carr",
    "city": "Cheltenham",
    "date": "2027-04-15",
    "venue": "Cheltenham Town Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654E9B882238",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
    "artist": "Anthony Jeselnik",
    "city": "Washington",
    "date": "2027-04-16",
-   "venue": "Warner Theatre"
+   "venue": "Warner Theatre",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-washington-district-of-columbia-04-16-2027/event/15006550DEF7E1AC"
   },
   {
    "artist": "Boris Brejcha",
@@ -1681,10 +2265,19 @@
    "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
   },
   {
+   "artist": "Deadmau5",
+   "city": "Wellington",
+   "date": "2027-04-16",
+   "venue": "Ultra New Zealand, Wellington Waterfront",
+   "iata": "WLG",
+   "url": "https://edmhousenetwork.com/ultra-new-zealand-reveals-phase-1-lineup/"
+  },
+  {
    "artist": "Jimmy Carr",
    "city": "London",
    "date": "2027-04-16",
    "venue": "Richmond Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EA2A8287B",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1711,6 +2304,7 @@
    "city": "Richmond",
    "date": "2027-04-17",
    "venue": "Dominion Energy Center",
+   "tickets": "https://www.etix.com/ticket/p/62613082/",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1734,6 +2328,7 @@
    "city": "Reading",
    "date": "2027-04-17",
    "venue": "The Hexagon",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654F9FA631C4",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1783,6 +2378,7 @@
    "city": "Manchester",
    "date": "2027-04-21",
    "venue": "Manchester Opera House",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654FA4784B09",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1790,6 +2386,7 @@
    "city": "Warrington",
    "date": "2027-04-22",
    "venue": "Parr Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EA3E52931",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -1798,6 +2395,23 @@
    "date": "2027-04-23",
    "venue": "Stagecoach (multi-day from 23 Apr, set day to confirm)",
    "url": "https://www.jambase.com/band/diplo"
+  },
+  {
+   "artist": "Jim Jefferies",
+   "city": "Salt Lake City",
+   "date": "2027-04-23",
+   "venue": "Eccles Theater",
+   "iata": "SLC",
+   "tickets": "https://www.axs.com/events/1743408",
+   "url": "https://www.axs.com/artists/108864/jim-jefferies-tickets"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Huddersfield",
+   "date": "2027-04-23",
+   "venue": "Huddersfield Town Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EA8073E37",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
   },
   {
    "artist": "Till Lindemann",
@@ -1817,6 +2431,14 @@
    "iata": "DEN",
    "tickets": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events",
    "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Doncaster",
+   "date": "2027-04-24",
+   "venue": "The Dome",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EB7B74EEC",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
   },
   {
    "artist": "Ricky Gervais",
@@ -1845,6 +2467,15 @@
    ]
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Bucharest",
+   "date": "2027-04-28",
+   "venue": "Sala Palatului",
+   "iata": "OTP",
+   "tickets": "https://www.iabilet.ro/bilete-jimmy-carr-killing-jokes-134484/",
+   "url": "https://www.jimmycarr.com/tour/europe-killing-jokes/"
+  },
+  {
    "artist": "Till Lindemann",
    "city": "San Jose",
    "date": "2027-04-28",
@@ -1861,7 +2492,17 @@
    "date": "2027-04-29",
    "venue": "State Theatre",
    "iata": "MSP",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-minneapolis-minnesota-04-29-2027/event/0600654DDCC82FAA",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Sofia",
+   "date": "2027-04-29",
+   "venue": "NDK, Hall 1",
+   "iata": "SOF",
+   "tickets": "https://www.eventim.bg/eventseries/jimmy-carr-killing-jokes-live-in-bulgaria-4281964/",
+   "url": "https://www.jimmycarr.com/tour/europe-killing-jokes/"
   },
   {
    "artist": "Michael Blaustein",
@@ -1876,7 +2517,16 @@
    "date": "2027-04-30",
    "venue": "State Theatre",
    "iata": "MSP",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-minneapolis-minnesota-04-30-2027/event/0600654DDCC32F9A",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Bratislava",
+   "date": "2027-04-30",
+   "venue": "Gopass Arena",
+   "tickets": "https://www.ticketportal.sk/event/JIMMY-CARR-KILLING-JOKES",
+   "url": "https://www.jimmycarr.com/tour/europe-killing-jokes/"
   },
   {
    "artist": "Michael Blaustein",
@@ -1910,6 +2560,7 @@
    "city": "Detroit",
    "date": "2027-05-01",
    "venue": "The Fillmore Detroit",
+   "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-detroit-michigan-05-01-2027/event/0800654DCACB6A31",
    "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
   },
   {
@@ -1920,10 +2571,27 @@
    "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Dartford",
+   "date": "2027-05-05",
+   "venue": "Orchard Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EE4307748",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "London",
+   "date": "2027-05-06",
+   "venue": "Hackney Empire",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654EFA229275",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
    "artist": "Korn",
    "city": "Daytona Beach",
    "date": "2027-05-06",
    "venue": "Welcome to Rockville, Daytona International Speedway",
+   "tickets": "https://on.fgtix.com/trk/4zUoc",
    "url": "https://concertful.com/tour/korn/"
   },
   {
@@ -1955,6 +2623,15 @@
    "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Leeds",
+   "date": "2027-05-07",
+   "venue": "Leeds Grand Theatre",
+   "iata": "LBA",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654EBC5954B4",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
    "artist": "Jim Jefferies",
    "city": "Orlando",
    "date": "2027-05-08",
@@ -1964,10 +2641,19 @@
    "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Southend",
+   "date": "2027-05-08",
+   "venue": "Cliffs Pavilion",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654D2CBDA665",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
    "artist": "Metallica",
    "city": "Vancouver",
    "date": "2027-05-08",
    "venue": "BC Place",
+   "tickets": "https://www.ticketmaster.ca/metallica-m72-world-tour-vancouver-british-columbia-05-08-2027/event/1100652ED2CADD90",
    "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
   },
   {
@@ -1999,6 +2685,7 @@
    "city": "Manchester",
    "date": "2027-05-10",
    "venue": "O2 Apollo (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-manchester-10-05-2027/event/36006553B5294E1F",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -2024,6 +2711,7 @@
    "city": "Manchester",
    "date": "2027-05-11",
    "venue": "O2 Apollo (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-manchester-11-05-2027/event/36006553B9095231",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -2032,6 +2720,14 @@
    "date": "2027-05-11",
    "venue": "Estadio Obras Sanitarias",
    "url": "https://www.jambase.com/band/simple-plan"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Sunderland",
+   "date": "2027-05-12",
+   "venue": "Sunderland Empire",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654EE131991A",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
   },
   {
    "artist": "Till Lindemann",
@@ -2045,11 +2741,27 @@
    ]
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Dundee",
+   "date": "2027-05-13",
+   "venue": "Caird Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654D95A524F7",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
    "artist": "Metallica",
    "city": "San Diego",
    "date": "2027-05-13",
    "venue": "Snapdragon Stadium",
    "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
+  },
+  {
+   "artist": "Michael Blaustein",
+   "city": "Salt Lake City",
+   "date": "2027-05-13",
+   "venue": "Wiseguys Comedy Cafe, Downtown Salt Lake City (resale listing, to confirm)",
+   "iata": "SLC",
+   "url": "https://theater.guide/events/michael-blaustein/"
   },
   {
    "artist": "Papa Roach",
@@ -2068,11 +2780,30 @@
    "url": "https://www.jambase.com/band/simple-plan"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Aberdeen",
+   "date": "2027-05-14",
+   "venue": "Music Hall",
+   "iata": "ABZ",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654EE926A34E",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
    "artist": "Korn",
    "city": "Ocean City",
    "date": "2027-05-14",
    "venue": "Boardwalk Rock, Ocean City Inlet Beach",
+   "tickets": "https://on.fgtix.com/trk/sDh0b",
    "url": "https://concertful.com/tour/korn/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Glasgow",
+   "date": "2027-05-15",
+   "venue": "SEC Armadillo",
+   "iata": "GLA",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654CA5FB343D",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
   },
   {
    "artist": "Papa Roach",
@@ -2103,6 +2834,7 @@
    "city": "Columbus",
    "date": "2027-05-16",
    "venue": "Sonic Temple, Historic Crew Stadium",
+   "tickets": "https://on.fgtix.com/trk/cAUoc",
    "url": "https://www.jambase.com/article/sonic-temple-2027-lineup"
   },
   {
@@ -2117,15 +2849,25 @@
    "artist": "Simple Plan",
    "city": "Sao Paulo",
    "date": "2027-05-16",
-   "venue": "Allianz Parque",
+   "venue": "Nubank Parque (formerly Allianz Parque)",
    "iata": "GRU",
    "url": "https://www.jambase.com/band/simple-plan"
+  },
+  {
+   "artist": "Worakls",
+   "city": "Paris",
+   "date": "2027-05-16",
+   "venue": "Marvellous Island Festival (Day 2), Plage de Torcy / Île de Loisirs de Vaires-Torcy",
+   "iata": "CDG",
+   "tickets": "https://ra.co/events/2584928",
+   "url": "https://www.technoairlines.com/event/marvellous-island-2027-day-2-15th-anniversary-plage-de-torcy-2027-05-16"
   },
   {
    "artist": "Ricky Gervais",
    "city": "Glasgow",
    "date": "2027-05-17",
    "venue": "SEC Armadillo (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-glasgow-17-05-2027/event/3600654CA81D3679",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -2158,6 +2900,7 @@
    "city": "Glasgow",
    "date": "2027-05-18",
    "venue": "SEC Armadillo (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-glasgow-18-05-2027/event/36006556F3878796",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -2263,6 +3006,7 @@
    "city": "Birmingham",
    "date": "2027-05-26",
    "venue": "Alexandra Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654FA5A34C3C",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2292,6 +3036,7 @@
    "city": "Lincoln",
    "date": "2027-05-27",
    "venue": "Engine Shed",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EF0EF6AF4",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2314,6 +3059,7 @@
    "city": "Stockport",
    "date": "2027-05-28",
    "venue": "Plaza Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654DB59B4DC8",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2329,6 +3075,7 @@
    "city": "Dudley",
    "date": "2027-05-29",
    "venue": "Dudley Town Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654FAC026A2A",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2371,6 +3118,7 @@
    "city": "Ipswich",
    "date": "2027-06-01",
    "venue": "Ipswich Regent",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EC31C59C6",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2381,10 +3129,19 @@
    "url": "https://www.jambase.com/band/simple-plan"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Norwich",
+   "date": "2027-06-02",
+   "venue": "Norwich Theatre Royal",
+   "tickets": "https://norwichtheatre.org/whats-on/jimmy-carr-killing-jokes/",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
    "artist": "Metallica",
    "city": "Raleigh",
    "date": "2027-06-02",
    "venue": "Carter-Finley Stadium",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAvwAJ",
    "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
   },
   {
@@ -2400,6 +3157,7 @@
    "city": "Leicester",
    "date": "2027-06-03",
    "venue": "De Montfort Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EDFA97322",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2410,6 +3168,14 @@
    "url": "https://themusicuniverse.com/papa-roach-unveils-2027-rise-of-the-roach-us-tour-dates/"
   },
   {
+   "artist": "Simple Plan",
+   "city": "Hradec Kralove",
+   "date": "2027-06-03",
+   "venue": "Rock for People, Park 360 (multi-day 3-5 Jun, set day to confirm)",
+   "tickets": "https://rockforpeople.cz/en/tickets/",
+   "url": "https://www.melodicmag.com/news/rock-for-people-announces-3rd-headliner-and-adds-more-bands-to-2027-lineup/"
+  },
+  {
    "artist": "Boris Brejcha",
    "city": "Frankfurt",
    "date": "2027-06-04",
@@ -2417,10 +3183,19 @@
    "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
   },
   {
+   "artist": "Jim Jefferies",
+   "city": "Spokane",
+   "date": "2027-06-04",
+   "venue": "Martin Woldson Theater at The Fox (resale listing, to confirm)",
+   "iata": "GEG",
+   "url": "https://comedy.tickets/tickets/jim-jefferies/"
+  },
+  {
    "artist": "Jimmy Carr",
    "city": "Guildford",
    "date": "2027-06-04",
    "venue": "G Live",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EC8C84952",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2429,6 +3204,14 @@
    "date": "2027-06-04",
    "venue": "Rock am Ring (multi-day from 4 Jun, set day to confirm)",
    "url": "https://www.jambase.com/band/simple-plan"
+  },
+  {
+   "artist": "Deadmau5",
+   "city": "Crownsville",
+   "date": "2027-06-05",
+   "venue": "Back Channel festival, Anne Arundel County Fairgrounds (5-6 Jun, set day to confirm)",
+   "tickets": "https://www.eventbrite.com/e/back-channel-music-festival-tickets-2006076713452",
+   "url": "https://www.jambase.com/festival/back-channel-2027"
   },
   {
    "artist": "Jim Jefferies",
@@ -2549,10 +3332,19 @@
    "url": "https://www.jambase.com/band/simple-plan"
   },
   {
+   "artist": "Jim Jefferies",
+   "city": "Baltimore",
+   "date": "2027-06-12",
+   "venue": "The Lyric Baltimore (resale listing, to confirm)",
+   "iata": "BWI",
+   "url": "https://comedy.tickets/tickets/jim-jefferies/"
+  },
+  {
    "artist": "Metallica",
    "city": "Madison",
    "date": "2027-06-12",
    "venue": "Camp Randall Stadium",
+   "tickets": "https://uwbadgers.evenue.net/events/1548m6166t6541",
    "url": "https://blabbermouth.net/news/metallica-announces-spring-2027-north-american-tour-with-limp-bizkit-and-avatar"
   },
   {
@@ -2601,6 +3393,14 @@
    "url": "https://themusicuniverse.com/papa-roach-unveils-2027-rise-of-the-roach-us-tour-dates/"
   },
   {
+   "artist": "Simple Plan",
+   "city": "Lyon",
+   "date": "2027-06-15",
+   "venue": "LDLC Arena, Decines-Charpieu",
+   "iata": "LYS",
+   "url": "https://www.songkick.com/artists/510330-simple-plan/calendar"
+  },
+  {
    "artist": "Papa Roach",
    "city": "Phoenix",
    "date": "2027-06-16",
@@ -2612,7 +3412,15 @@
    "city": "Portland",
    "date": "2027-06-17",
    "venue": "State Theatre, Portland ME",
+   "tickets": "https://www.ticketmaster.com/event/0100655AAC36953F",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Simple Plan",
+   "city": "Clisson",
+   "date": "2027-06-17",
+   "venue": "Hellfest (multi-day 17-20 Jun, set day to confirm)",
+   "url": "https://www.songkick.com/artists/510330-simple-plan/calendar"
   },
   {
    "artist": "Jim Jefferies",
@@ -2629,6 +3437,7 @@
    "date": "2027-06-18",
    "venue": "Boch Center Wang Theatre",
    "iata": "BOS",
+   "tickets": "https://www.ticketmaster.com/event/0100654FA851C9AB",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2666,6 +3475,7 @@
    "city": "Mashantucket",
    "date": "2027-06-19",
    "venue": "Premier Theater at Foxwoods Resort Casino",
+   "tickets": "https://www.ticketmaster.com/event/1D006550E6D9482B",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2704,6 +3514,15 @@
    "url": "https://www.songkick.com/artists/8568054-anyma/calendar"
   },
   {
+   "artist": "Jimmy Carr",
+   "city": "Boston",
+   "date": "2027-06-20",
+   "venue": "Boch Center Wang Theatre",
+   "iata": "BOS",
+   "tickets": "https://www.ticketmaster.com/event/010065509A839E6A",
+   "url": "https://www.jimmycarr.com/tour/usa/"
+  },
+  {
    "artist": "Simple Plan",
    "city": "Scheessel",
    "date": "2027-06-20",
@@ -2723,6 +3542,7 @@
    "city": "Scranton",
    "date": "2027-06-22",
    "venue": "Scranton Cultural Center",
+   "tickets": "https://www.ticketmaster.com/event/0200655787644DC3",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2737,6 +3557,7 @@
    "city": "Newark",
    "date": "2027-06-23",
    "venue": "New Jersey Performing Arts Center",
+   "tickets": "https://www.ticketmaster.com/event/0000654EE01734D8",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2752,6 +3573,7 @@
    "date": "2027-06-24",
    "venue": "Beacon Theatre",
    "iata": "JFK",
+   "tickets": "https://www.ticketmaster.com/event/3B006550C0B89837",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2766,13 +3588,23 @@
    "city": "Leeds",
    "date": "2027-06-24",
    "venue": "First Direct Arena (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-leeds-24-06-2027/event/1F00655306B778FA",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
+  },
+  {
+   "artist": "Simple Plan",
+   "city": "Ysselsteyn",
+   "date": "2027-06-24",
+   "venue": "Jera On Air (multi-day 24-26 Jun, set day to confirm)",
+   "tickets": "https://www.impericon.com/collections/jera-on-air-tickets",
+   "url": "https://www.impericon.com/blogs/magazine/jera-on-air-2027-lineup-drop-featuring-dropkick-murphys-simple-plan-more"
   },
   {
    "artist": "Jimmy Carr",
    "city": "Atlantic City",
    "date": "2027-06-25",
    "venue": "Ovation Hall at Ocean Casino Resort",
+   "tickets": "https://www.ticketmaster.com/event/0200654EC59CC6EC",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2780,6 +3612,7 @@
    "city": "Portsmouth",
    "date": "2027-06-26",
    "venue": "Rivers Casino Portsmouth, Portsmouth VA",
+   "tickets": "https://www.etix.com/ticket/p/80418812/jimmy-carrkilling-jokes-portsmouth-rivers-casino-portsmouth-event-center",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2794,6 +3627,7 @@
    "city": "Wilmington",
    "date": "2027-06-27",
    "venue": "The Wilson Center, Wilmington NC",
+   "tickets": "https://www.axs.com/events/1677265/jimmy-carr-killing-jokes-tickets",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -2804,6 +3638,14 @@
    "url": "https://themusicuniverse.com/papa-roach-unveils-2027-rise-of-the-roach-us-tour-dates/"
   },
   {
+   "artist": "Diplo",
+   "city": "Caen",
+   "date": "2027-06-30",
+   "venue": "Festival Beauregard, Chateau de Beauregard, Herouville-Saint-Clair (as Major Lazer)",
+   "tickets": "https://www.festivalbeauregard.com/billetterie",
+   "url": "https://www.jambase.com/festival/festival-beauregard-2027"
+  },
+  {
    "artist": "Ricky Gervais",
    "city": "Amsterdam",
    "date": "2027-07-02",
@@ -2811,17 +3653,34 @@
    "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
   },
   {
+   "artist": "Diplo",
+   "city": "Nort-sur-Erdre",
+   "date": "2027-07-03",
+   "venue": "La Nuit de l'Erdre (as Major Lazer)",
+   "url": "https://www.jambase.com/band/diplo"
+  },
+  {
    "artist": "Slipknot",
    "city": "London",
    "date": "2027-07-03",
    "venue": "Wembley Stadium",
+   "tickets": "https://www.ticketmaster.co.uk/slipknot-sicest-stadium-tour-london-03-07-2027/event/23006535DBD80E3B",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Diplo",
+   "city": "Vancouver",
+   "date": "2027-07-09",
+   "venue": "FVDED in the Park, Surrey BC (as Major Lazer; multi-day from 9 Jul, set day to confirm)",
+   "iata": "YVR",
+   "url": "https://www.jambase.com/band/diplo"
   },
   {
    "artist": "Slipknot",
    "city": "Washington",
    "date": "2027-07-16",
    "venue": "Nationals Park",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-washington-district-of-columbia-07-16-2027/event/15006537CCE09571",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2840,11 +3699,19 @@
    "url": "https://www.chortle.co.uk/news/2026/10/19/61862/ricky_gervais_announces_european_tour_dates_for_2027"
   },
   {
+   "artist": "Boris Brejcha",
+   "city": "Freiburg",
+   "date": "2027-07-18",
+   "venue": "Sea You Festival, Tunisee",
+   "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
+  },
+  {
    "artist": "Slipknot",
    "city": "New York",
    "date": "2027-07-18",
    "venue": "Citi Field, Queens",
    "iata": "JFK",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2853,6 +3720,7 @@
    "date": "2027-07-21",
    "venue": "Parc Jean-Drapeau",
    "iata": "YUL",
+   "tickets": "https://www.ticketmaster.ca/slipknot-sicest-tour-at-parc-jeandrapeau-montreal-quebec-07-21-2027/event/3100652AE390A46D",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2861,6 +3729,7 @@
    "date": "2027-07-23",
    "venue": "Rogers Stadium",
    "iata": "YYZ",
+   "tickets": "https://www.ticketmaster.ca/slipknot-sicest-stadium-tour-toronto-ontario-07-23-2027/event/100065380DD06703",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2868,6 +3737,7 @@
    "city": "Chicago",
    "date": "2027-07-25",
    "venue": "Soldier Field",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-chicago-illinois-07-25-2027/event/04006537948E6BC3",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2875,6 +3745,7 @@
    "city": "Oxford",
    "date": "2027-07-26",
    "venue": "New Theatre (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-oxford-26-07-2027/event/36006555F0218176",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -2882,6 +3753,7 @@
    "city": "Oxford",
    "date": "2027-07-27",
    "venue": "New Theatre (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-oxford-27-07-2027/event/36006557B7C36560",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -2889,6 +3761,7 @@
    "city": "Hershey",
    "date": "2027-07-28",
    "venue": "Hersheypark Stadium",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-hershey-pennsylvania-07-28-2027/event/02006538CE7A589C",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2913,6 +3786,7 @@
    "date": "2027-07-31",
    "venue": "Fenway Park",
    "iata": "BOS",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzbI",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2920,6 +3794,7 @@
    "city": "Nashville",
    "date": "2027-08-03",
    "venue": "FirstBank Stadium",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaZk",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2935,7 +3810,16 @@
    "date": "2027-08-06",
    "venue": "Daikin Park",
    "iata": "IAH",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-houston-texas-08-06-2027/event/3A006538A400741D",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+  },
+  {
+   "artist": "Boris Brejcha",
+   "city": "Dresden",
+   "date": "2027-08-07",
+   "venue": "Theaterplatz (open air)",
+   "iata": "DRS",
+   "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
   },
   {
    "artist": "Slipknot",
@@ -2943,6 +3827,7 @@
    "date": "2027-08-09",
    "venue": "Dick's Sporting Goods Park, Commerce City",
    "iata": "DEN",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-commerce-city-colorado-08-09-2027/event/1E006538149B75E5",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2951,6 +3836,7 @@
    "date": "2027-08-13",
    "venue": "SoFi Stadium, Inglewood",
    "iata": "LAX",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-inglewood-california-08-13-2027/event/0A006535D8E4F6FD",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2967,6 +3853,7 @@
    "date": "2027-08-15",
    "venue": "Golden Gate Park",
    "iata": "SFO",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-tour-at-golden-gate-san-francisco-california-08-15-2027/event/1C006536F362FAE5",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2974,6 +3861,7 @@
    "city": "Phoenix",
    "date": "2027-08-18",
    "venue": "Chase Field",
+   "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-phoenix-arizona-08-18-2027/event/19006535C882821D",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -2981,6 +3869,7 @@
    "city": "High Wycombe",
    "date": "2027-08-25",
    "venue": "Wycombe Swan",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EF92A7545",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2988,6 +3877,7 @@
    "city": "Nottingham",
    "date": "2027-08-26",
    "venue": "Royal Concert Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654DB4A542E4",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -2995,6 +3885,7 @@
    "city": "Aylesbury",
    "date": "2027-08-27",
    "venue": "Waterside Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654D3DC4C21D",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3002,6 +3893,7 @@
    "city": "Swansea",
    "date": "2027-08-28",
    "venue": "Swansea Building Society Arena",
+   "tickets": "https://www.ticketmaster.co.uk/event/3E00654EED41771B",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3016,7 +3908,17 @@
    "city": "London",
    "date": "2027-09-01",
    "venue": "Indigo at the O2",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654EA7333D10",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
+  },
+  {
+   "artist": "Anyma",
+   "city": "Toronto",
+   "date": "2027-09-04",
+   "venue": "Port Lands, 185 Cherry Street (Anyma presents ÆDEN)",
+   "iata": "YYZ",
+   "tickets": "https://www.eventbrite.com/e/anyma-presents-den-toronto-tickets-2006226983915",
+   "url": "https://www.todocanada.ca/anyma-to-bring-immersive-aeden-show-to-torontos-port-lands-in-2027/"
   },
   {
    "artist": "Slipknot",
@@ -3046,6 +3948,7 @@
    "city": "Santiago",
    "date": "2027-09-12",
    "venue": "Estadio Nacional",
+   "tickets": "https://www.ticketmaster.cl/event/slipknot-live-2027-scl",
    "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
   },
   {
@@ -3061,6 +3964,7 @@
    "city": "Chicago",
    "date": "2027-09-16",
    "venue": "The Chicago Theatre",
+   "tickets": "https://www.ticketmaster.com/event/0700654DAE886AEB",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3072,10 +3976,20 @@
   },
   {
    "artist": "Jimmy Carr",
+   "city": "Chicago",
+   "date": "2027-09-17",
+   "venue": "The Chicago Theatre",
+   "iata": "ORD",
+   "tickets": "https://www.ticketmaster.com/event/07006574AB3D55C5",
+   "url": "https://www.jimmycarr.com/tour/usa/"
+  },
+  {
+   "artist": "Jimmy Carr",
    "city": "Minneapolis",
    "date": "2027-09-18",
    "venue": "Mystic Lake Casino, Prior Lake",
    "iata": "MSP",
+   "tickets": "https://www.ticketmaster.com/event/0600654ECD1EBF8E",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3083,6 +3997,7 @@
    "city": "Omaha",
    "date": "2027-09-19",
    "venue": "Orpheum Theater",
+   "tickets": "https://www.ticketomaha.com/events/jimmy-carr-s1w2",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3090,6 +4005,7 @@
    "city": "Kansas City",
    "date": "2027-09-20",
    "venue": "The Midland Theatre",
+   "tickets": "https://www.axs.com/events/1662607/jimmy-carr-tickets",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3097,6 +4013,7 @@
    "city": "St. Louis",
    "date": "2027-09-21",
    "venue": "The Factory",
+   "tickets": "https://www.ticketmaster.com/event/2100655447645591",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3112,6 +4029,7 @@
    "city": "Louisville",
    "date": "2027-09-22",
    "venue": "Brown Theatre",
+   "tickets": "https://tickets.kentuckyperformingarts.org/26753",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3119,6 +4037,7 @@
    "city": "Memphis",
    "date": "2027-09-23",
    "venue": "The Soundstage at Graceland",
+   "tickets": "https://www.gracelandlive.com/jimmycarr",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3126,6 +4045,7 @@
    "city": "Springfield",
    "date": "2027-09-24",
    "venue": "Gillioz Theatre, Springfield MO",
+   "tickets": "https://www.etix.com/ticket/p/48692974/jimmy-carrkilling-jokes-late-show-springfield-gillioz-theatre",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3133,6 +4053,7 @@
    "city": "Tulsa",
    "date": "2027-09-25",
    "venue": "The Cove at River Spirit Casino",
+   "tickets": "https://www.etix.com/ticket/p/63043822/jimmy-carrkilling-jokes-tulsa-the-cove-at-river-spirit-casino-resort",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3148,6 +4069,7 @@
    "date": "2027-09-29",
    "venue": "L'Européen",
    "iata": "CDG",
+   "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
@@ -3155,6 +4077,7 @@
    "city": "Jacksonville",
    "date": "2027-10-01",
    "venue": "Florida Theatre",
+   "tickets": "https://www.axs.com/events/1657006/jimmy-carr-killing-jokes-tickets",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3162,6 +4085,7 @@
    "city": "Tampa",
    "date": "2027-10-02",
    "venue": "Straz Center",
+   "tickets": "https://www.strazcenter.org/events/2728-season/comedy/jimmy-carr-killing-jokes/",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3170,6 +4094,7 @@
    "date": "2027-10-03",
    "venue": "Hard Rock Live, Hollywood FL",
    "iata": "MIA",
+   "tickets": "https://www.ticketmaster.com/event/0D00654EE77CD503",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3177,6 +4102,7 @@
    "city": "Greenville",
    "date": "2027-10-04",
    "venue": "Peace Center",
+   "tickets": "https://www.peacecenter.org/events/detail/28-jimmy-carr",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3184,6 +4110,7 @@
    "city": "Durham",
    "date": "2027-10-05",
    "venue": "Durham Performing Arts Center",
+   "tickets": "https://www.ticketmaster.com/event/2D00654EE6E56D00",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3192,6 +4119,7 @@
    "date": "2027-10-06",
    "venue": "L'Européen",
    "iata": "CDG",
+   "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
@@ -3199,6 +4127,7 @@
    "city": "Austin",
    "date": "2027-10-06",
    "venue": "United Heritage Hall",
+   "tickets": "https://www.axs.com/events/1726777/jimmy-carr-killing-jokes-tickets",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3207,6 +4136,7 @@
    "date": "2027-10-07",
    "venue": "L'Européen",
    "iata": "CDG",
+   "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
@@ -3214,6 +4144,7 @@
    "city": "Dallas",
    "date": "2027-10-07",
    "venue": "Texas Trust CU Theatre, Grand Prairie",
+   "tickets": "https://www.axs.com/events/1644885/jimmy-carr-killing-jokes-tickets",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3221,6 +4152,7 @@
    "city": "London",
    "date": "2027-10-07",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-07-10-2027/event/37006574A0D56868",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3228,6 +4160,7 @@
    "city": "Knoxville",
    "date": "2027-10-08",
    "venue": "Tennessee Theatre",
+   "tickets": "https://www.ticketmaster.com/event/1B00654FEEFAAC25",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3235,6 +4168,7 @@
    "city": "London",
    "date": "2027-10-08",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-08-10-2027/event/37006572FAC69BA2",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3242,6 +4176,7 @@
    "city": "Nashville",
    "date": "2027-10-09",
    "venue": "Ryman Auditorium",
+   "tickets": "https://www.axs.com/events/1660149/jimmy-carr-killing-jokes-tickets",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3249,6 +4184,7 @@
    "city": "London",
    "date": "2027-10-09",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-09-10-2027/event/37006572E95D8C98",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3257,6 +4193,7 @@
    "date": "2027-10-10",
    "venue": "Atlanta Symphony Hall",
    "iata": "ATL",
+   "tickets": "https://www.ticketmaster.com/event/0E00654FAF78C547",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3264,6 +4201,7 @@
    "city": "North Charleston",
    "date": "2027-10-11",
    "venue": "North Charleston Performing Arts Center",
+   "tickets": "https://www.ticketmaster.com/event/2D00654FD2379699",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3272,6 +4210,7 @@
    "date": "2027-10-13",
    "venue": "L'Européen",
    "iata": "CDG",
+   "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
@@ -3279,6 +4218,7 @@
    "city": "London",
    "date": "2027-10-13",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-13-10-2027/event/37006573F65ED032",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3286,6 +4226,7 @@
    "city": "London",
    "date": "2027-10-14",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-14-10-2027/event/37006574AF3C855F",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3293,6 +4234,7 @@
    "city": "London",
    "date": "2027-10-15",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-15-10-2027/event/37006574B5518D37",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3300,6 +4242,7 @@
    "city": "London",
    "date": "2027-10-16",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-16-10-2027/event/37006574F87BED38",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3315,6 +4258,7 @@
    "date": "2027-10-20",
    "venue": "L'Européen",
    "iata": "CDG",
+   "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
@@ -3322,6 +4266,7 @@
    "city": "Weymouth",
    "date": "2027-10-20",
    "venue": "Weymouth Pavilion",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654FB9AA4CFB",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3330,6 +4275,7 @@
    "date": "2027-10-21",
    "venue": "L'Européen",
    "iata": "CDG",
+   "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
   },
   {
@@ -3337,6 +4283,7 @@
    "city": "Torquay",
    "date": "2027-10-21",
    "venue": "Princess Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654FDCF98CA5",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3344,6 +4291,7 @@
    "city": "London",
    "date": "2027-10-21",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-21-10-2027/event/37006577A28F375B",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3351,6 +4299,7 @@
    "city": "Plymouth",
    "date": "2027-10-22",
    "venue": "Plymouth Arena",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EFCA18B82",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3358,6 +4307,7 @@
    "city": "London",
    "date": "2027-10-22",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-22-10-2027/event/3700657799AC277C",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3365,6 +4315,7 @@
    "city": "Portsmouth",
    "date": "2027-10-23",
    "venue": "Portsmouth Guildhall",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654FAD114094",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3372,6 +4323,7 @@
    "city": "London",
    "date": "2027-10-23",
    "venue": "London Palladium (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-23-10-2027/event/37006574EFC2DE40",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3379,6 +4331,7 @@
    "city": "Grimsby",
    "date": "2027-10-27",
    "venue": "Grimsby Auditorium",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654ED0C485D1",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3386,6 +4339,7 @@
    "city": "Bridlington",
    "date": "2027-10-28",
    "venue": "Bridlington Spa",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654EF9D2893F",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3393,7 +4347,17 @@
    "city": "Derby",
    "date": "2027-10-29",
    "venue": "Vaillant Live",
+   "tickets": "https://www.ticketmaster.co.uk/event/23006550D6EC1D30",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "San Francisco",
+   "date": "2027-11-02",
+   "venue": "The Masonic",
+   "iata": "SFO",
+   "tickets": "https://www.ticketmaster.com/event/1C00654DCAFB5140",
+   "url": "https://www.jimmycarr.com/tour/usa/"
   },
   {
    "artist": "Jimmy Carr",
@@ -3401,6 +4365,7 @@
    "date": "2027-11-03",
    "venue": "The Masonic",
    "iata": "SFO",
+   "tickets": "https://www.ticketmaster.com/event/1C00654DCAFF5153",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3408,6 +4373,7 @@
    "city": "Portland",
    "date": "2027-11-04",
    "venue": "Arlene Schnitzer Concert Hall, Portland OR",
+   "tickets": "https://portland5.evenue.net/events/JCARR",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3415,6 +4381,7 @@
    "city": "Sacramento",
    "date": "2027-11-05",
    "venue": "Sacramento Memorial Auditorium",
+   "tickets": "https://www.ticketmaster.com/event/1C0065509A4AA811",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3422,6 +4389,7 @@
    "city": "Tacoma",
    "date": "2027-11-06",
    "venue": "Emerald Queen Event Center",
+   "tickets": "https://www.ticketmaster.com/event/0F006550D3D0B6FE",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3429,7 +4397,26 @@
    "city": "Spokane",
    "date": "2027-11-07",
    "venue": "Northern Quest Resort & Casino",
+   "tickets": "https://northernquest.evenue.net/events/110727",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Seattle",
+   "date": "2027-11-08",
+   "venue": "The Paramount Theatre",
+   "iata": "SEA",
+   "tickets": "https://www.ticketmaster.com/jimmy-carr-killing-jokes-seattle-washington-11-08-2027/event/0F00656ADC74D2C1",
+   "url": "https://www.jimmycarr.com/tour/usa/"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Los Angeles",
+   "date": "2027-11-09",
+   "venue": "The Wiltern",
+   "iata": "LAX",
+   "tickets": "https://www.ticketmaster.com/event/090065550C14C1B1",
+   "url": "https://www.jimmycarr.com/tour/usa/"
   },
   {
    "artist": "Jimmy Carr",
@@ -3437,6 +4424,7 @@
    "date": "2027-11-10",
    "venue": "The Wiltern",
    "iata": "LAX",
+   "tickets": "https://www.ticketmaster.com/event/0900654EC5F5BEED",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3444,6 +4432,7 @@
    "city": "Las Vegas",
    "date": "2027-11-11",
    "venue": "Encore Theater, Wynn (also 12 and 13 Nov)",
+   "tickets": "https://www.ticketmaster.com/event/1700654EA476EEAA",
    "url": "https://www.ticketnews.com/2026/10/jimmy-carr-announces-39-date-u-s-killing-jokes-tour-for-2027/"
   },
   {
@@ -3451,6 +4440,7 @@
    "city": "London",
    "date": "2027-11-17",
    "venue": "Fairfield Halls, Croydon",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654F946526F8",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3458,6 +4448,7 @@
    "city": "Fareham",
    "date": "2027-11-18",
    "venue": "Fareham Live",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654FBA835ADB",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3465,6 +4456,7 @@
    "city": "Bath",
    "date": "2027-11-19",
    "venue": "Bath Forum",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654EE1B159D0",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3472,6 +4464,7 @@
    "city": "London",
    "date": "2027-11-19",
    "venue": "OVO Arena Wembley (Legend tour)",
+   "tickets": "https://www.ticketmaster.co.uk/ricky-gervais-legend-london-19-11-2027/event/37006574A10368D1",
    "url": "https://www.chortle.co.uk/shows/tour/r/40202/2027_-_ricky_gervais%3A_legend"
   },
   {
@@ -3479,6 +4472,7 @@
    "city": "Exeter",
    "date": "2027-11-20",
    "venue": "University Great Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654F9D233001",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3486,6 +4480,7 @@
    "city": "Stoke-on-Trent",
    "date": "2027-12-01",
    "venue": "Regent Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654E088284E1",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3493,6 +4488,7 @@
    "city": "Douglas",
    "date": "2027-12-02",
    "venue": "Villa Marina / Gaiety Theatre, Isle of Man",
+   "tickets": "https://www.villagaiety.com/jimmycarr",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3500,6 +4496,7 @@
    "city": "Sheffield",
    "date": "2027-12-03",
    "venue": "Sheffield City Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/3500654EED7B8850",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3507,6 +4504,7 @@
    "city": "Brighton",
    "date": "2027-12-08",
    "venue": "Brighton Dome",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654FA39A3594",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3514,6 +4512,7 @@
    "city": "Worthing",
    "date": "2027-12-10",
    "venue": "Assembly Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/3700654FB30A5149",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3521,6 +4520,7 @@
    "city": "Wolverhampton",
    "date": "2027-12-11",
    "venue": "Wulfrun Hall",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654E50E9BD43",
    "url": "https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes"
   },
   {
@@ -3528,7 +4528,41 @@
    "city": "Marseille",
    "date": "2027-12-12",
    "venue": "Espace Julien",
+   "tickets": "https://www.seetickets.com/fr/ap/event/guillaume-guisset/espace-julien/62776",
    "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Newcastle",
+   "date": "2027-12-15",
+   "venue": "O2 City Hall Newcastle",
+   "iata": "NCL",
+   "tickets": "https://www.ticketmaster.co.uk/event/3E00654CAA9E378F",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "York",
+   "date": "2027-12-16",
+   "venue": "York Barbican",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654E143EEADD",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Stockton-on-Tees",
+   "date": "2027-12-17",
+   "venue": "Globe Theatre",
+   "tickets": "https://www.ticketmaster.co.uk/event/1F00654E2FB7B512",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
+  },
+  {
+   "artist": "Jimmy Carr",
+   "city": "Hull",
+   "date": "2027-12-18",
+   "venue": "Connexin Live",
+   "tickets": "https://www.ticketmaster.co.uk/event/3600654F9E3C41A6",
+   "url": "https://www.jimmycarr.com/tour/uk-ireland"
   }
  ]
 }
