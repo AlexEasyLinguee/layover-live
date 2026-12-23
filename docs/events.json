@@ -1,24 +1,6 @@
 {
-  "lastRun": "2026-12-21",
+  "lastRun": "2026-12-23",
   "events": [
-    {
-      "artist": "Anthony Jeselnik",
-      "city": "Los Angeles",
-      "date": "2026-12-14",
-      "venue": "Hollywood Improv, Main Room (Jess Hopkins & Friends, guest spot, 7:15pm)",
-      "iata": "LAX",
-      "tickets": "https://www.ticketweb.com/event/jess-hopkins-friends-ft-hollywood-improv-the-main-room-tickets/14384644",
-      "url": "https://www.livenation.com/venue/rZ7HnEZ178sj4/hollywood-improv-the-main-room-events"
-    },
-    {
-      "artist": "Jimmy Carr",
-      "city": "Reykjavik",
-      "date": "2026-12-15",
-      "venue": "Harpa Eldborg",
-      "iata": "KEF",
-      "tickets": "https://checkout.tix.is/en/harpa/buyingflow/tickets/20713/",
-      "url": "https://www.jimmycarr.com/tour/europe/"
-    },
     {
       "artist": "Jimmy Carr",
       "city": "Reykjavik",
@@ -286,6 +268,7 @@
       "city": "Bali",
       "date": "2026-12-30",
       "venue": "FINNS Beach Club",
+      "tickets": "https://nye2026.finnsbeachclub.com/",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -318,6 +301,7 @@
       "date": "2026-12-31",
       "venue": "DAER Nightclub, Hollywood FL",
       "iata": "MIA",
+      "tickets": "https://www.axs.com/uk/events/1686200/deadmau5-new-years-eve-tickets",
       "url": "https://www.jambase.com/band/deadmau5"
     },
     {
@@ -325,6 +309,7 @@
       "city": "Melbourne",
       "date": "2026-12-31",
       "venue": "New Year's at The Bowl",
+      "tickets": "https://moshtix.com.au/v2/event/new-years-at-the-bowl/199647",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -381,6 +366,7 @@
       "city": "Byron Bay",
       "date": "2027-01-02",
       "venue": "Beach Hotel",
+      "tickets": "https://www.moshtix.com.au/v2/event/diplo-presents-thomas-wesley/201543",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -429,6 +415,7 @@
       "date": "2027-01-06",
       "venue": "Marquee Nightclub",
       "iata": "LAS",
+      "tickets": "https://tickets.taogroup.com/e/marquee-nightclub-las-vegas-1-6-2027/tickets",
       "url": "https://concerts.hypebot.com/artist/d/169016-deadmau5"
     },
     {
@@ -453,6 +440,7 @@
       "date": "2027-01-07",
       "venue": "XS Nightclub",
       "iata": "LAS",
+      "tickets": "https://www.tixr.com/groups/xs/events/wynn-las-vegas--diplo-217162",
       "url": "https://app.discotech.me/events/38329260-diplo-at-xs"
     },
     {
@@ -530,6 +518,7 @@
       "date": "2027-01-10",
       "venue": "Autódromo Hermanos Rodríguez",
       "iata": "MEX",
+      "tickets": "https://www.ticketmaster.com.mx/diplo-s-run-club-ciudad-de-mexico-10-01-2027/event/14006507BE813AC4",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -842,6 +831,7 @@
       "city": "Phoenix",
       "date": "2027-01-23",
       "venue": "Diplo's Run Club, Margaret T. Hance Park",
+      "tickets": "https://diplosrunclub.com/phoenix",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -867,6 +857,7 @@
       "date": "2027-01-25",
       "venue": "XS Nightclub",
       "iata": "LAS",
+      "tickets": "https://www.tixr.com/groups/xs/events/wynn-las-vegas--diplo-217182",
       "url": "https://app.discotech.me/events/38329271-diplo-at-xs"
     },
     {
@@ -913,7 +904,8 @@
       "artist": "Anthony Jeselnik",
       "city": "San Antonio",
       "date": "2027-01-28",
-      "venue": "Tobin Center, HEB Performance Hall (resale listing, to confirm)",
+      "venue": "Tobin Center, H-E-B Performance Hall, 7:30pm",
+      "tickets": "https://www.tobincenter.org/anthonyjeselnik",
       "url": "https://theater.guide/events/anthony-jeselnik/"
     },
     {
@@ -929,6 +921,7 @@
       "city": "Wausau",
       "date": "2027-01-28",
       "venue": "Grand Theater",
+      "tickets": "https://tickets.grandtheater.org/4728",
       "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
     },
     {
@@ -960,6 +953,7 @@
       "city": "Green Bay",
       "date": "2027-01-29",
       "venue": "Meyer Theatre",
+      "tickets": "https://www.ticketstaronline.com/events/detail/michael-blaustein",
       "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
     },
     {
@@ -995,6 +989,15 @@
       "iata": "YUL",
       "tickets": "https://www.axs.com/events/1676365",
       "url": "https://www.jambase.com/band/deadmau5"
+    },
+    {
+      "artist": "Diplo",
+      "city": "New Orleans",
+      "date": "2027-01-30",
+      "venue": "Shorty Gras 2027, Mardi Gras World (with Trombone Shorty & Orleans Avenue)",
+      "iata": "MSY",
+      "tickets": "https://www.eventbrite.com/e/shorty-gras-2027-tickets-2004376638482",
+      "url": "https://shortygrasnola.com/"
     },
     {
       "artist": "Guillaume Guisset",
@@ -1092,6 +1095,7 @@
       "date": "2027-02-03",
       "venue": "XS Nightclub",
       "iata": "LAS",
+      "tickets": "https://www.tixr.com/groups/xs/events/wynn-las-vegas--diplo-217188",
       "url": "https://app.discotech.me/events/38329275-diplo-at-xs"
     },
     {
@@ -1179,6 +1183,7 @@
       "date": "2027-02-06",
       "venue": "XS Nightclub (to confirm)",
       "iata": "LAS",
+      "tickets": "https://www.tixr.com/groups/xs/events/wynn-las-vegas--diplo-217193",
       "url": "https://seatgeek.com/diplo-tickets"
     },
     {
@@ -1296,13 +1301,6 @@
       "url": "https://themusicuniverse.com/simple-plan-reveals-first-proper-cross-canadian-tour-in-over-ten-years/"
     },
     {
-      "artist": "Boris Brejcha",
-      "city": "Bogota",
-      "date": "2027-02-12",
-      "venue": "BAUM Festival (12-13 Feb, set day to confirm)",
-      "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
-    },
-    {
       "artist": "Guillaume Guisset",
       "city": "Toulon",
       "date": "2027-02-12",
@@ -1335,6 +1333,13 @@
       "iata": "BOD",
       "tickets": "https://lerocherdepalmer.fr/agenda/worakls",
       "url": "https://shotgun.live/fr/artists/worakls"
+    },
+    {
+      "artist": "Boris Brejcha",
+      "city": "Bogota",
+      "date": "2027-02-13",
+      "venue": "BAUM Festival, Corferias (Saturday 13 Feb per day-by-day lineup)",
+      "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
     },
     {
       "artist": "Guillaume Guisset",
@@ -1464,7 +1469,8 @@
       "artist": "Anthony Jeselnik",
       "city": "Sahuarita",
       "date": "2027-02-20",
-      "venue": "Desert Diamond Casino (resale listing, to confirm)",
+      "venue": "Desert Diamond Casino Sahuarita, Diamond Center",
+      "tickets": "https://www.etix.com/ticket/p/50516884/anthony-jeselnikwrath-of-man-sahuarita-diamond-center-desert-diamond-casino-sahuarita",
       "url": "https://theater.guide/events/anthony-jeselnik/"
     },
     {
@@ -1472,6 +1478,7 @@
       "city": "Saint-Etienne",
       "date": "2027-02-20",
       "venue": "Salle de spectacle de l'Université",
+      "tickets": "https://www.arcomik.com/billetterie-2/",
       "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
     },
     {
@@ -1580,6 +1587,7 @@
       "city": "Oklahoma City",
       "date": "2027-02-26",
       "venue": "The Criterion",
+      "tickets": "https://www.prekindle.com/checkout/id/-2852527948976439150",
       "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
     },
     {
@@ -1646,6 +1654,15 @@
       "venue": "La Laiterie",
       "tickets": "https://www.artefact.org/la-laiterie/evenements/worakls-presente-overture-feat-ekaterina-shelehova-antonin-winter/",
       "url": "https://www.jds.fr/artistes/worakls-29674_N"
+    },
+    {
+      "artist": "Bill Burr",
+      "city": "New York",
+      "date": "2027-02-28",
+      "venue": "Beacon Theatre (NY Comedy Festival Presents Bill Burr Live)",
+      "iata": "JFK",
+      "tickets": "https://www.ticketmaster.com/ny-comedy-festival-presents-bill-burr-new-york-new-york-02-28-2027/event/3B00658ADA0C73AF",
+      "url": "https://www.msg.com/events-tickets/bill-burr-beacon-theatre-february-2027/3B00658ADA0C73AF"
     },
     {
       "artist": "Jimmy Carr",
@@ -1809,6 +1826,7 @@
       "city": "Cholet",
       "date": "2027-03-11",
       "venue": "Le Balcon Café Théâtre",
+      "tickets": "https://www.infoconcert.com/reservation/1610143",
       "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
     },
     {
@@ -1917,6 +1935,7 @@
       "date": "2027-03-13",
       "venue": "White Bay Power Station, Rozelle",
       "iata": "SYD",
+      "tickets": "https://eventflo.io/event/solara2027sydney",
       "url": "https://www.songkick.com/artists/8618354-tinlicker/calendar"
     },
     {
@@ -2077,6 +2096,7 @@
       "date": "2027-03-24",
       "venue": "Théâtre des Mathurins",
       "iata": "CDG",
+      "tickets": "https://www.theatreonline.com/Spectacle/Guillaume-Guisset/100781",
       "url": "https://75.agendaculturel.fr/theatre/guillaume-guisset-en-spectacle.html"
     },
     {
@@ -2145,6 +2165,7 @@
       "city": "Monterrey",
       "date": "2027-03-26",
       "venue": "Tecate Pa'l Norte",
+      "tickets": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566CFA126D4",
       "url": "https://www.jambase.com/band/deadmau5"
     },
     {
@@ -2204,6 +2225,7 @@
       "city": "Tignes",
       "date": "2027-04-01",
       "venue": "Tignes Unlimited, La Tovière (top of Tovière gondola)",
+      "tickets": "https://shotgun.live/en/events/tignes-unlimited-ben",
       "url": "https://shotgun.live/en/events/tignes-unlimited-ben"
     },
     {
@@ -2213,6 +2235,14 @@
       "venue": "SunIce Festival, Salastrains (1-3 Apr, set day to confirm)",
       "tickets": "https://www.sunicefestival.ch/winter/tickets",
       "url": "https://www.technoairlines.com/festival/sunice-festival-st-moritz-switzerland-2027"
+    },
+    {
+      "artist": "Boris Brejcha",
+      "city": "Buenos Aires",
+      "date": "2027-04-02",
+      "venue": "Ultra Buenos Aires, Punta Carrasco (b2b Cirez D; 2-3 Apr, set day to confirm)",
+      "iata": "EZE",
+      "url": "https://respectmyregion.com/ultra-buenos-aires-2027-phase-one-lineup/"
     },
     {
       "artist": "Guillaume Guisset",
@@ -2284,6 +2314,7 @@
       "date": "2027-04-09",
       "venue": "Sónar Istanbul, Zorlu PSM (9-10 Apr, set day to confirm)",
       "iata": "IST",
+      "tickets": "https://sonaristanbul.com/en/tickets",
       "url": "https://www.zorlupsm.com/en/events/festival"
     },
     {
@@ -2380,6 +2411,7 @@
       "date": "2027-04-16",
       "venue": "Ultra New Zealand, Wellington Waterfront",
       "iata": "WLG",
+      "tickets": "https://ultranewzealand.com/tickets/2027/",
       "url": "https://edmhousenetwork.com/ultra-new-zealand-reveals-phase-1-lineup/"
     },
     {
@@ -2423,6 +2455,7 @@
       "city": "Melbourne",
       "date": "2027-04-17",
       "venue": "Ultra Australia, Flemington",
+      "tickets": "https://ultraaustralia.com/tickets/festival/",
       "url": "https://www.jambase.com/band/deadmau5"
     },
     {
@@ -2462,6 +2495,7 @@
       "city": "Gold Coast",
       "date": "2027-04-18",
       "venue": "Ultra Beach Gold Coast",
+      "tickets": "https://ultraaustralia.com/tickets/gold-coast/",
       "url": "https://www.jambase.com/band/deadmau5"
     },
     {
@@ -2622,7 +2656,7 @@
       "artist": "Till Lindemann",
       "city": "San Jose",
       "date": "2027-04-28",
-      "venue": "Palacio de los Deportes, Heredia",
+      "venue": "Anfiteatro Imperial, Parque Viva (Alajuela)",
       "iata": "SJO",
       "tickets": "https://eleven-to.com/product/till-lindermann-live-for-the-first-time-in-costa-rica/",
       "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
@@ -2695,6 +2729,7 @@
       "date": "2027-04-30",
       "venue": "Pepsi Center",
       "iata": "MEX",
+      "tickets": "https://www.ticketmaster.com.mx/till-lindemann-world-tour-2027-mexico-30-04-2027/event/14006567BE3194DA",
       "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
       "similarTo": [
         "Rammstein"
@@ -2713,6 +2748,7 @@
       "city": "Tampa",
       "date": "2027-05-01",
       "venue": "Tampa Theatre",
+      "tickets": "https://www.etix.com/ticket/p/58238375/michael-blausteinbad-bad-boy-tampa-historic-duncan-auditorium",
       "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
     },
     {
@@ -2721,6 +2757,7 @@
       "date": "2027-05-05",
       "venue": "TAP1 (Gravity Copenhagen)",
       "iata": "CPH",
+      "tickets": "https://ra.co/events/2576775",
       "url": "https://gravitycph.dk/boris-brejcha-2027/"
     },
     {
@@ -2816,6 +2853,7 @@
       "city": "Santiago",
       "date": "2027-05-08",
       "venue": "Santander Arena Santiago",
+      "tickets": "https://www.puntoticket.com/simple-plan-2027",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -2894,6 +2932,7 @@
       "date": "2027-05-12",
       "venue": "MTELUS",
       "iata": "YUL",
+      "tickets": "https://www.ticketmaster.ca/till-lindemann-world-tour-2027-montreal-quebec-05-12-2027/event/31006565951132D8",
       "url": "https://loudwire.com/till-lindemann-2027-world-tour/",
       "similarTo": [
         "Rammstein"
@@ -2919,8 +2958,9 @@
       "artist": "Michael Blaustein",
       "city": "Salt Lake City",
       "date": "2027-05-13",
-      "venue": "Wiseguys Comedy Cafe, Downtown Salt Lake City (resale listing, to confirm)",
+      "venue": "Wiseguys Comedy Club, The Showroom at The Gateway (run listed as May 13-15)",
       "iata": "SLC",
+      "tickets": "https://www.wiseguyscomedy.com/utah/salt-lake-city/the-showroom/e/michael-blaustein-bad-bad-boy",
       "url": "https://theater.guide/events/michael-blaustein/"
     },
     {
@@ -2938,6 +2978,7 @@
       "date": "2027-05-13",
       "venue": "Qualistage",
       "iata": "GIG",
+      "tickets": "https://www.eventim.com.br/event/simple-plan-the-bigger-than-you-think-south-america-tour-qualistage-22327205/",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -2970,6 +3011,15 @@
       "url": "https://concertful.com/tour/korn/"
     },
     {
+      "artist": "Michael Blaustein",
+      "city": "Salt Lake City",
+      "date": "2027-05-14",
+      "venue": "Wiseguys Comedy Club, The Showroom at The Gateway (club lists run as May 13-15; per-night showtimes to confirm)",
+      "iata": "SLC",
+      "tickets": "https://www.wiseguyscomedy.com/utah/salt-lake-city/the-showroom/e/michael-blaustein-bad-bad-boy",
+      "url": "https://www.wiseguyscomedy.com/utah/salt-lake-city"
+    },
+    {
       "artist": "Jimmy Carr",
       "city": "Glasgow",
       "date": "2027-05-15",
@@ -2977,6 +3027,15 @@
       "iata": "GLA",
       "tickets": "https://www.ticketmaster.co.uk/event/3600654CA5FB343D",
       "url": "https://www.jimmycarr.com/tour/uk-ireland"
+    },
+    {
+      "artist": "Michael Blaustein",
+      "city": "Salt Lake City",
+      "date": "2027-05-15",
+      "venue": "Wiseguys Comedy Club, The Showroom at The Gateway (club lists run as May 13-15; per-night showtimes to confirm)",
+      "iata": "SLC",
+      "tickets": "https://www.wiseguyscomedy.com/utah/salt-lake-city/the-showroom/e/michael-blaustein-bad-bad-boy",
+      "url": "https://www.wiseguyscomedy.com/utah/salt-lake-city"
     },
     {
       "artist": "Papa Roach",
@@ -2991,6 +3050,7 @@
       "city": "Curitiba",
       "date": "2027-05-15",
       "venue": "Arena da Baixada",
+      "tickets": "https://www.eventim.com.br/event/simple-plan-the-bigger-than-you-think-south-america-tour-arena-da-baixada-22327521/",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3301,6 +3361,7 @@
       "city": "Leeds",
       "date": "2027-05-29",
       "venue": "Slam Dunk Festival North",
+      "tickets": "https://slamdunkfestival.seetickets.com/content/ticket-options-north",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3316,6 +3377,7 @@
       "city": "Hatfield",
       "date": "2027-05-30",
       "venue": "Slam Dunk Festival South",
+      "tickets": "https://slamdunkfestival.seetickets.com/content/ticket-options-south",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3394,8 +3456,9 @@
       "artist": "Jim Jefferies",
       "city": "Spokane",
       "date": "2027-06-04",
-      "venue": "Martin Woldson Theater at The Fox (resale listing, to confirm)",
+      "venue": "Martin Woldson Theater at The Fox",
       "iata": "GEG",
+      "tickets": "https://foxtheaterspokane.org/event/jim-jefferies-son-of-a-carpenter/",
       "url": "https://comedy.tickets/tickets/jim-jefferies/"
     },
     {
@@ -3410,7 +3473,8 @@
       "artist": "Simple Plan",
       "city": "Nurburg",
       "date": "2027-06-04",
-      "venue": "Rock am Ring (multi-day from 4 Jun, set day to confirm)",
+      "venue": "Rock am Ring, Nürburgring (festival 4-6 Jun; Simple Plan on Friday 4 Jun)",
+      "tickets": "https://www.eventim.de/artist/rock-am-ring/rock-am-ring-2027-festival-ticket-4165006/",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3419,6 +3483,7 @@
       "date": "2027-06-05",
       "venue": "Lotnisko Bemowo (Anyma presents ÆDEN)",
       "iata": "WAW",
+      "tickets": "https://www.anyma.com/tour",
       "url": "https://www.ebilet.pl/now/anyma-wraca-do-polski-z-nowa-odslona-aeden-world-tour/"
     },
     {
@@ -3475,7 +3540,8 @@
       "artist": "Simple Plan",
       "city": "Nuremberg",
       "date": "2027-06-06",
-      "venue": "Rock im Park (multi-day, set day to confirm)",
+      "venue": "Rock im Park, Zeppelinfeld (festival 4-6 Jun; Simple Plan on Sunday 6 Jun)",
+      "tickets": "https://www.eventim.de/artist/rock-im-park/rock-im-park-2027-festival-tickets-4156652/",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3523,7 +3589,8 @@
       "artist": "Simple Plan",
       "city": "Nickelsdorf",
       "date": "2027-06-10",
-      "venue": "Nova Rock Festival (multi-day, set day to confirm)",
+      "venue": "Nova Rock Festival, Pannonia Fields II (festival 9-12 Jun; Simple Plan on Thursday 10 Jun)",
+      "tickets": "https://www.novarock.at/en/tickets/",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3564,6 +3631,7 @@
       "city": "Milan",
       "date": "2027-06-11",
       "venue": "Slam Dunk Festival Italy, Sesto San Giovanni",
+      "tickets": "https://www.ticketmaster.it/artist/slam-dunk-italy-biglietti/915936",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3597,6 +3665,15 @@
       "venue": "Moody Center",
       "tickets": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-austin-texas-06-12-2027/event/3A00654EC474DD8D",
       "url": "https://themusicuniverse.com/papa-roach-unveils-2027-rise-of-the-roach-us-tour-dates/"
+    },
+    {
+      "artist": "Simple Plan",
+      "city": "Zagreb",
+      "date": "2027-06-12",
+      "venue": "Tvornica Kulture",
+      "iata": "ZAG",
+      "tickets": "https://core-event.co/en/events/simple-plan-u-zagrebu-d0d2/",
+      "url": "https://core-event.co/en/events/simple-plan-u-zagrebu-d0d2/"
     },
     {
       "artist": "System of a Down",
@@ -3636,8 +3713,9 @@
       "artist": "Simple Plan",
       "city": "Lyon",
       "date": "2027-06-15",
-      "venue": "LDLC Arena, Decines-Charpieu",
+      "venue": "LDLC Arena, Decines-Charpieu (In-House festival, 15-16 Jun)",
       "iata": "LYS",
+      "tickets": "https://billetterie.ldlcarena.com/fr/manifestation/simple-plan-billet/idmanif/681831",
       "url": "https://www.songkick.com/artists/510330-simple-plan/calendar"
     },
     {
@@ -3661,6 +3739,7 @@
       "city": "Clisson",
       "date": "2027-06-17",
       "venue": "Hellfest (multi-day 17-20 Jun, set day to confirm)",
+      "tickets": "https://tickets.hellfest.fr/en/index.html",
       "url": "https://www.songkick.com/artists/510330-simple-plan/calendar"
     },
     {
@@ -3693,7 +3772,8 @@
       "artist": "Simple Plan",
       "city": "Neuhausen ob Eck",
       "date": "2027-06-18",
-      "venue": "Southside Festival (multi-day from 18 Jun, set day to confirm)",
+      "venue": "Southside Festival (festival 18-20 Jun; Simple Plan on Friday 18 Jun)",
+      "tickets": "https://www.ticket-onlineshop.com/ols/southside/en/tickets/channel/shop/index/",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3774,7 +3854,8 @@
       "artist": "Simple Plan",
       "city": "Scheessel",
       "date": "2027-06-20",
-      "venue": "Hurricane Festival (multi-day, set day to confirm)",
+      "venue": "Hurricane Festival, Eichenring (festival 18-20 Jun; Simple Plan on Sunday 20 Jun)",
+      "tickets": "https://www.ticket-onlineshop.com/ols/hurricane/en",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3866,6 +3947,7 @@
       "date": "2027-06-25",
       "venue": "Ikarus Festival, Allgäu Airport (25-27 Jun, set day to confirm)",
       "iata": "FMM",
+      "tickets": "https://tickets.ikarus-festival.de/checkout/ikarus-festival-2027-6e8dio",
       "url": "https://www.festivalhopper.de/festival/ikarus-festival-2027"
     },
     {
@@ -3929,6 +4011,7 @@
       "city": "Nort-sur-Erdre",
       "date": "2027-07-03",
       "venue": "La Nuit de l'Erdre (as Major Lazer)",
+      "tickets": "https://www.lanuitdelerdre.fr/accueil-billetterie/",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -3984,6 +4067,7 @@
       "city": "Freiburg",
       "date": "2027-07-18",
       "venue": "Sea You Festival, Tunisee",
+      "tickets": "https://shop.seayou-festival.de/festivaltickets",
       "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
     },
     {
@@ -4055,6 +4139,15 @@
       "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
     },
     {
+      "artist": "Boris Brejcha",
+      "city": "Kastellaun",
+      "date": "2027-07-29",
+      "venue": "Nature One, Raketenbasis Pydna (29 Jul-1 Aug, set day to confirm)",
+      "iata": "HHN",
+      "tickets": "https://www.nature-one.de/en/tickets",
+      "url": "https://www.nature-one.de/en/lineup"
+    },
+    {
       "artist": "Deadmau5",
       "city": "Toronto",
       "date": "2027-07-30",
@@ -4094,6 +4187,7 @@
       "city": "Cluj-Napoca",
       "date": "2027-08-05",
       "venue": "Untold Festival (5-8 Aug, set day to confirm)",
+      "tickets": "https://tickets.untold.com/",
       "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
     },
     {
@@ -4111,6 +4205,7 @@
       "date": "2027-08-07",
       "venue": "Theaterplatz (open air)",
       "iata": "DRS",
+      "tickets": "https://dresden.ticket.io/",
       "url": "https://www.technoairlines.com/blog/boris-brejcha-retirement-2028-last-shows"
     },
     {
@@ -4165,6 +4260,15 @@
       "venue": "Chase Field",
       "tickets": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-phoenix-arizona-08-18-2027/event/19006535C882821D",
       "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
+    },
+    {
+      "artist": "Simple Plan",
+      "city": "Aberdeen",
+      "date": "2027-08-20",
+      "venue": "Brown County Fair Grandstand, Brown County Fairgrounds, Aberdeen SD",
+      "iata": "ABR",
+      "tickets": "https://browncountysdfair.com/tickets/",
+      "url": "https://browncountysdfair.com/grandstand/"
     },
     {
       "artist": "Jimmy Carr",
@@ -4592,6 +4696,7 @@
       "date": "2027-10-12",
       "venue": "Stadthalle Rostock",
       "iata": "RLG",
+      "tickets": "https://till-lindemann.myticket.de",
       "url": "https://music.mxdwn.com/2026/11/12/news/rammsteins-till-lindemann-announces-spring-2027-north-american-tour-dates/",
       "similarTo": [
         "Rammstein"
