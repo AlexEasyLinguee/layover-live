@@ -1,15 +1,6 @@
 {
-  "lastRun": "2026-12-23",
+  "lastRun": "2026-12-24",
   "events": [
-    {
-      "artist": "Jimmy Carr",
-      "city": "Reykjavik",
-      "date": "2026-12-16",
-      "venue": "Harpa Eldborg",
-      "iata": "KEF",
-      "tickets": "https://checkout.tix.is/en/harpa/buyingflow/tickets/20713/",
-      "url": "https://www.jimmycarr.com/tour/europe/"
-    },
     {
       "artist": "Guillaume Guisset",
       "city": "Paris",
@@ -359,6 +350,7 @@
       "city": "Sydney",
       "date": "2027-01-01",
       "venue": "Field Day Sydney",
+      "tickets": "https://moshtix.com.au/v2/event/field-day-2027/199201?skin=FD27",
       "url": "https://www.jambase.com/band/diplo"
     },
     {
@@ -637,6 +629,7 @@
       "city": "Rio de Janeiro",
       "date": "2027-01-15",
       "venue": "Maracanã Stadium",
+      "tickets": "https://www.eventim.com.br/artist/system-of-a-down/",
       "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
     },
     {
@@ -1236,6 +1229,15 @@
       "url": "https://blabbermouth.net/news/system-of-a-down-announces-fourth-and-final-rose-bowl-concert-for-june-2027"
     },
     {
+      "artist": "Jimmy Carr",
+      "city": "London",
+      "date": "2027-02-08",
+      "venue": "The O2 (Felix Foundation Charity Stand-Up Gala with Russell Howard and Friends; multi-act bill)",
+      "iata": "LHR",
+      "tickets": "https://www.axs.com/sg/events/1579243",
+      "url": "https://www.axs.com/sg/artists/1100297/jimmy-carr-tickets"
+    },
+    {
       "artist": "Ricky Gervais",
       "city": "Manchester",
       "date": "2027-02-08",
@@ -1339,6 +1341,7 @@
       "city": "Bogota",
       "date": "2027-02-13",
       "venue": "BAUM Festival, Corferias (Saturday 13 Feb per day-by-day lineup)",
+      "tickets": "https://www.baumfestival.com/",
       "url": "https://www.songkick.com/artists/2440401-boris-brejcha/calendar"
     },
     {
@@ -1977,6 +1980,7 @@
       "city": "Bordeaux",
       "date": "2027-03-17",
       "venue": "Théâtre des Salinières",
+      "tickets": "https://www.theatre-des-salinieres.com/spectacles/guillaume-guisset-en-spectacle",
       "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
     },
     {
@@ -2242,6 +2246,7 @@
       "date": "2027-04-02",
       "venue": "Ultra Buenos Aires, Punta Carrasco (b2b Cirez D; 2-3 Apr, set day to confirm)",
       "iata": "EZE",
+      "tickets": "https://wearebombo.com/evento/ultra-buenos-aires-2027-2-y-3-de-abril-699242151dd356cbbd635ebb",
       "url": "https://respectmyregion.com/ultra-buenos-aires-2027-phase-one-lineup/"
     },
     {
@@ -2916,6 +2921,7 @@
       "city": "Buenos Aires",
       "date": "2027-05-11",
       "venue": "Estadio Obras Sanitarias",
+      "tickets": "https://ticketing.coolco.io/tickets-ar/es/simple-plan-obr-2026",
       "url": "https://www.jambase.com/band/simple-plan"
     },
     {
@@ -3071,15 +3077,6 @@
       "venue": "Sonic Temple, Historic Crew Stadium",
       "tickets": "https://on.fgtix.com/trk/cAUoc",
       "url": "https://www.jambase.com/article/sonic-temple-2027-lineup"
-    },
-    {
-      "artist": "Papa Roach",
-      "city": "Miami",
-      "date": "2027-05-16",
-      "venue": "FPL Solar Amphitheater at Bayfront Park",
-      "iata": "MIA",
-      "tickets": "https://www.fplsolaramphitheaterbayfront.com/shows",
-      "url": "https://blabbermouth.net/news/papa-roach-announces-may-june-2027-rise-of-the-roach-u-s-tour-with-ice-nine-kills"
     },
     {
       "artist": "Simple Plan",
@@ -4023,6 +4020,15 @@
       "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
     },
     {
+      "artist": "Boris Brejcha",
+      "city": "Neustadt-Glewe",
+      "date": "2027-07-07",
+      "venue": "Airbeat One Festival, Flugplatz Neustadt-Glewe (7-11 Jul, set day to confirm)",
+      "iata": "HAM",
+      "tickets": "https://airbeat-one.myticket.de/content",
+      "url": "https://www.fazemag.de/airbeat-one-2027-176-acts-zum-25-jaehrigen-jubilaeum/"
+    },
+    {
       "artist": "Monolink",
       "city": "Trencin",
       "date": "2027-07-08",
@@ -4349,15 +4355,8 @@
       "city": "Buenos Aires",
       "date": "2027-09-08",
       "venue": "Estadio Huracán",
+      "tickets": "https://www.livenation.lat/event/slipknot-sic-est-stadium-tour-buenos-aires-tickets-edp1701068",
       "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
-    },
-    {
-      "artist": "Diplo",
-      "city": "New York",
-      "date": "2027-09-12",
-      "venue": "Pacha New York, Brooklyn",
-      "iata": "JFK",
-      "url": "https://www.jambase.com/band/diplo"
     },
     {
       "artist": "Slipknot",
@@ -4388,6 +4387,7 @@
       "city": "Bogota",
       "date": "2027-09-16",
       "venue": "Vive Claro",
+      "tickets": "https://www.livenation.lat/event/slipknot-sic-est-stadium-tour-bogota-tickets-edp1701073",
       "url": "https://blabbermouth.net/news/slipknot-announces-summer-2027-worldwide-sicest-stadium-tour"
     },
     {
