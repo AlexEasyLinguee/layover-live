@@ -1,122 +1,6 @@
 {
-  "lastRun": "2026-12-24",
+  "lastRun": "2026-12-28",
   "events": [
-    {
-      "artist": "Guillaume Guisset",
-      "city": "Paris",
-      "date": "2026-12-17",
-      "venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
-      "iata": "CDG",
-      "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
-      "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-    },
-    {
-      "artist": "Jimmy Carr",
-      "city": "Reykjavik",
-      "date": "2026-12-17",
-      "venue": "Harpa Eldborg",
-      "iata": "KEF",
-      "tickets": "https://checkout.tix.is/en/harpa/buyingflow/tickets/20713/",
-      "url": "https://www.jimmycarr.com/tour/europe/"
-    },
-    {
-      "artist": "Anthony Jeselnik",
-      "city": "San Diego",
-      "date": "2026-12-18",
-      "venue": "Jacobs Music Center",
-      "tickets": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-san-diego-california-12-18-2026/event/0A0064F6018DE04B",
-      "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
-    },
-    {
-      "artist": "Diplo",
-      "city": "Aspen",
-      "date": "2026-12-18",
-      "venue": "Belly Up Aspen (also The Snow Lodge the same day)",
-      "url": "https://www.jambase.com/band/diplo"
-    },
-    {
-      "artist": "Guillaume Guisset",
-      "city": "Paris",
-      "date": "2026-12-18",
-      "venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
-      "iata": "CDG",
-      "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
-      "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-    },
-    {
-      "artist": "Jimmy Carr",
-      "city": "Stockholm",
-      "date": "2026-12-18",
-      "venue": "Stockholm Waterfront",
-      "iata": "ARN",
-      "tickets": "https://www.eventim.se/event/21301100/",
-      "url": "https://www.jimmycarr.com/tour/europe/"
-    },
-    {
-      "artist": "Matt Rife",
-      "city": "Fort Worth",
-      "date": "2026-12-18",
-      "venue": "Ariat Arena (special taping)",
-      "tickets": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-fort-worth-texas-12-18-2026/event/0C0064F8CC8C2D66",
-      "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-    },
-    {
-      "artist": "Worakls",
-      "city": "Geneva",
-      "date": "2026-12-18",
-      "venue": "Hangar Orix, Meyrin",
-      "iata": "GVA",
-      "tickets": "https://my.weezevent.com/collectif-52-x-odys",
-      "url": "https://shotgun.live/fr/artists/worakls"
-    },
-    {
-      "artist": "Anthony Jeselnik",
-      "city": "Phoenix",
-      "date": "2026-12-19",
-      "venue": "Celebrity Theatre"
-    },
-    {
-      "artist": "Guillaume Guisset",
-      "city": "Paris",
-      "date": "2026-12-19",
-      "venue": "La Scala Paris, 19:15 (unavailable on Fnac, waiting list)",
-      "iata": "CDG",
-      "tickets": "https://www.billetreduc.com/spectacle-guillaume-guisset.htm",
-      "url": "https://www.fnacspectacles.com/artist/guillaume-guisset/guillaume-guisset-en-spectacle-la-scala-paris-4056020/?pnum=2"
-    },
-    {
-      "artist": "Jim Jefferies",
-      "city": "Hamilton",
-      "date": "2026-12-19",
-      "venue": "FirstOntario Concert Hall",
-      "tickets": "https://www.ticketmaster.ca/jim-jefferies-son-of-a-carpenter-hamilton-ontario-12-19-2026/event/100064AC9FB59F4A",
-      "url": "https://www.livenation.com/artist/K8vZ917G1Cf/jim-jefferies-events"
-    },
-    {
-      "artist": "Matt Rife",
-      "city": "Fort Worth",
-      "date": "2026-12-19",
-      "venue": "Ariat Arena (special taping)",
-      "tickets": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-fort-worth-texas-12-19-2026/event/0C006365C13588B4",
-      "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-    },
-    {
-      "artist": "Simple Plan",
-      "city": "Niagara Falls",
-      "date": "2026-12-19",
-      "venue": "OLG Stage at Fallsview Casino",
-      "tickets": "https://www.ticketmaster.ca/simple-plan-niagara-falls-ontario-12-19-2026/event/10006498AC42541D",
-      "url": "https://www.jambase.com/band/simple-plan"
-    },
-    {
-      "artist": "Worakls",
-      "city": "Budapest",
-      "date": "2026-12-19",
-      "venue": "Óbuda Bay",
-      "iata": "BUD",
-      "tickets": "https://www.fourvenues.hu/minisites/obudabay/event/ochp1yzh91yncg85axggp7y2y3cezfp0",
-      "url": "https://shotgun.live/fr/artists/worakls"
-    },
     {
       "artist": "Anthony Jeselnik",
       "city": "Los Angeles",
@@ -136,70 +20,12 @@
       "url": "https://www.songkick.com/artists/8568054-anyma/calendar"
     },
     {
-      "artist": "Baggi (with Ekanan)",
-      "city": "Phuket",
-      "date": "2026-12-26",
-      "venue": "Café del Mar Phuket (Club Room), Kamala",
-      "iata": "HKT",
-      "tickets": "https://megatix.in.th/white-label/baggi-cafe-del-mar-phuket-261226",
-      "url": "https://phuket.cafedelmar.com/events",
-      "similarTo": [
-        "Ben bohmer",
-        "Monolink",
-        "Rufus du sol"
-      ],
-      "why": "Melodic deep/organic house producer, late club set from 22:00, cheap entry"
-    },
-    {
-      "artist": "Defected Phuket: Monki, RSquared (winter residency opening night)",
-      "city": "Phuket",
-      "date": "2026-12-26",
-      "venue": "Illuzion, Bangla Road, Patong (from 9pm)",
-      "iata": "HKT",
-      "tickets": "https://megatix.in.th/events/defected-phuket-illuzion-phuket-26-dec-2026-to-20-mar-2027",
-      "url": "https://djmag.com/news/defected-announces-illuzion-phuket-winter-residency",
-      "similarTo": [
-        "Diplo",
-        "Deadmau5"
-      ],
-      "why": "Defected house-label night at Phuket's big-room superclub, with Monki and RSquared"
-    },
-    {
-      "artist": "Fedele (Frog & Sun season opening)",
-      "city": "Phuket",
-      "date": "2026-12-26",
-      "venue": "Frog & Sun, Cherng Talay",
-      "iata": "HKT",
-      "url": "https://www.evephuket.com/events/calendar/december-2026/",
-      "similarTo": [
-        "Anyma",
-        "Tinlicker",
-        "Boris brejcha"
-      ],
-      "why": "Afterlife-affiliated melodic techno DJ, sunset start 17:00, from THB 1,500"
-    },
-    {
       "artist": "Matt Rife",
       "city": "Phoenix",
       "date": "2026-12-26",
       "venue": "Mortgage Matchup Center",
       "tickets": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-phoenix-arizona-12-26-2026/event/19006365A0216B70",
       "url": "https://www.ticketnews.com/2026/11/matt-rife-2027-ohio-stadium-homecoming/"
-    },
-    {
-      "artist": "Mahmut Orhan",
-      "city": "Phuket",
-      "date": "2026-12-27",
-      "venue": "Café del Mar Phuket, Kamala (from 2pm)",
-      "iata": "HKT",
-      "tickets": "https://phuket.cafedelmar.com/events/mahmut-orhan-dec2026",
-      "url": "https://phuketpartylist.com/month/2026-12",
-      "similarTo": [
-        "Monolink",
-        "Worakls",
-        "Ben bohmer"
-      ],
-      "why": "Melodic deep house on the beach, daytime set"
     },
     {
       "artist": "Matt Rife",
@@ -274,8 +100,9 @@
       "artist": "Monolink",
       "city": "Rio de Janeiro",
       "date": "2026-12-30",
-      "venue": "Museu do Amanhã (to confirm)",
+      "venue": "Festival de Verão do Rio, Museu do Amanhã (30 Dec-3 Jan, set day to confirm)",
       "iata": "GIG",
+      "tickets": "https://ffentretenimento.com/festivaldeveraodorio/",
       "url": "https://shazam.com/artist/monolink/871821018/events"
     },
     {
@@ -366,6 +193,7 @@
       "city": "Florianopolis",
       "date": "2027-01-02",
       "venue": "P12 Beach Club",
+      "tickets": "https://ra.co/events/2602182",
       "url": "https://concerts.hypebot.com/artist/m/10624488-monolink"
     },
     {
@@ -650,6 +478,19 @@
       "url": "https://concerts.hypebot.com/artist/a/152397-anthony-jeselnik"
     },
     {
+      "artist": "Apocalyptica - Plays Metallica Vol. 2 Tour",
+      "city": "Mexico City",
+      "date": "2027-01-16",
+      "venue": "Auditorio Nacional (doors 20:00)",
+      "iata": "MEX",
+      "url": "https://www.songkick.com/es/concerts/43228717-apocalyptica-at-auditorio-nacional",
+      "similarTo": [
+        "Metallica",
+        "Rammstein"
+      ],
+      "why": "Cello-metal band on a tour dedicated to Metallica songs, in a 10,000-seat hall"
+    },
+    {
       "artist": "Boris Brejcha",
       "city": "Sydney",
       "date": "2027-01-16",
@@ -690,6 +531,20 @@
       "venue": "Township Auditorium",
       "tickets": "https://www.ticketmaster.com/michael-blaustein-bad-bad-boy-columbia-south-carolina-01-16-2027/event/2D006546A691B14B",
       "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+    },
+    {
+      "artist": "Nic Fanciulli (with René)",
+      "city": "Mexico City",
+      "date": "2027-01-16",
+      "venue": "LooLoo Studio, Londres 195, Col. Juárez (22:00-05:00)",
+      "iata": "MEX",
+      "tickets": "https://ra.co/events/2615287",
+      "url": "https://ra.co/events/2615287",
+      "similarTo": [
+        "Deadmau5",
+        "Diplo"
+      ],
+      "why": "House/tech-house headliner at the club that hosts Worakls the week before"
     },
     {
       "artist": "Worakls",
@@ -874,7 +729,8 @@
       "artist": "Michael Blaustein",
       "city": "Eau Claire",
       "date": "2027-01-27",
-      "venue": "Pablo Center at the Confluence",
+      "venue": "Pablo Center at the Confluence, RCU Theatre, 7:00pm",
+      "tickets": "https://pablo.tickets.pablocenter.org/events/michael-blaustein-bad-bad-boy-copy-pothv7",
       "url": "https://concerts.hypebot.com/artist/m/14519897-michael-blaustein"
     },
     {
@@ -1023,6 +879,15 @@
       "venue": "Hollywood Casino Aurora, Aurora IL",
       "tickets": "https://www.ticketmaster.com/michael-blaustein-bad-bad-boy-aurora-illinois-01-30-2027/event/0700654CA6F835A1",
       "url": "https://www.livenation.com/artist/K8vZ9172Ww7/michael-blaustein-events"
+    },
+    {
+      "artist": "Monolink",
+      "city": "Washington",
+      "date": "2027-01-30",
+      "venue": "A.I Warehouse (Nü Androids Presents: Monolink, Hybrid Set)",
+      "iata": "DCA",
+      "tickets": "https://shotgun.live/events/monolink0130",
+      "url": "https://shotgun.live/events/monolink0130"
     },
     {
       "artist": "Jimmy Carr",
@@ -3189,6 +3054,14 @@
       "url": "https://www.jds.fr/artistes/guillaume-guisset-23137_N"
     },
     {
+      "artist": "Jim Jefferies",
+      "city": "Burlington",
+      "date": "2027-05-21",
+      "venue": "Flynn Center for the Performing Arts, Burlington VT (to confirm)",
+      "iata": "BTV",
+      "url": "https://www.axs.com/events/1746193"
+    },
+    {
       "artist": "Michael Blaustein",
       "city": "Grand Rapids",
       "date": "2027-05-21",
@@ -3635,7 +3508,7 @@
       "artist": "Jim Jefferies",
       "city": "Baltimore",
       "date": "2027-06-12",
-      "venue": "The Lyric Baltimore (resale listing, to confirm)",
+      "venue": "The Lyric Baltimore",
       "iata": "BWI",
       "url": "https://comedy.tickets/tickets/jim-jefferies/"
     },
